@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-11-28 20:06:33",
-  "total_count": 849,
+  "last_updated": "2026-11-29 04:33:08",
+  "total_count": 850,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.7
     },
     {
       "name": "Google News (EN)",
@@ -19,13 +19,13 @@
       "name": "Google News (JA)",
       "count": 34,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 1.8
     },
     {
       "name": "루리웹 모형정보",
       "count": 31,
       "errors": 0,
-      "seconds": 2.5
+      "seconds": 2.2
     },
     {
       "name": "디시 디지몬",
@@ -45,13 +45,13 @@
       "name": "TCG 포털",
       "count": 11,
       "errors": 0,
-      "seconds": 0.7
+      "seconds": 1.4
     },
     {
       "name": "WithTheWill",
       "count": 0,
       "errors": 1,
-      "seconds": 0.1,
+      "seconds": 0.2,
       "last_error": "WithTheWill crawling failed: 403 Client Error: Forbidden for url: https://withthewill.net/forums/announcements-and-news.10/index.rss"
     },
     {
@@ -64,19 +64,19 @@
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.5
+      "seconds": 0.6
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.4
+      "seconds": 0.5
     },
     {
       "name": "Instagram",
       "count": 73,
       "errors": 0,
-      "seconds": 2.0
+      "seconds": 2.4
     },
     {
       "name": "하비 매체",
@@ -88,13 +88,13 @@
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.6
+      "seconds": 1.0
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.4
     },
     {
       "name": "공식 상품 (digimon.net)",
@@ -104,21 +104,21 @@
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
-      "count": 19,
+      "count": 23,
       "errors": 0,
-      "seconds": 1.0
+      "seconds": 1.1
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9
+      "seconds": 1.2
     },
     {
       "name": "루리웹 게임·애니",
-      "count": 25,
+      "count": 26,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.7
     },
     {
       "name": "아카라이브",
@@ -130,10 +130,23 @@
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.4
+      "seconds": 0.5
     }
   ],
   "feeds": [
+    {
+      "id": "77a10893f05682cb8ee558fd17b87e82",
+      "title": "[인스타] 미나 울보 졸업 #디지몬",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "sns",
+      "category_name": "SNS/해외",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pSVVtTlJ1bUtlUmNtRWNhZ2EyT0pVa0hFMk8wQnhiMDRTLUxMM0F3SVFfTmZ0V0tNZS1xbE0zMjZRUnVWYV82aG43RUZ6Q1U3aWc?oc=5",
+      "image": null,
+      "timestamp": 1795828230,
+      "created_at": "2026-11-28 10:10"
+    },
     {
       "id": "17607abb06af79e5ef6b46e5e72666d4",
       "title": "[일본뉴스] 11월 29일(일) 방송되는 『우리가 고른 베스트 어드벤처』는, TV 애니메이션 「디지몬 어드벤처」에서 제39화 【두",
@@ -793,6 +806,19 @@
       "created_at": "2026-11-25 17:06",
       "title_orig": "【デジモンUP】太刀川ミミ＆パルモンは引くべき？",
       "title_ja": "【デジモンUP】太刀川ミミ＆パルモンは引くべき？"
+    },
+    {
+      "id": "a68ecd527dda0e9e6dc5fb4a0d9b5ec0",
+      "title": "[해외뉴스] Digimon Alysion",
+      "snippet": "Digimon Alysion IGN India",
+      "source": "IGN India",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5xN1I2OFptLXBNMWtsMWxBMkdoLTlra1NucFNiY3hmQmNDWHJtNF9pMHdPaXVtaERjMWJ2UjBHRGZhQ2xXaXpueTJR?oc=5",
+      "image": null,
+      "timestamp": 1795593600,
+      "created_at": "2026-11-25 17:00"
     },
     {
       "id": "824f85f3c2bf0ec478123bd328bc6009",
@@ -11977,19 +12003,6 @@
       "created_at": "2026-08-31 16:00",
       "title_orig": "「デジモン」めじるしアクセサリー第3弾がオンラインでも買える！「コロモン」をはじめ、選ばれし子どもたちの幼年期デジモン全8種",
       "title_ja": "「デジモン」めじるしアクセサリー第3弾がオンラインでも買える！「コロモン」をはじめ、選ばれし子どもたちの幼年期デジモン全8種"
-    },
-    {
-      "id": "7293900c76d3c5a0f9538b7f36c9109e",
-      "title": "[루리웹] 20년 전 추억의 애니 극장서 볼까…'이누야샤'·'디지몬' 개봉",
-      "snippet": "루리웹 애니정보 디지몬 최신 소식입니다.",
-      "source": "루리웹 애니정보",
-      "source_badge": "루리웹",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://bbs.ruliweb.com/family/211/board/300015/read/2433394",
-      "image": null,
-      "timestamp": 1788102000,
-      "created_at": "2026-08-31 00:00"
     },
     {
       "id": "93cfb36216af4fc9dd9fc863dc0b10d3",
