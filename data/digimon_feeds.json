@@ -1,57 +1,57 @@
 {
-  "last_updated": "2026-11-29 17:12:10",
-  "total_count": 850,
+  "last_updated": "2026-11-30 02:19:45",
+  "total_count": 852,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
-      "count": 60,
+      "count": 59,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 1.3
     },
     {
       "name": "Google News (EN)",
-      "count": 31,
+      "count": 33,
       "errors": 0,
-      "seconds": 1.1
+      "seconds": 1.5
     },
     {
       "name": "Google News (JA)",
-      "count": 33,
+      "count": 34,
       "errors": 0,
-      "seconds": 1.1
+      "seconds": 1.5
     },
     {
       "name": "루리웹 모형정보",
       "count": 32,
       "errors": 0,
-      "seconds": 1.8
+      "seconds": 1.9
     },
     {
       "name": "디시 디지몬",
       "count": 0,
       "errors": 1,
-      "seconds": 1.0,
+      "seconds": 0.9,
       "last_error": "DC digimon HTTP 403"
     },
     {
       "name": "디시 디지카",
       "count": 0,
       "errors": 1,
-      "seconds": 1.0,
+      "seconds": 0.9,
       "last_error": "DC tcg_digimon HTTP 404"
     },
     {
       "name": "TCG 포털",
       "count": 11,
       "errors": 0,
-      "seconds": 0.9
+      "seconds": 0.8
     },
     {
       "name": "WithTheWill",
       "count": 0,
       "errors": 1,
-      "seconds": 0.1,
+      "seconds": 0.2,
       "last_error": "WithTheWill crawling failed: 403 Client Error: Forbidden for url: https://withthewill.net/forums/announcements-and-news.10/index.rss"
     },
     {
@@ -64,19 +64,19 @@
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.5
+      "seconds": 0.4
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.6
+      "seconds": 0.3
     },
     {
       "name": "Instagram",
-      "count": 77,
+      "count": 73,
       "errors": 0,
-      "seconds": 1.7
+      "seconds": 2.2
     },
     {
       "name": "하비 매체",
@@ -88,7 +88,7 @@
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.6
+      "seconds": 0.9
     },
     {
       "name": "공식 뉴스 (digimon.net)",
@@ -104,21 +104,21 @@
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
-      "count": 20,
+      "count": 23,
       "errors": 0,
-      "seconds": 1.0
+      "seconds": 1.1
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 0.8
+      "seconds": 1.2
     },
     {
       "name": "루리웹 게임·애니",
       "count": 24,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.6
     },
     {
       "name": "아카라이브",
@@ -135,6 +135,20 @@
   ],
   "feeds": [
     {
+      "id": "4c07b78ba78ee7e00b7ee8de5a2fee8f",
+      "title": "[디지카] 알리시온 토너먼트 결과 | 에그맨 덱 빌더",
+      "snippet": "Alysion Tournament Results | Egman Deck Builder Egman Deck Builder",
+      "source": "Egman Events",
+      "source_badge": "디지카",
+      "category": "card",
+      "category_name": "카드게임(TCG)",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRmpHM3dTekNwMEhNRHdGWVVCbWh1bWYwODJDOFpYSjFuMnVWMmFvd2tlRExSOGVlNmlBeUx5b2RtXzBEY05GQTJGMlBsaXZkRkhCYmJvM3Q0RDlyY1FvWmdZSjlfY1RZZi1lcmQxYU52VGFOc2k5RGh3eHUtNENMX1dndXFsZzAteWRZ?oc=5",
+      "image": null,
+      "timestamp": 1795941340,
+      "created_at": "2026-11-29 17:35",
+      "title_orig": "Alysion Tournament Results | Egman Deck Builder"
+    },
+    {
       "id": "92dd85377cfe3faf11694153d3003ed1",
       "title": "[루리웹] [디지몬] 29주년 기념 아리가 히토시 축전 일러스트",
       "snippet": "루리웹 애니정보 디지몬 최신 소식입니다.",
@@ -144,8 +158,8 @@
       "category_name": "게임/공식애니",
       "link": "https://bbs.ruliweb.com/family/211/board/300015/read/2443818",
       "image": null,
-      "timestamp": 1795924920,
-      "created_at": "2026-11-29 13:02"
+      "timestamp": 1795878000,
+      "created_at": "2026-11-29 00:00"
     },
     {
       "id": "ef94f8f78f7feaaaf6745cee86406be8",
@@ -189,6 +203,20 @@
       "timestamp": 1795870820,
       "created_at": "2026-11-28 22:00",
       "title_orig": "Digimon World Re:Digitize: Decode [Rina] Part 17 The Black Devil; Phase 2 Boss: BlackWarGreymon X"
+    },
+    {
+      "id": "1912380f656ddab002d197d4f0b1b652",
+      "title": "[해외뉴스] 디지몬 알리시온 파트 3 제1장: 1-3 에메랄드 해안으로!",
+      "snippet": "Digimon Alysion Part 3 Chapter 1: 1-3 Onward to the Emerald Coast! YouTube",
+      "source": "YouTube",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5yMko3RE1WMEdqSXZFenFTYjFMS054T1VhUHNOYWhDaGhzd1NYZGZ3THcxNExiVldkcENHREtSNW9lQQ?oc=5",
+      "image": null,
+      "timestamp": 1795856409,
+      "created_at": "2026-11-28 18:00",
+      "title_orig": "Digimon Alysion Part 3 Chapter 1: 1-3 Onward to the Emerald Coast!"
     },
     {
       "id": "77a10893f05682cb8ee558fd17b87e82",
@@ -457,6 +485,21 @@
       "timestamp": 1795704972,
       "created_at": "2026-11-26 23:56",
       "title_orig": "High Elfmon"
+    },
+    {
+      "id": "5e13c54699a4ca612e8caf9f782052de",
+      "title": "[일본뉴스] 【디지몬 UP】 초보자를 위한 초반 효율적인 진행 방법",
+      "snippet": "【デジモンUP】初心者向け序盤の効率的な進め方 GameWith",
+      "source": "GameWith",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9sVzdCYU5fejlBY19WVDA3ZTJIY3hYRi04UlBwYjVzLUpTMVVQUVdjOS1RY291WWc0WWJXOVVjTnRYUWR6MUFwVWQzUk4?oc=5",
+      "image": null,
+      "timestamp": 1795684348,
+      "created_at": "2026-11-26 18:12",
+      "title_orig": "【デジモンUP】初心者向け序盤の効率的な進め方",
+      "title_ja": "【デジモンUP】初心者向け序盤の効率的な進め方"
     },
     {
       "id": "6e71a096408a0c1baaa4ab7ee35c6cc4",
@@ -1808,21 +1851,6 @@
       "title_orig": "Digimon World 1 Best Start Guide Day One"
     },
     {
-      "id": "036d933c71ccf0d1daa8fd1e6089ba45",
-      "title": "[일본뉴스] 11월 22일(일) 방송되는 『우리가 선택한 베스트 어드벤처』는 TV 애니메이션 「디지몬 어드벤처」의 제37화 【완전체 총진격! 빛나는 엔젤우몬】을 방송!",
-      "snippet": "11月22日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンアドベンチャー」より、第37話【完全体総進撃！きらめくエンジェウーモン】を放送！ PR TIMES",
-      "source": "PR TIMES",
-      "source_badge": "일본뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xTkxFRjVwS01jYzhXOURGWUpxbEhuZVdHWHNDdHVfSjVoQ05vZ1c5VjRPQ0s1OWNhaGtMNk95dXpTckV5eEhoMEV2N2JwanlPTE5uOUZrM1I0VEJrb1lrR3IwSVFya0JucVE?oc=5",
-      "image": null,
-      "timestamp": 1795167001,
-      "created_at": "2026-11-20 18:30",
-      "title_orig": "11月22日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンアドベンチャー」より、第37話【完全体総進撃！きらめくエンジェウーモン】を放送！",
-      "title_ja": "11月22日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンアドベンチャー」より、第37話【完全体総進撃！きらめくエンジェウーモン】を放送！"
-    },
-    {
       "id": "75383f3d61396f62b8a9a17915fa84c8",
       "title": "[일본뉴스] 11월 22일(일) 방송되는 『우리가 선택한 베스트 어드벤처』는 TV 애니메이션 「디지몬 어드벤처」의 제37화 【완전체 총진격! 빛나는 엔젤우몬】을 방송!",
       "snippet": "11月22日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンアドベンチャー」より、第37話【完全体総進撃！きらめくエンジェウーモン】を放送！ イザ！",
@@ -1849,6 +1877,21 @@
       "image": null,
       "timestamp": 1795167000,
       "created_at": "2026-11-20 18:30",
+      "title_orig": "11月22日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンアドベンチャー」より、第37話【完全体総進撃！きらめくエンジェウーモン】を放送！",
+      "title_ja": "11月22日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンアドベンチャー」より、第37話【完全体総進撃！きらめくエンジェウーモン】を放送！"
+    },
+    {
+      "id": "036d933c71ccf0d1daa8fd1e6089ba45",
+      "title": "[일본뉴스] 11월 22일(일) 방송되는 『우리가 선택한 베스트 어드벤처』는 TV 애니메이션 「디지몬 어드벤처」의 제37화 【완전체 총진격! 빛나는 엔젤우몬】을 방송!",
+      "snippet": "11月22日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンアドベンチャー」より、第37話【完全体総進撃！きらめくエンジェウーモン】を放送！ PR TIMES",
+      "source": "PR TIMES",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xTkxFRjVwS01jYzhXOURGWUpxbEhuZVdHWHNDdHVfSjVoQ05vZ1c5VjRPQ0s1OWNhaGtMNk95dXpTckV5eEhoMEV2N2JwanlPTE5uOUZrM1I0VEJrb1lrR3IwSVFya0JucVE?oc=5",
+      "image": null,
+      "timestamp": 1795161600,
+      "created_at": "2026-11-20 17:00",
       "title_orig": "11月22日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンアドベンチャー」より、第37話【完全体総進撃！きらめくエンジェウーモン】を放送！",
       "title_ja": "11月22日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンアドベンチャー」より、第37話【完全体総進撃！きらめくエンジェウーモン】を放送！"
     },
@@ -1976,21 +2019,6 @@
       "created_at": "2026-11-19 17:40",
       "title_orig": "【デジモンUP】戦力の上げ方 | 育成要素まとめ",
       "title_ja": "【デジモンUP】戦力の上げ方 | 育成要素まとめ"
-    },
-    {
-      "id": "5e13c54699a4ca612e8caf9f782052de",
-      "title": "[일본뉴스] 【디지몬 UP】 초보자를 위한 초반 효율적인 진행 방법",
-      "snippet": "【デジモンUP】初心者向け序盤の効率的な進め方 GameWith",
-      "source": "GameWith",
-      "source_badge": "일본뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9sVzdCYU5fejlBY19WVDA3ZTJIY3hYRi04UlBwYjVzLUpTMVVQUVdjOS1RY291WWc0WWJXOVVjTnRYUWR6MUFwVWQzUk4?oc=5",
-      "image": null,
-      "timestamp": 1795077600,
-      "created_at": "2026-11-19 17:40",
-      "title_orig": "【デジモンUP】初心者向け序盤の効率的な進め方",
-      "title_ja": "【デジモンUP】初心者向け序盤の効率的な進め方"
     },
     {
       "id": "643a83ab41747a2a492cb1b2d905a0bb",
@@ -11206,8 +11234,8 @@
       "category_name": "피규어/굿즈",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jd24tNVdIaXI1eFVFRHUtM0pRZ05UR2plSDRiSndpY0lHMmpFSWp5cW1obTQ3WGN6U0lmY1Jkbnk4YXd4XzBzUGhid1BJeVdsVEE?oc=5",
       "image": null,
-      "timestamp": 1789714800,
-      "created_at": "2026-09-18 16:00"
+      "timestamp": 1789628400,
+      "created_at": "2026-09-17 16:00"
     },
     {
       "id": "bf07bb19afa6049e0780e45b2068b735",
