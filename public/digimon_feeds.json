@@ -1,44 +1,45 @@
 {
-  "last_updated": "2026-11-30 14:05:58",
+  "last_updated": "2026-12-01 02:51:26",
   "total_count": 853,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
-      "count": 59,
+      "count": 58,
       "errors": 0,
-      "seconds": 1.7
+      "seconds": 1.3
     },
     {
       "name": "Google News (EN)",
-      "count": 34,
+      "count": 32,
       "errors": 0,
-      "seconds": 1.2
+      "seconds": 1.7
     },
     {
       "name": "Google News (JA)",
       "count": 34,
       "errors": 0,
-      "seconds": 1.6
+      "seconds": 1.4
     },
     {
       "name": "루리웹 모형정보",
-      "count": 31,
-      "errors": 0,
-      "seconds": 2.2
+      "count": 0,
+      "errors": 4,
+      "seconds": 128.1,
+      "last_error": "Ruliweb (디지바이스) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017?search_type=subject&search_key=%EB%94%94%EC%A7%80%EB%B0%94%EC%9D%B4%EC%8A%A4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=44"
     },
     {
       "name": "디시 디지몬",
       "count": 0,
       "errors": 1,
-      "seconds": 1.2,
+      "seconds": 1.0,
       "last_error": "DC digimon HTTP 403"
     },
     {
       "name": "디시 디지카",
       "count": 0,
       "errors": 1,
-      "seconds": 1.2,
+      "seconds": 0.9,
       "last_error": "DC tcg_digimon HTTP 404"
     },
     {
@@ -51,14 +52,14 @@
       "name": "WithTheWill",
       "count": 0,
       "errors": 1,
-      "seconds": 0.1,
+      "seconds": 0.2,
       "last_error": "WithTheWill crawling failed: 403 Client Error: Forbidden for url: https://withthewill.net/forums/announcements-and-news.10/index.rss"
     },
     {
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 0.4
+      "seconds": 0.3
     },
     {
       "name": "YouTube",
@@ -70,13 +71,13 @@
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.5
+      "seconds": 0.4
     },
     {
       "name": "Instagram",
-      "count": 80,
+      "count": 74,
       "errors": 0,
-      "seconds": 2.3
+      "seconds": 2.4
     },
     {
       "name": "하비 매체",
@@ -88,37 +89,38 @@
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9
+      "seconds": 0.7
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.5
+      "seconds": 1.2
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 31,
       "errors": 0,
-      "seconds": 2.6
+      "seconds": 2.2
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
-      "count": 21,
+      "count": 24,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.1
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.4
     },
     {
       "name": "루리웹 게임·애니",
-      "count": 24,
-      "errors": 0,
-      "seconds": 1.7
+      "count": 0,
+      "errors": 3,
+      "seconds": 96.1,
+      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015?search_type=subject&search_key=디지몬) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015?search_type=subject&search_key=%EB%94%94%EC%A7%80%EB%AA%AC (Caused by Con"
     },
     {
       "name": "아카라이브",
@@ -130,10 +132,36 @@
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.4
+      "seconds": 0.6
     }
   ],
   "feeds": [
+    {
+      "id": "a56e2dc535d203449e5b4a847417a74e",
+      "title": "[해외뉴스] Digimon World Re:Digitize: Decode [Rina] Part 18 The Black Devil; Phase 3 Mirei's Experiment",
+      "snippet": "Digimon World Re:Digitize: Decode [Rina] Part 18 The Black Devil; Phase 3 Mirei's Experiment YouTube",
+      "source": "YouTube",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE05Z1NvNERtNGQ4cC1ET2pBSGswOXpMUzJCRTVkNmZObkhZLU9tYklrbDE3TWsyNU9MUFpuNXRxNDNrZw?oc=5",
+      "image": null,
+      "timestamp": 1796043623,
+      "created_at": "2026-11-30 22:00"
+    },
+    {
+      "id": "3c5a6a6eaa6462345007629728d67120",
+      "title": "[해외뉴스] Digimon Alysion Part 8 Chapter 1: 1-8 Conclusion",
+      "snippet": "Digimon Alysion Part 8 Chapter 1: 1-8 Conclusion YouTube",
+      "source": "YouTube",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBWdVZpcTZrckdSV2tVUnVZNVlJTnduZUx3OGhaaU5Oa29qNjhYT0JCNU0tVHhUdldZRncxZ2V1TTFUUQ?oc=5",
+      "image": null,
+      "timestamp": 1796030108,
+      "created_at": "2026-11-30 18:15"
+    },
     {
       "id": "377a200b90f1e3772bbe1ffc382a3ae7",
       "title": "[디지카] Playtest Yellow WarGreymon - Master Rank S1 by 폭주외동렛츠엔이삼공",
@@ -157,8 +185,8 @@
       "category_name": "카드게임(TCG)",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFaWs2d1I1QUhnSHZuQ0RKVExSSTc2OVNWNVdRaUNxQlZYQ3Jwd3V2aGVhbWNlVFV0SUx6b3c3M0VlLXZXcmRBam96N21PX2Z3WVIwWVhZdVpSRjZMQ0h2eXJyTjVBd1oyc3BHVjktU1BfbmJqOXdmQTh3?oc=5",
       "image": null,
-      "timestamp": 1795981559,
-      "created_at": "2026-11-30 04:45"
+      "timestamp": 1795983229,
+      "created_at": "2026-11-30 05:13"
     },
     {
       "id": "4c07b78ba78ee7e00b7ee8de5a2fee8f",
@@ -2765,6 +2793,21 @@
       "title_ja": "細田守が演出「デジモンアドベンチャー3D デジモングランプリ」YouTubeで11月24日まで無料配信中（映画.com）"
     },
     {
+      "id": "5341522d3c7ba2612fa862e6f248f15f",
+      "title": "[일본뉴스] 『디지몬 테이머즈』 25주년 & 『디지몬 세이버즈』 20주년 기념 POPUP SHOP이 그랑엔타스 아키하바라에서 개최 결정!",
+      "snippet": "『デジモンテイマーズ』25周年＆『デジモンセイバーズ』20周年記念POPUP SHOPがグランエンタス秋葉原で開催決定！ KADOKAWAグループ ポータルサイト",
+      "source": "KADOKAWAグループ ポータルサイト",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSElQamFjUFltWFpFSFJ0Yno3LW1CVE45am5qekZpZDF5ejZ1LXVQVlhaUkdHUVU1V3I3QkxPUmxGQ3gtV1V6YWdCSUdyZUFFN0FBRlhMR0l1Zl8xX1RXdkVPaTRCeXJzVFlCRF9zRVBkb1BaV3FGRVg0LXdPRTdqVUVqdTQ?oc=5",
+      "image": null,
+      "timestamp": 1794816000,
+      "created_at": "2026-11-16 17:00",
+      "title_orig": "『デジモンテイマーズ』25周年＆『デジモンセイバーズ』20周年記念POPUP SHOPがグランエンタス秋葉原で開催決定！",
+      "title_ja": "『デジモンテイマーズ』25周年＆『デジモンセイバーズ』20周年記念POPUP SHOPがグランエンタス秋葉原で開催決定！"
+    },
+    {
       "id": "2ee6a74aca3267df69313f1098406420",
       "title": "[일본뉴스] 「디지몬 알리시온」의 정보 프로그램 「디지아리 타임즈」에서 「디지몬 세이버즈」에 등장하는 캐릭터를 다수 수록한 카드 팩 해금! 배틀 이벤트 정보도",
       "snippet": "「デジモンアリシオン」の情報番組「デジアリタイムズ」で「デジモンセイバーズ」に登場するキャラを多数収録したカードパックが解禁！バトルイベントの情報も 千葉テレビ放送",
@@ -2908,21 +2951,6 @@
       "created_at": "2026-11-16 12:04",
       "title_orig": "『デジモンテイマーズ』25周年＆『デジモンセイバーズ』20周年記念POPUP SHOPがグランエンタス秋葉原で2026年11月21日（土）より開催！新規描き下ろしイラストグッズなどを販売",
       "title_ja": "『デジモンテイマーズ』25周年＆『デジモンセイバーズ』20周年記念POPUP SHOPがグランエンタス秋葉原で2026年11月21日（土）より開催！新規描き下ろしイラストグッズなどを販売"
-    },
-    {
-      "id": "5341522d3c7ba2612fa862e6f248f15f",
-      "title": "[일본뉴스] 『디지몬 테이머즈』 25주년 & 『디지몬 세이버즈』 20주년 기념 POPUP SHOP이 그랑엔타스 아키하바라에서 개최 결정!",
-      "snippet": "『デジモンテイマーズ』25周年＆『デジモンセイバーズ』20周年記念POPUP SHOPがグランエンタス秋葉原で開催決定！ KADOKAWAグループ ポータルサイト",
-      "source": "KADOKAWAグループ ポータルサイト",
-      "source_badge": "일본뉴스",
-      "category": "game",
-      "category_name": "신작/공식속보",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSElQamFjUFltWFpFSFJ0Yno3LW1CVE45am5qekZpZDF5ejZ1LXVQVlhaUkdHUVU1V3I3QkxPUmxGQ3gtV1V6YWdCSUdyZUFFN0FBRlhMR0l1Zl8xX1RXdkVPaTRCeXJzVFlCRF9zRVBkb1BaV3FGRVg0LXdPRTdqVUVqdTQ?oc=5",
-      "image": null,
-      "timestamp": 1794798160,
-      "created_at": "2026-11-16 12:02",
-      "title_orig": "『デジモンテイマーズ』25周年＆『デジモンセイバーズ』20周年記念POPUP SHOPがグランエンタス秋葉原で開催決定！",
-      "title_ja": "『デジモンテイマーズ』25周年＆『デジモンセイバーズ』20周年記念POPUP SHOPがグランエンタス秋葉原で開催決定！"
     },
     {
       "id": "a01fc474b9a728225663187e141f8346",
@@ -5915,6 +5943,19 @@
       "created_at": "2026-11-01 11:50",
       "title_orig": "「デジモンアドベンチャー」めじるしアクセサリーがエモい！「コロモン」をはじめ、選ばれし子どもたちの幼年期デジモン全8種",
       "title_ja": "「デジモンアドベンチャー」めじるしアクセサリーがエモい！「コロモン」をはじめ、選ばれし子どもたちの幼年期デジモン全8種"
+    },
+    {
+      "id": "5e81b09dd1f94c01d03d098d6120b089",
+      "title": "[네이버] 디지몬 마스터즈 온라인",
+      "snippet": "디지몬 마스터즈 온라인 NAVER",
+      "source": "네이버 게임",
+      "source_badge": "네이버",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE56TGVETFplTXJ0U2llTUZJT083SmZGbGxQYzdQSlZNckdxelVaQjNIQllPdW9yUWN4RlA5Q1J4Q1hZTnIxTVVxVHFqR2FMdzJnLXJHOWQ5VGJ4a013WE5mNl9VNzFqNTJtQjdPU01IQWVZUVdvd3VIdHl6Zw?oc=5",
+      "image": null,
+      "timestamp": 1793496346,
+      "created_at": "2026-11-01 10:25"
     },
     {
       "id": "bd3d31927948f126571fa5bc7db93aee",
@@ -12007,45 +12048,6 @@
       "image": null,
       "timestamp": 1788361200,
       "created_at": "2026-09-03 00:00"
-    },
-    {
-      "id": "8982752d256235e5adbb43eeb20cbd13",
-      "title": "[인스타] . 🌟 채색 원형 첫 공개 📌 디지몬 어드벤처 #デジモン 🥚💤 ✔️ 메가에그 피규어 굿나잇 디지코레 🗓️ 9월 예약 개시 예정 ! * 일본 현지 기준 정보로, 국내외 사정에 따라 일정이 변동될 수 있습니다. #메가하우스공식몰 #베스트하비",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fUFR0eXRhcWJuZ3Axb1pKRV83R1RUS28xaHllRGxfSlQybmtzUFNmZGczeGNOS2tvVVgzWjJTZlVVX0dfRjc3cGVEVG4xV2szRnc?oc=5",
-      "image": null,
-      "timestamp": 1788246000,
-      "created_at": "2026-09-01 16:00"
-    },
-    {
-      "id": "d0183514e24af65ae1668e9762daf311",
-      "title": "[인스타] #더숲 #디지몬어드벤처 #디지몬어드벤처극장판 선택받은 아이들 모두 잘 지내고 있니? 우리 곧 다시 만나🙌 9월 16일 - 더숲 아트시네마 - Coming Soon🦋",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3cUFWcXZpZ1JUcTBSVWlxRFFDUDJjTXFaN0hQZEF2eFlZdXlmSWJpX0NERFFLVkVhckw0X2NuR2w2UHpVdGtTbjZwM25NZzdRaVE?oc=5",
-      "image": null,
-      "timestamp": 1788246000,
-      "created_at": "2026-09-01 16:00"
-    },
-    {
-      "id": "d2db08584f5d2aa546182dcbc0ad3660",
-      "title": "[인스타] 이번 기회에 아이콘 얻을 수 있어 좋은데 문장타워 문장 회수 해버리는게 맞나..? #디지몬 #디지몬up #digimonup #デジモン #모바일게임",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "sns",
-      "category_name": "SNS/해외",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Xb1F3WFVyeUJPTlJ2U2ttQ3BDbFYwbFd2bVF1NDc0cS1ESmZaOGhmOG01WW9yR2FKMEpPb0pGUVcwcGVNTUlVdTk3c2RCNDBBRnc?oc=5",
-      "image": null,
-      "timestamp": 1788246000,
-      "created_at": "2026-09-01 16:00"
     },
     {
       "id": "93cfb36216af4fc9dd9fc863dc0b10d3",
