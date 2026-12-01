@@ -10,9 +10,9 @@
    "app": "검색",
    "attribute": "소셜",
    "related": [
-    4,
     107,
-    12
+    78,
+    76
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=1"
   },
@@ -23,7 +23,7 @@
    "app": "전화",
    "attribute": "소셜",
    "related": [
-    3,
+    9,
     79,
     6
    ],
@@ -36,9 +36,9 @@
    "app": "메일",
    "attribute": "소셜",
    "related": [
+    79,
     2,
-    9,
-    6
+    9
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=3"
   },
@@ -49,9 +49,9 @@
    "app": "트윗",
    "attribute": "소셜",
    "related": [
-    45,
     48,
-    78
+    78,
+    1
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=4"
   },
@@ -62,9 +62,9 @@
    "app": "번역",
    "attribute": "소셜",
    "related": [
+    30,
     31,
-    42,
-    30
+    42
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=5"
   },
@@ -75,9 +75,9 @@
    "app": "주소록",
    "attribute": "소셜",
    "related": [
-    3,
+    79,
     2,
-    79
+    3
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=6"
   },
@@ -88,9 +88,9 @@
    "app": "리뷰",
    "attribute": "소셜",
    "related": [
-    56,
     10,
-    80
+    80,
+    18
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=7"
   },
@@ -101,9 +101,9 @@
    "app": "설정",
    "attribute": "소셜",
    "related": [
+    65,
     75,
-    58,
-    17
+    58
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=8"
   },
@@ -114,8 +114,8 @@
    "app": "메시지",
    "attribute": "소셜",
    "related": [
-    3,
     2,
+    79,
     6
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=9"
@@ -127,9 +127,9 @@
    "app": "비밀 후기",
    "attribute": "소셜",
    "related": [
+    18,
     7,
-    80,
-    18
+    80
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=10"
   },
@@ -140,9 +140,9 @@
    "app": "로켓",
    "attribute": "내비",
    "related": [
-    46,
-    83,
-    15
+    21,
+    18,
+    46
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=11"
   },
@@ -153,9 +153,9 @@
    "app": "내비",
    "attribute": "내비",
    "related": [
+    78,
     1,
-    4,
-    78
+    4
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=12"
   },
@@ -166,9 +166,9 @@
    "app": "비행",
    "attribute": "내비",
    "related": [
-    51,
     16,
-    91
+    82,
+    51
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=13"
   },
@@ -180,7 +180,7 @@
    "attribute": "내비",
    "related": [
     16,
-    17,
+    13,
     82
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=14"
@@ -192,9 +192,9 @@
    "app": "날씨",
    "attribute": "내비",
    "related": [
+    83,
     18,
-    11,
-    83
+    11
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=15"
   },
@@ -205,9 +205,9 @@
    "app": "나침반",
    "attribute": "내비",
    "related": [
-    82,
     14,
-    13
+    13,
+    82
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=16"
   },
@@ -218,8 +218,8 @@
    "app": "호텔",
    "attribute": "내비",
    "related": [
-    65,
     102,
+    82,
     14
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=17"
@@ -231,9 +231,9 @@
    "app": "뉴스",
    "attribute": "내비",
    "related": [
+    56,
     11,
-    10,
-    15
+    10
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=18"
   },
@@ -244,9 +244,9 @@
    "app": "해설",
    "attribute": "내비",
    "related": [
-    96,
-    4,
-    45
+    45,
+    48,
+    96
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=19"
   },
@@ -257,9 +257,9 @@
    "app": "실황",
    "attribute": "내비",
    "related": [
-    22,
     50,
-    54
+    54,
+    22
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=20"
   },
@@ -270,9 +270,9 @@
    "app": "카메라",
    "attribute": "툴",
    "related": [
+    110,
     11,
-    86,
-    46
+    86
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=21"
   },
@@ -283,8 +283,8 @@
    "app": "녹음",
    "attribute": "툴",
    "related": [
-    50,
     20,
+    50,
     54
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=22"
@@ -297,8 +297,8 @@
    "attribute": "툴",
    "related": [
     49,
-    94,
-    47
+    66,
+    92
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=23"
   },
@@ -309,9 +309,9 @@
    "app": "쓰레기통",
    "attribute": "툴",
    "related": [
-    49,
+    40,
     39,
-    87
+    49
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=24"
   },
@@ -322,8 +322,8 @@
    "app": "거울",
    "attribute": "툴",
    "related": [
-    72,
-    39,
+    74,
+    90,
     57
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=25"
@@ -335,9 +335,9 @@
    "app": "조명",
    "attribute": "툴",
    "related": [
-    52,
     97,
-    56
+    56,
+    52
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=26"
   },
@@ -348,9 +348,9 @@
    "app": "시계",
    "attribute": "툴",
    "related": [
+    38,
     84,
-    29,
-    38
+    29
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=27"
   },
@@ -362,8 +362,8 @@
    "attribute": "툴",
    "related": [
     95,
-    29,
-    63
+    63,
+    29
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=28"
   },
@@ -374,9 +374,9 @@
    "app": "캘린더",
    "attribute": "툴",
    "related": [
-    95,
-    63,
-    28
+    38,
+    28,
+    63
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=29"
   },
@@ -387,7 +387,7 @@
    "app": "초음파",
    "attribute": "툴",
    "related": [
-    5,
+    42,
     31,
     85
    ],
@@ -400,8 +400,8 @@
    "app": "재밍",
    "attribute": "툴",
    "related": [
+    85,
     5,
-    42,
     30
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=31"
@@ -413,9 +413,9 @@
    "app": "보안",
    "attribute": "시스템",
    "related": [
-    41,
+    33,
     88,
-    33
+    41
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=32"
   },
@@ -426,9 +426,9 @@
    "app": "해킹",
    "attribute": "시스템",
    "related": [
-    41,
+    32,
     77,
-    115
+    88
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=33"
   },
@@ -439,8 +439,8 @@
    "app": "배터리",
    "attribute": "시스템",
    "related": [
-    23,
     92,
+    23,
     47
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=34"
@@ -452,7 +452,7 @@
    "app": "압축",
    "attribute": "시스템",
    "related": [
-    68,
+    73,
     89,
     36
    ],
@@ -465,8 +465,8 @@
    "app": "해동",
    "attribute": "시스템",
    "related": [
-    38,
     89,
+    38,
     35
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=36"
@@ -478,9 +478,9 @@
    "app": "복사&붙여넣기",
    "attribute": "시스템",
    "related": [
-    25,
     52,
-    39
+    90,
+    25
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=37"
   },
@@ -492,8 +492,8 @@
    "attribute": "시스템",
    "related": [
     29,
-    36,
-    84
+    84,
+    36
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=38"
   },
@@ -504,9 +504,9 @@
    "app": "배경 화면",
    "attribute": "시스템",
    "related": [
-    90,
-    25,
-    49
+    40,
+    49,
+    87
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=39"
   },
@@ -518,8 +518,8 @@
    "attribute": "시스템",
    "related": [
     105,
-    49,
-    73
+    35,
+    24
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=40"
   },
@@ -531,8 +531,8 @@
    "attribute": "시스템",
    "related": [
     33,
-    32,
-    88
+    88,
+    32
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=41"
   },
@@ -543,8 +543,8 @@
    "app": "통신",
    "attribute": "시스템",
    "related": [
-    85,
-    5
+    5,
+    85
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=42"
   },
@@ -555,8 +555,8 @@
    "app": "온라인",
    "attribute": "게임",
    "related": [
-    76,
     1,
+    76,
     112
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=43"
@@ -568,9 +568,9 @@
    "app": "오프라인",
    "attribute": "게임",
    "related": [
-    121,
-    33,
-    77
+    77,
+    113,
+    121
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=44"
   },
@@ -581,9 +581,9 @@
    "app": "액션",
    "attribute": "게임",
    "related": [
-    55,
-    19,
-    93
+    66,
+    93,
+    19
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=45"
   },
@@ -594,8 +594,8 @@
    "app": "슈팅",
    "attribute": "게임",
    "related": [
-    11,
     21,
+    11,
     86
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=46"
@@ -607,9 +607,9 @@
    "app": "카드",
    "attribute": "게임",
    "related": [
-    53,
     34,
-    59
+    59,
+    23
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=47"
   },
@@ -620,9 +620,9 @@
    "app": "롤플레잉",
    "attribute": "게임",
    "related": [
-    96,
-    4,
-    45
+    19,
+    45,
+    4
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=48"
   },
@@ -633,9 +633,9 @@
    "app": "퍼즐",
    "attribute": "게임",
    "related": [
-    39,
     94,
-    24
+    23,
+    66
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=49"
   },
@@ -646,9 +646,9 @@
    "app": "리듬",
    "attribute": "게임",
    "related": [
-    20,
     100,
-    54
+    22,
+    20
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=50"
   },
@@ -659,9 +659,9 @@
    "app": "레이스",
    "attribute": "게임",
    "related": [
+    91,
     61,
-    13,
-    91
+    13
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=51"
   },
@@ -672,9 +672,9 @@
    "app": "페인트",
    "attribute": "엔터테인먼트",
    "related": [
-    39,
-    56,
-    26
+    25,
+    90,
+    56
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=52"
   },
@@ -698,9 +698,9 @@
    "app": "음악",
    "attribute": "엔터테인먼트",
    "related": [
+    125,
     50,
-    22,
-    100
+    22
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=54"
   },
@@ -711,9 +711,9 @@
    "app": "맛집",
    "attribute": "엔터테인먼트",
    "related": [
-    66,
+    45,
     93,
-    45
+    66
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=55"
   },
@@ -725,7 +725,7 @@
    "attribute": "엔터테인먼트",
    "related": [
     10,
-    52,
+    97,
     80
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=56"
@@ -737,9 +737,9 @@
    "app": "패션",
    "attribute": "엔터테인먼트",
    "related": [
-    74,
-    72,
-    99
+    99,
+    25,
+    74
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=57"
   },
@@ -750,8 +750,8 @@
    "app": "e북",
    "attribute": "엔터테인먼트",
    "related": [
-    8,
     106,
+    8,
     75
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=58"
@@ -764,8 +764,8 @@
    "attribute": "엔터테인먼트",
    "related": [
     68,
-    98,
-    60
+    53,
+    62
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=59"
   },
@@ -776,9 +776,9 @@
    "app": "슬롯",
    "attribute": "엔터테인먼트",
    "related": [
-    101,
     59,
-    62
+    62,
+    68
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=60"
   },
@@ -790,8 +790,8 @@
    "attribute": "엔터테인먼트",
    "related": [
     13,
-    91,
-    51
+    51,
+    91
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=61"
   },
@@ -802,9 +802,9 @@
    "app": "주사위",
    "attribute": "엔터테인먼트",
    "related": [
+    59,
     101,
-    68,
-    59
+    68
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=62"
   },
@@ -815,8 +815,8 @@
    "app": "요리",
    "attribute": "엔터테인먼트",
    "related": [
-    95,
     28,
+    95,
     29
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=63"
@@ -841,9 +841,9 @@
    "app": "수면",
    "attribute": "라이프",
    "related": [
-    8,
+    102,
     17,
-    102
+    8
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=65"
   },
@@ -855,8 +855,8 @@
    "attribute": "라이프",
    "related": [
     45,
-    93,
-    23
+    55,
+    49
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=66"
   },
@@ -867,9 +867,9 @@
    "app": "구조",
    "attribute": "라이프",
    "related": [
-    103,
-    104,
-    64
+    71,
+    64,
+    103
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=67"
   },
@@ -881,7 +881,7 @@
    "attribute": "라이프",
    "related": [
     59,
-    35,
+    62,
     105
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=68"
@@ -893,9 +893,9 @@
    "app": "온천",
    "attribute": "라이프",
    "related": [
-    67,
+    103,
     70,
-    103
+    67
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=69"
   },
@@ -906,9 +906,9 @@
    "app": "보충제",
    "attribute": "라이프",
    "related": [
-    103,
+    69,
     67,
-    69
+    103
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=70"
   },
@@ -919,9 +919,9 @@
    "app": "증강",
    "attribute": "라이프",
    "related": [
+    64,
     104,
-    67,
-    64
+    67
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=71"
   },
@@ -932,9 +932,9 @@
    "app": "경매",
    "attribute": "라이프",
    "related": [
+    74,
     99,
-    57,
-    74
+    57
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=72"
   },
@@ -945,9 +945,9 @@
    "app": "가계부",
    "attribute": "라이프",
    "related": [
+    105,
     40,
-    68,
-    105
+    68
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=73"
   },
@@ -958,9 +958,9 @@
    "app": "쇼핑",
    "attribute": "라이프",
    "related": [
-    25,
     72,
-    99
+    57,
+    25
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=74"
   },
@@ -986,7 +986,7 @@
    "related": [
     87,
     121,
-    112
+    43
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=76"
   },
@@ -997,9 +997,9 @@
    "app": "로그아웃",
    "attribute": "소셜",
    "related": [
-    44,
-    121,
-    113
+    113,
+    84,
+    121
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=77"
   },
@@ -1010,9 +1010,9 @@
    "app": "슈퍼 검색",
    "attribute": "소셜",
    "related": [
-    12,
-    84,
-    1
+    107,
+    1,
+    12
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=78"
   },
@@ -1023,9 +1023,9 @@
    "app": "SNS",
    "attribute": "소셜",
    "related": [
-    2,
-    108,
-    9
+    9,
+    80,
+    108
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=79"
   },
@@ -1050,8 +1050,8 @@
    "attribute": "소셜",
    "related": [
     35,
-    64,
-    2
+    2,
+    7
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=81"
   },
@@ -1062,9 +1062,9 @@
    "app": "여행",
    "attribute": "내비",
    "related": [
-    86,
     110,
-    14
+    14,
+    86
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=82"
   },
@@ -1075,9 +1075,9 @@
    "app": "기후",
    "attribute": "내비",
    "related": [
-    15,
-    111,
-    91
+    11,
+    91,
+    15
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=83"
   },
@@ -1089,8 +1089,8 @@
    "attribute": "툴",
    "related": [
     78,
-    77,
-    113
+    107,
+    77
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=84"
   },
@@ -1102,7 +1102,7 @@
    "attribute": "툴",
    "related": [
     30,
-    97,
+    5,
     114
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=85"
@@ -1114,8 +1114,8 @@
    "app": "감시",
    "attribute": "툴",
    "related": [
-    82,
     21,
+    82,
     46
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=86"
@@ -1127,9 +1127,9 @@
    "app": "설계",
    "attribute": "툴",
    "related": [
-    76,
-    39,
-    112
+    112,
+    24,
+    39
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=87"
   },
@@ -1153,9 +1153,9 @@
    "app": "압축 해동",
    "attribute": "시스템",
    "related": [
-    115,
-    35,
-    88
+    36,
+    88,
+    115
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=89"
   },
@@ -1166,9 +1166,9 @@
    "app": "스텔스",
    "attribute": "시스템",
    "related": [
+    25,
     92,
-    116,
-    37
+    116
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=90"
   },
@@ -1179,9 +1179,9 @@
    "app": "전송",
    "attribute": "시스템",
    "related": [
-    83,
-    61,
-    51
+    111,
+    51,
+    61
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=91"
   },
@@ -1193,8 +1193,8 @@
    "attribute": "게임",
    "related": [
     116,
-    23,
-    90
+    90,
+    23
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=92"
   },
@@ -1205,9 +1205,9 @@
    "app": "격투",
    "attribute": "게임",
    "related": [
-    45,
     117,
-    95
+    124,
+    45
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=93"
   },
@@ -1218,8 +1218,8 @@
    "app": "두뇌 트레이닝",
    "attribute": "게임",
    "related": [
-    23,
     66,
+    23,
     49
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=94"
@@ -1231,9 +1231,9 @@
    "app": "육성",
    "attribute": "게임",
    "related": [
-    63,
+    93,
     28,
-    93
+    117
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=95"
   },
@@ -1244,9 +1244,9 @@
    "app": "공략",
    "attribute": "게임",
    "related": [
-    19,
-    4,
-    45
+    45,
+    48,
+    4
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=96"
   },
@@ -1257,7 +1257,7 @@
    "app": "이펙트",
    "attribute": "엔터테인먼트",
    "related": [
-    85,
+    52,
     56,
     114
    ],
@@ -1270,9 +1270,9 @@
    "app": "슈퍼 점술",
    "attribute": "엔터테인먼트",
    "related": [
-    47,
+    53,
     59,
-    53
+    47
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=98"
   },
@@ -1283,9 +1283,9 @@
    "app": "코디네이트",
    "attribute": "엔터테인먼트",
    "related": [
-    74,
+    57,
     105,
-    57
+    120
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=99"
   },
@@ -1296,9 +1296,9 @@
    "app": "미디어 플레이어",
    "attribute": "엔터테인먼트",
    "related": [
-    22,
+    118,
     102,
-    118
+    54
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=100"
   },
@@ -1309,7 +1309,7 @@
    "app": "룰렛",
    "attribute": "엔터테인먼트",
    "related": [
-    68,
+    60,
     59,
     62
    ],
@@ -1322,9 +1322,9 @@
    "app": "꿈",
    "attribute": "엔터테인먼트",
    "related": [
-    17,
     118,
-    100
+    100,
+    17
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=102"
   },
@@ -1361,9 +1361,9 @@
    "app": "절약",
    "attribute": "라이프",
    "related": [
+    73,
     74,
-    99,
-    73
+    99
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=105"
   },
@@ -1374,8 +1374,8 @@
    "app": "도서관",
    "attribute": "라이프",
    "related": [
-    58,
     8,
+    58,
     75
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=106"
@@ -1387,7 +1387,7 @@
    "app": "글로벌",
    "attribute": "소셜",
    "related": [
-    108,
+    78,
     122,
     1
    ],
@@ -1400,8 +1400,8 @@
    "app": "마인드 컨트롤",
    "attribute": "소셜",
    "related": [
+    120,
     107,
-    119,
     114
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=108"
@@ -1414,7 +1414,7 @@
    "attribute": "소셜",
    "related": [
     104,
-    95,
+    88,
     84
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=109"
@@ -1426,9 +1426,9 @@
    "app": "GPS",
    "attribute": "내비",
    "related": [
-    16,
-    21,
-    86
+    82,
+    86,
+    16
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=110"
   },
@@ -1439,9 +1439,9 @@
    "app": "천체",
    "attribute": "내비",
    "related": [
-    91,
+    116,
     83,
-    126
+    91
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=111"
   },
@@ -1453,8 +1453,8 @@
    "attribute": "툴",
    "related": [
     43,
-    76,
-    121
+    121,
+    76
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=112"
   },
@@ -1465,9 +1465,9 @@
    "app": "강제 종료",
    "attribute": "툴",
    "related": [
+    121,
     44,
-    112,
-    121
+    77
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=113"
   },
@@ -1478,9 +1478,9 @@
    "app": "위장",
    "attribute": "툴",
    "related": [
-    108,
+    118,
     125,
-    118
+    119
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=114"
   },
@@ -1492,8 +1492,8 @@
    "attribute": "시스템",
    "related": [
     88,
-    123,
-    119
+    119,
+    33
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=115"
   },
@@ -1504,9 +1504,9 @@
    "app": "책략",
    "attribute": "시스템",
    "related": [
-    111,
+    92,
     126,
-    92
+    90
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=116"
   },
@@ -1518,8 +1518,8 @@
    "attribute": "게임",
    "related": [
     93,
-    124,
-    120
+    120,
+    45
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=117"
   },
@@ -1530,8 +1530,8 @@
    "app": "오락",
    "attribute": "엔터테인먼트",
    "related": [
-    125,
     114,
+    125,
     100
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=118"
@@ -1543,8 +1543,8 @@
    "app": "라이프",
    "attribute": "라이프",
    "related": [
-    108,
-    114,
+    115,
+    120,
     123
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=119"
@@ -1556,9 +1556,9 @@
    "app": "미용",
    "attribute": "라이프",
    "related": [
-    124,
-    108,
-    119
+    114,
+    119,
+    108
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=120"
   },
@@ -1569,8 +1569,8 @@
    "app": "재부팅",
    "attribute": "하나님",
    "related": [
+    112,
     113,
-    44,
     77
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=121"
@@ -1582,9 +1582,9 @@
    "app": "창조",
    "attribute": "하나님",
    "related": [
-    107,
     1,
-    78
+    107,
+    108
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=122"
   },
@@ -1595,9 +1595,9 @@
    "app": "변화",
    "attribute": "하나님",
    "related": [
-    119,
-    33,
-    88
+    88,
+    115,
+    119
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=123"
   },
@@ -1608,9 +1608,9 @@
    "app": "무적",
    "attribute": "하나님",
    "related": [
+    120,
     93,
-    45,
-    117
+    45
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=124"
   },
@@ -1621,9 +1621,9 @@
    "app": "각성",
    "attribute": "하나님",
    "related": [
-    100,
-    54,
-    114
+    114,
+    118,
+    100
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=125"
   },
@@ -1634,9 +1634,9 @@
    "app": "전능",
    "attribute": "하나님",
    "related": [
-    116,
     90,
-    111
+    116,
+    83
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=126"
   },
@@ -1647,9 +1647,9 @@
    "app": "탭",
    "attribute": "소셜",
    "related": [
-    133,
+    131,
     130,
-    132
+    133
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=127"
   },
@@ -1660,9 +1660,9 @@
    "app": "탭",
    "attribute": "내비",
    "related": [
+    127,
     132,
-    133,
-    127
+    130
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=128"
   },
@@ -1673,9 +1673,9 @@
    "app": "탭",
    "attribute": "툴",
    "related": [
-    132,
-    131,
-    127
+    130,
+    127,
+    133
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=129"
   },
@@ -1686,8 +1686,8 @@
    "app": "탭",
    "attribute": "시스템",
    "related": [
+    129,
     133,
-    131,
     132
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=130"
@@ -1699,9 +1699,9 @@
    "app": "탭",
    "attribute": "게임",
    "related": [
+    127,
     130,
-    133,
-    128
+    132
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=131"
   },
@@ -1712,9 +1712,9 @@
    "app": "탭",
    "attribute": "엔터테인먼트",
    "related": [
-    129,
-    128,
-    133
+    127,
+    131,
+    128
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=132"
   },
@@ -1725,9 +1725,9 @@
    "app": "탭",
    "attribute": "라이프",
    "related": [
-    128,
+    132,
     127,
-    130
+    131
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=133"
   },
@@ -1738,9 +1738,9 @@
    "app": "플릭",
    "attribute": "소셜",
    "related": [
+    139,
     138,
-    137,
-    140
+    135
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=134"
   },
@@ -1751,9 +1751,9 @@
    "app": "플릭",
    "attribute": "내비",
    "related": [
-    137,
-    139,
-    138
+    140,
+    138,
+    136
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=135"
   },
@@ -1764,8 +1764,8 @@
    "app": "플릭",
    "attribute": "툴",
    "related": [
-    138,
-    140,
+    135,
+    137,
     139
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=136"
@@ -1777,9 +1777,9 @@
    "app": "플릭",
    "attribute": "시스템",
    "related": [
-    139,
-    140,
-    138
+    136,
+    138,
+    135
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=137"
   },
@@ -1790,9 +1790,9 @@
    "app": "플릭",
    "attribute": "게임",
    "related": [
-    136,
-    135,
-    140
+    137,
+    139,
+    134
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=138"
   },
@@ -1803,9 +1803,9 @@
    "app": "플릭",
    "attribute": "엔터테인먼트",
    "related": [
-    135,
-    138,
-    140
+    136,
+    140,
+    137
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=139"
   },
@@ -1816,9 +1816,9 @@
    "app": "플릭",
    "attribute": "라이프",
    "related": [
+    137,
     138,
-    136,
-    135
+    134
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=140"
   },
@@ -1829,9 +1829,9 @@
    "app": "스와이프",
    "attribute": "소셜",
    "related": [
-    144,
-    145,
-    142
+    147,
+    143,
+    144
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=141"
   },
@@ -1842,9 +1842,9 @@
    "app": "스와이프",
    "attribute": "내비",
    "related": [
-    145,
-    146,
-    147
+    141,
+    143,
+    144
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=142"
   },
@@ -1855,9 +1855,9 @@
    "app": "스와이프",
    "attribute": "툴",
    "related": [
-    147,
-    142,
-    141
+    141,
+    144,
+    142
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=143"
   },
@@ -1868,9 +1868,9 @@
    "app": "스와이프",
    "attribute": "시스템",
    "related": [
+    142,
     145,
-    143,
-    142
+    147
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=144"
   },
@@ -1881,9 +1881,9 @@
    "app": "스와이프",
    "attribute": "게임",
    "related": [
-    141,
     146,
-    147
+    142,
+    144
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=145"
   },
@@ -1894,9 +1894,9 @@
    "app": "스와이프",
    "attribute": "엔터테인먼트",
    "related": [
+    145,
     142,
-    143,
-    147
+    143
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=146"
   },
@@ -1907,9 +1907,9 @@
    "app": "스와이프",
    "attribute": "라이프",
    "related": [
-    144,
-    146,
-    145
+    142,
+    145,
+    143
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=147"
   },
@@ -1921,7 +1921,7 @@
    "attribute": "없음",
    "related": [
     24,
-    53,
+    48,
     103
    ],
    "url": "https://digimon.net/appmon_ko/detail.php?id=148"
