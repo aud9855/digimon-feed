@@ -1,25 +1,25 @@
 {
-  "last_updated": "2026-12-04 16:02:46",
-  "total_count": 871,
+  "last_updated": "2026-12-05 00:34:53",
+  "total_count": 880,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.2
+      "seconds": 4.1
     },
     {
       "name": "Google News (EN)",
-      "count": 30,
+      "count": 34,
       "errors": 0,
-      "seconds": 0.8
+      "seconds": 4.3
     },
     {
       "name": "Google News (JA)",
       "count": 36,
       "errors": 0,
-      "seconds": 1.0
+      "seconds": 4.2
     },
     {
       "name": "루리웹 모형정보",
@@ -32,21 +32,21 @@
       "name": "디시 디지몬",
       "count": 0,
       "errors": 1,
-      "seconds": 0.7,
+      "seconds": 0.6,
       "last_error": "DC digimon HTTP 403"
     },
     {
       "name": "디시 디지카",
       "count": 0,
       "errors": 1,
-      "seconds": 0.6,
+      "seconds": 0.5,
       "last_error": "DC tcg_digimon HTTP 404"
     },
     {
       "name": "TCG 포털",
       "count": 13,
       "errors": 0,
-      "seconds": 0.7
+      "seconds": 1.2
     },
     {
       "name": "WithTheWill",
@@ -59,7 +59,7 @@
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "YouTube",
@@ -75,9 +75,9 @@
     },
     {
       "name": "Instagram",
-      "count": 81,
+      "count": 76,
       "errors": 0,
-      "seconds": 2.0
+      "seconds": 4.6
     },
     {
       "name": "하비 매체",
@@ -89,7 +89,7 @@
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.8
+      "seconds": 0.9
     },
     {
       "name": "공식 뉴스 (digimon.net)",
@@ -101,19 +101,19 @@
       "name": "공식 상품 (digimon.net)",
       "count": 31,
       "errors": 0,
-      "seconds": 1.8
+      "seconds": 1.7
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
-      "count": 23,
+      "count": 24,
       "errors": 0,
-      "seconds": 1.2
+      "seconds": 1.1
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.1
+      "seconds": 1.0
     },
     {
       "name": "루리웹 게임·애니",
@@ -132,10 +132,52 @@
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.4
+      "seconds": 0.8
     }
   ],
   "feeds": [
+    {
+      "id": "dc54ccaddbfd9471aea2dd1da44fd9ac",
+      "title": "[일본뉴스] 라쿠텐에서 『디지몬 서바이브』 34% 할인, 『하늘의 궤적 the 2nd』 30% 할인, 『데스 스트랜딩 밸류 셀렉션』 62% 할인으로 구매할 수 있는 세일 진행 중",
+      "snippet": "楽天で『デジモンサヴァイブ』34％オフ、『空の軌跡 the 2nd』30％オフ、『デスストランディング バリューセレクション』62％オフで買えるセールが開催中 ファミ通",
+      "source": "ファミ通",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFNTBRemVJVUxCRDZKSEV1UmdFWm00UWM5b094eW5qOGdoSkFXTkJrVmxyX1pWVXExXy0wNlNGWWxLejlUR3pGSmtxdXg3YXdoQ3hBVW1Edw?oc=5",
+      "image": null,
+      "timestamp": 1796381100,
+      "created_at": "2026-12-04 19:45",
+      "title_orig": "楽天で『デジモンサヴァイブ』34％オフ、『空の軌跡 the 2nd』30％オフ、『デスストランディング バリューセレクション』62％オフで買えるセールが開催中",
+      "title_ja": "楽天で『デジモンサヴァイブ』34％オフ、『空の軌跡 the 2nd』30％オフ、『デスストランディング バリューセレクション』62％オフで買えるセールが開催中"
+    },
+    {
+      "id": "d44f9cf6c99e5d1c0949d3d81f5fa256",
+      "title": "[네이버] 놈웨의 과몰입만화방 4회차(12월 20일) [디지몬 어드벤처] 참여 신청 : 치지직",
+      "snippet": "놈웨의 과몰입만화방 4회차(12월 20일) [디지몬 어드벤처] 참여 신청 : 치지직 네이버 게임",
+      "source": "네이버 게임",
+      "source_badge": "네이버",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44NktCQ3ZBNXBvT05wVFE3eHFKUEh3WUNscUtKeWJMVTFIVk9kUVVVSUZ1Z3BTRVU1UFV4OFg5YVZ2ZGxZVkNZSElXck54QUV2SGFyTERLVXVxWXhRUlROa2xLZ1MxRlk?oc=5",
+      "image": null,
+      "timestamp": 1796378810,
+      "created_at": "2026-12-04 19:06"
+    },
+    {
+      "id": "26049cd1a0026d0389c77654f4c23b47",
+      "title": "[해외뉴스] 디지몬 월드 3",
+      "snippet": "Digimon World 3 Kotaku",
+      "source": "Kotaku",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MTDV6LVlBNHYyYmVJaGJBblpkUTB3V004clVmZWxOOS04c21tdWY4Z1JUeU5RSktXR0xJUnQxTWhOQjJHTWFjMFhrazF6b2JNQ0pEbHl0X2l6VWxEQWc4?oc=5",
+      "image": null,
+      "timestamp": 1796338375,
+      "created_at": "2026-12-04 07:52",
+      "title_orig": "Digimon World 3"
+    },
     {
       "id": "47909733cbe3a1ab40ff1e1513ece00e",
       "title": "[공식] 디지몬 도감에 새로 텐코몬, 세카몬, 유키나몬을 추가!",
@@ -150,6 +192,21 @@
       "created_at": "2026-12-04 00:00",
       "title_orig": "デジモン図鑑に、新たにテンコモン、セッカモン、ユキナモンを追加！",
       "title_ja": "デジモン図鑑に、新たにテンコモン、セッカモン、ユキナモンを追加！"
+    },
+    {
+      "id": "a90dded2aeec2df3c4bd03f6879bdb95",
+      "title": "[공식] 디지몬 POP-UP 이와테·미야기 회장 개최 중!",
+      "snippet": "디지몬 공식 사이트 ニュース",
+      "source": "digimon.net",
+      "source_badge": "디지몬웹",
+      "category": "game",
+      "category_name": "일반/뉴스",
+      "link": "https://digimon.net/topic/detail.php?id=2121",
+      "image": null,
+      "timestamp": 1796310000,
+      "created_at": "2026-12-04 00:00",
+      "title_orig": "デジモンPOP-UP岩手・宮城会場開催中！",
+      "title_ja": "デジモンPOP-UP岩手・宮城会場開催中！"
     },
     {
       "id": "08f6c0ba5b12945c77c5e2d589b75734",
@@ -179,6 +236,36 @@
       "created_at": "2026-12-03 19:00",
       "title_orig": "【期間限定公開】デジモンユニバース アプリモンスターズ 第10話「アプモンたちのあこがれ！伝説のセブンコード会！」",
       "title_ja": "【期間限定公開】デジモンユニバース アプリモンスターズ 第10話「アプモンたちのあこがれ！伝説のセブンコード会！」"
+    },
+    {
+      "id": "03f631673227a91a674368477f19b21a",
+      "title": "[일본뉴스] 【디지몬 UP】 추천 파트너 | 첫 디지몬을 고르는 법",
+      "snippet": "【デジモンUP】おすすめパートナー | 最初のデジモンの選び方 GameWith",
+      "source": "GameWith",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ET3UzaFVLVmtHMzN2V1k2MUJOUFdDaVJnLUctc1p3d0RUb205Uk9WZjBTSGRvbHFmd2x0ZU5TRHhVaUJjLUFsOGlzODY?oc=5",
+      "image": null,
+      "timestamp": 1796288846,
+      "created_at": "2026-12-03 18:07",
+      "title_orig": "【デジモンUP】おすすめパートナー | 最初のデジモンの選び方",
+      "title_ja": "【デジモンUP】おすすめパートナー | 最初のデジモンの選び方"
+    },
+    {
+      "id": "3774a4d19dfe7cab26a657c3b48a28d0",
+      "title": "[일본뉴스] 【디지몬 UP】 리세마라 방법",
+      "snippet": "【デジモンUP】リセマラのやり方 GameWith",
+      "source": "GameWith",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9pN05iWGRmT2RyX2FhSS00NFpzY3dNN0l5Q0lSYmtCRkxJU2YzZEVLTzlHbVNQTGdWM3B1UXVpdDMwWU1fVUZNLUNRQnI?oc=5",
+      "image": null,
+      "timestamp": 1796288781,
+      "created_at": "2026-12-03 18:06",
+      "title_orig": "【デジモンUP】リセマラのやり方",
+      "title_ja": "【デジモンUP】リセマラのやり方"
     },
     {
       "id": "36e50bb2028f8db2eb4c27614ac6d8c8",
@@ -237,6 +324,19 @@
       "title_orig": "Digimon World Re:Digitize: Decode [Rina] Part 19 Meramon joins the City!"
     },
     {
+      "id": "0cdebb19c27e688875796a9e5ddf0271",
+      "title": "[트윗] 【추천 상품💿/#CD】 #디지몬 #디지몬어드벤처 『その先へ』 / 미야자키 아유미 극장판 『디지몬 어드벤처 LAST EVOLUTION:인연』의 감동을 더해주는 삽입곡 「その先へ」🎶✨ 타이틀곡을 비롯해 「すれ違う未来」와 각 곡의 OFF VOCAL 버전까지 총 4곡 수록💿 \"우리들은, 계 - X",
+      "snippet": "X(트위터) 디지몬 공식/굿즈 속보 트윗입니다.",
+      "source": "X(트위터)",
+      "source_badge": "X(트위터)",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xS0xNY280U1lyX1lDTG5sRWNlcjMtRXRYaGhuZ2JCd282elcxU2h4dFB6bXNjUGRYLXpNU0N2Y1JNbG5GLU1DTmhfSXNFNGdid0hPT21GMUljT2tvRXZ1WnNvRkgwMm5SVDloM1RQNA?oc=5",
+      "image": null,
+      "timestamp": 1796205600,
+      "created_at": "2026-12-02 19:00"
+    },
+    {
       "id": "9d6b9ba0f511bee8dfeb4c6ba4f1cc42",
       "title": "[일본뉴스] 진지하게 일하고 있습니다【디지몬 타임 스트랭저】#60",
       "snippet": "真面目に仕事してます【デジモンタイムストレンジャー】#６０ YouTube",
@@ -280,6 +380,21 @@
       "created_at": "2026-12-02 17:40",
       "title_orig": "「デジモン」ドットフィギュアチャーム第2弾！グレイモンやパタモンなど全6種、ロゴプレートのWチャーム仕様ガシャポンが12月第3週発売（インサイド）",
       "title_ja": "「デジモン」ドットフィギュアチャーム第2弾！グレイモンやパタモンなど全6種、ロゴプレートのWチャーム仕様ガシャポンが12月第3週発売（インサイド）"
+    },
+    {
+      "id": "c31306ace103e97673d71b8d26cba4b0",
+      "title": "[일본뉴스] 「디지몬」 도트 피규어 참 제2탄! 그레이몬과 파타몬 등 전 6종, 로고 플레이트 W참 사양 가샤폰이 12월 셋째 주 발매 (인사이드)",
+      "snippet": "「デジモン」ドットフィギュアチャーム第2弾！グレイモンやパタモンなど全6種、ロゴプレートのWチャーム仕様ガシャポンが12月第3週発売 (インサイド) Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ0tTbTgzUDY4alZrMzc5V3B1ZVh1YmZEVU9ERmJHZ25YUWVXNVJ3eUhuUnRoZzFRZEE1NEtTSmVFNTVEMzNlaDgzX09Nd2p3andlSEVWM1BldUo4T3pWSHJGQV96dVpPbWtiUW1lQ1ZZSVlaTnlvYndNNFBUUmkwcFVFTGpsemxOUjAxY0lB?oc=5",
+      "image": null,
+      "timestamp": 1796200803,
+      "created_at": "2026-12-02 17:40",
+      "title_orig": "「デジモン」ドットフィギュアチャーム第2弾！グレイモンやパタモンなど全6種、ロゴプレートのWチャーム仕様ガシャポンが12月第3週発売 (インサイド)",
+      "title_ja": "「デジモン」ドットフィギュアチャーム第2弾！グレイモンやパタモンなど全6種、ロゴプレートのWチャーム仕様ガシャポンが12月第3週発売 (インサイド)"
     },
     {
       "id": "324fa6978802f9adcc500fb11f0bf083",
@@ -1353,21 +1468,6 @@
       "title_ja": "オンラインカードゲーム「デジモンアリシオン」が正式リリース！バトルイベント「バトルカーニバル Ver.デュークモン」も11月26日より開催"
     },
     {
-      "id": "f58686c5cea41eb1064eb3a926f6500d",
-      "title": "[일본뉴스] 『디지몬 카드 게임』을 스마트폰으로 즐길 수 있는 앱 『디지몬 아리시온』이 오늘 11월 25일부터 갑자기 정식 출시!",
-      "snippet": "『デジモンカードゲーム』をスマホで楽しめるアプリ『デジモンアリシオン』が本日11月25日よりいきなり正式リリース！ 電ファミニコゲーマー",
-      "source": "電ファミニコゲーマー",
-      "source_badge": "일본뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0RVdacDlaSEsxNHowcGZPWGFhZXl6dk14MV9TMHRrWW1CXzRDUWtTNzUteThwNmNiOTZmX0hwYXJLeWZWdGI0YndmY0ZnSEZQb0RmbFVjbXNUZw?oc=5",
-      "image": null,
-      "timestamp": 1795604400,
-      "created_at": "2026-11-25 20:00",
-      "title_orig": "『デジモンカードゲーム』をスマホで楽しめるアプリ『デジモンアリシオン』が本日11月25日よりいきなり正式リリース！",
-      "title_ja": "『デジモンカードゲーム』をスマホで楽しめるアプリ『デジモンアリシオン』が本日11月25日よりいきなり正式リリース！"
-    },
-    {
       "id": "7ebcd946c7c194ed897bdfeb4a7fb6aa",
       "title": "[일본뉴스] 『디지몬 아리시온』 서비스 개시! 전 세계 183개 지역에서 정식 출시",
       "snippet": "『デジモンアリシオン』配信開始！ 全世界183地域で正式リリース 電撃オンライン",
@@ -1424,6 +1524,21 @@
       "created_at": "2026-11-25 17:06",
       "title_orig": "【デジモンUP】太刀川ミミ＆パルモンは引くべき？",
       "title_ja": "【デジモンUP】太刀川ミミ＆パルモンは引くべき？"
+    },
+    {
+      "id": "f58686c5cea41eb1064eb3a926f6500d",
+      "title": "[일본뉴스] 『디지몬 카드 게임』을 스마트폰으로 즐길 수 있는 앱 『디지몬 아리시온』이 오늘 11월 25일부터 갑자기 정식 출시!",
+      "snippet": "『デジモンカードゲーム』をスマホで楽しめるアプリ『デジモンアリシオン』が本日11月25日よりいきなり正式リリース！ 電ファミニコゲーマー",
+      "source": "電ファミニコゲーマー",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0RVdacDlaSEsxNHowcGZPWGFhZXl6dk14MV9TMHRrWW1CXzRDUWtTNzUteThwNmNiOTZmX0hwYXJLeWZWdGI0YndmY0ZnSEZQb0RmbFVjbXNUZw?oc=5",
+      "image": null,
+      "timestamp": 1795593600,
+      "created_at": "2026-11-25 17:00",
+      "title_orig": "『デジモンカードゲーム』をスマホで楽しめるアプリ『デジモンアリシオン』が本日11月25日よりいきなり正式リリース！",
+      "title_ja": "『デジモンカードゲーム』をスマホで楽しめるアプリ『デジモンアリシオン』が本日11月25日よりいきなり正式リリース！"
     },
     {
       "id": "a68ecd527dda0e9e6dc5fb4a0d9b5ec0",
@@ -2037,6 +2152,21 @@
       "title_ja": "『たまごっち』でデジモンを、『デジモン』でたまごっちを育成。それぞれ入れ替わった30周年記念ホビーが予約開始"
     },
     {
+      "id": "63c762b5e2d3d8fba624baaa55d52cf3",
+      "title": "[일본뉴스] 축 30주년! 디지몬과 다마고치가 뒤바뀌어 버렸다!? 각각의 캐릭터를 육성할 수 있는 기념 세트가 등장!",
+      "snippet": "祝30周年！デジモンとたまごっちが入れ替わっちゃった！？ それぞれのキャラクターを育成できる記念セットが登場！ Newscast.jp",
+      "source": "Newscast.jp",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nSHhfSDRUVVowbUxJaDA0T0ZFVEJzV0pVZWcxQk9Qc3NhWGN6M2JJSlpZSXVLYzR5NXBTb1B4YUctQ3F2STVmREtIM2t6d2c?oc=5",
+      "image": null,
+      "timestamp": 1795420800,
+      "created_at": "2026-11-23 17:00",
+      "title_orig": "祝30周年！デジモンとたまごっちが入れ替わっちゃった！？ それぞれのキャラクターを育成できる記念セットが登場！",
+      "title_ja": "祝30周年！デジモンとたまごっちが入れ替わっちゃった！？ それぞれのキャラクターを育成できる記念セットが登場！"
+    },
+    {
       "id": "5d3ffe3c2592b946d90eb16ea9a2b993",
       "title": "[일본뉴스] 디지몬과 다마고치가 서로 바뀌어 버렸다!? 30주년 특별 기념 세트 등장",
       "snippet": "デジモンとたまごっちが入れ替わっちゃった!? 30周年特別記念セットが登場 電撃オンライン",
@@ -2163,21 +2293,6 @@
       "category": "general",
       "category_name": "일반/뉴스",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBHbTlCbWpzaUNaSGN2YktHZUNOeE5zNnlWX2thQmhPMXVhbVljdXdMY1RTMmtvR29CZTdYaFlMX0J6YndJRjJvWDBBbEluUQ?oc=5",
-      "image": null,
-      "timestamp": 1795395600,
-      "created_at": "2026-11-23 10:00",
-      "title_orig": "祝30周年！デジモンとたまごっちが入れ替わっちゃった！？ それぞれのキャラクターを育成できる記念セットが登場！",
-      "title_ja": "祝30周年！デジモンとたまごっちが入れ替わっちゃった！？ それぞれのキャラクターを育成できる記念セットが登場！"
-    },
-    {
-      "id": "63c762b5e2d3d8fba624baaa55d52cf3",
-      "title": "[일본뉴스] 축 30주년! 디지몬과 다마고치가 뒤바뀌어 버렸다!? 각각의 캐릭터를 육성할 수 있는 기념 세트가 등장!",
-      "snippet": "祝30周年！デジモンとたまごっちが入れ替わっちゃった！？ それぞれのキャラクターを育成できる記念セットが登場！ Newscast.jp",
-      "source": "Newscast.jp",
-      "source_badge": "일본뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nSHhfSDRUVVowbUxJaDA0T0ZFVEJzV0pVZWcxQk9Qc3NhWGN6M2JJSlpZSXVLYzR5NXBTb1B4YUctQ3F2STVmREtIM2t6d2c?oc=5",
       "image": null,
       "timestamp": 1795395600,
       "created_at": "2026-11-23 10:00",
@@ -3273,6 +3388,21 @@
       "title_ja": "『デジモンテイマーズ』25周年＆『デジモンセイバーズ』20周年記念POPUP SHOPがグランエンタス秋葉原で開催決定！"
     },
     {
+      "id": "81ab9babce8296b54ded56c09dd7c39c",
+      "title": "[하비뉴스] 『디지몬 테이머즈』 25주년 & 『디지몬 세이버즈』 20주년 기념 POPUP SHOP이 그란엔터스 아키하바라에서 2026년 11월 21일(토)부터 개최! 새로 그린 신규 일러스트 굿즈 등을 판매",
+      "snippet": "『デジモンテイマーズ』25周年＆『デジモンセイバーズ』20周年記念POPUP SHOPがグランエンタス秋葉原で2026年11月21日（土）より開催！新規描き下ろしイラストグッズなどを販売 電撃ホビーウェブ",
+      "source": "전격하비",
+      "source_badge": "하비뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uUFZoazc5T2NpMEZ0SmQ5XzA1VS0wY0xiOVdJZ3lMTWM3aFIzbVlVM0doTVdGN0xJbDlEeXBWMGFFUTJaeTFHb2ZRek5hY1pR?oc=5",
+      "image": null,
+      "timestamp": 1794816000,
+      "created_at": "2026-11-16 17:00",
+      "title_orig": "『デジモンテイマーズ』25周年＆『デジモンセイバーズ』20周年記念POPUP SHOPがグランエンタス秋葉原で2026年11月21日（土）より開催！新規描き下ろしイラストグッズなどを販売",
+      "title_ja": "『デジモンテイマーズ』25周年＆『デジモンセイバーズ』20周年記念POPUP SHOPがグランエンタス秋葉原で2026年11月21日（土）より開催！新規描き下ろしイラストグッズなどを販売"
+    },
+    {
       "id": "2ee6a74aca3267df69313f1098406420",
       "title": "[일본뉴스] 「디지몬 알리시온」의 정보 프로그램 「디지아리 타임즈」에서 「디지몬 세이버즈」에 등장하는 캐릭터를 다수 수록한 카드 팩 해금! 배틀 이벤트 정보도",
       "snippet": "「デジモンアリシオン」の情報番組「デジアリタイムズ」で「デジモンセイバーズ」に登場するキャラを多数収録したカードパックが解禁！バトルイベントの情報も 千葉テレビ放送",
@@ -3401,21 +3531,6 @@
       "created_at": "2026-11-16 12:37",
       "title_orig": "TVアニメ『僕らが選んだベストアドベンチャー』Episode.7のあらすじ公開！ ヴァンデモン配下のデジモンたちの非道に、ミミの怒りが頂点に達し…",
       "title_ja": "TVアニメ『僕らが選んだベストアドベンチャー』Episode.7のあらすじ公開！ ヴァンデモン配下のデジモンたちの非道に、ミミの怒りが頂点に達し…"
-    },
-    {
-      "id": "81ab9babce8296b54ded56c09dd7c39c",
-      "title": "[하비뉴스] 『디지몬 테이머즈』 25주년 & 『디지몬 세이버즈』 20주년 기념 POPUP SHOP이 그란엔터스 아키하바라에서 2026년 11월 21일(토)부터 개최! 새로 그린 신규 일러스트 굿즈 등을 판매",
-      "snippet": "『デジモンテイマーズ』25周年＆『デジモンセイバーズ』20周年記念POPUP SHOPがグランエンタス秋葉原で2026年11月21日（土）より開催！新規描き下ろしイラストグッズなどを販売 電撃ホビーウェブ",
-      "source": "전격하비",
-      "source_badge": "하비뉴스",
-      "category": "game",
-      "category_name": "신작/공식속보",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uUFZoazc5T2NpMEZ0SmQ5XzA1VS0wY0xiOVdJZ3lMTWM3aFIzbVlVM0doTVdGN0xJbDlEeXBWMGFFUTJaeTFHb2ZRek5hY1pR?oc=5",
-      "image": null,
-      "timestamp": 1794798281,
-      "created_at": "2026-11-16 12:04",
-      "title_orig": "『デジモンテイマーズ』25周年＆『デジモンセイバーズ』20周年記念POPUP SHOPがグランエンタス秋葉原で2026年11月21日（土）より開催！新規描き下ろしイラストグッズなどを販売",
-      "title_ja": "『デジモンテイマーズ』25周年＆『デジモンセイバーズ』20周年記念POPUP SHOPがグランエンタス秋葉原で2026年11月21日（土）より開催！新規描き下ろしイラストグッズなどを販売"
     },
     {
       "id": "a01fc474b9a728225663187e141f8346",
@@ -3714,6 +3829,19 @@
       "created_at": "2026-11-15 17:00"
     },
     {
+      "id": "ec3a9d7a3a2f28554775ee66582042ee",
+      "title": "[트윗] We've opened our official Korean account! Check it out! ▼공식 디지몬 알리시온 https://t.co/orfE6CYsWo - X",
+      "snippet": "X(트위터) 디지몬 공식/굿즈 속보 트윗입니다.",
+      "source": "X(트위터)",
+      "source_badge": "X(트위터)",
+      "category": "sns",
+      "category_name": "SNS/해외",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yU3o5T21McmhJWFpzcUVPNHlOMWJwb2RKYmRJUFZNM0dlTXdsWmlRRnRtOGY0bklLTVpJM0xRcXppRTM3Ni01ZUtwd09WSUR2cFB5aEpxb1JvdlF6RzVVOXdZcHYyeGc?oc=5",
+      "image": null,
+      "timestamp": 1794729600,
+      "created_at": "2026-11-15 17:00"
+    },
+    {
       "id": "8c3d52479261e7433e9fe1e6115386e7",
       "title": "[디지카] 클라스터",
       "snippet": "클라스터 digimoncard.io",
@@ -3739,19 +3867,6 @@
       "timestamp": 1794722851,
       "created_at": "2026-11-15 15:07",
       "title_orig": "Tamer Card Kanata Preview for Digimon Card Game Booster Set 27"
-    },
-    {
-      "id": "ec3a9d7a3a2f28554775ee66582042ee",
-      "title": "[트윗] We've opened our official Korean account! Check it out! ▼공식 디지몬 알리시온 https://t.co/orfE6CYsWo - X",
-      "snippet": "X(트위터) 디지몬 공식/굿즈 속보 트윗입니다.",
-      "source": "X(트위터)",
-      "source_badge": "X(트위터)",
-      "category": "sns",
-      "category_name": "SNS/해외",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yU3o5T21McmhJWFpzcUVPNHlOMWJwb2RKYmRJUFZNM0dlTXdsWmlRRnRtOGY0bklLTVpJM0xRcXppRTM3Ni01ZUtwd09WSUR2cFB5aEpxb1JvdlF6RzVVOXdZcHYyeGc?oc=5",
-      "image": null,
-      "timestamp": 1794717382,
-      "created_at": "2026-11-15 13:36"
     },
     {
       "id": "fd095dde28a8e90a2e58adb68387067e",
@@ -11588,6 +11703,20 @@
       "title_ja": "第158回デジ民投票スタート"
     },
     {
+      "id": "94ca345617ae82529ff9084d57bb3bf7",
+      "title": "[해외뉴스] 디지몬 비트브레이크 애니메이션, 신규 비주얼로 최종회 예고",
+      "snippet": "Digimon Beatbreak Anime Teases Final Episode with New Visual IMDb",
+      "source": "IMDb",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sd01PeVUyU0pqT1dhbUVmc3NQRFFYMDJjUEFkaE55UnYyUmd5TXpIb1pRMEFtdkE4QUhzT0xBN1BMQUxFVkg4LTVRM1R3LXhOMjVkLTJ5b1FOcHhXc2JpTTJLQXg?oc=5",
+      "image": null,
+      "timestamp": 1790037637,
+      "created_at": "2026-09-22 09:40",
+      "title_orig": "Digimon Beatbreak Anime Teases Final Episode with New Visual"
+    },
+    {
       "id": "0ab6e8c6a56ec1ecfb592c27bc70778f",
       "title": "[디지카] 사이버펑크 토너먼트 결과",
       "snippet": "Cyberpunk Tournament Results Egman Deck Builder",
@@ -12199,6 +12328,19 @@
       "created_at": "2026-09-09 16:00"
     },
     {
+      "id": "0ad0dd09d33de10adac8bdc6abd7b835",
+      "title": "[인스타] 디지몬 카드 3탄 출시라니?! 일본 온라인에서 9월10일부터 24일까지 판매 예정이라고 합니다! (배송은 26년12월 하순 예정) 정말 요즘 너무 디지몬 축복이 흐어ㅓ✨✨ #디지몬 #digimon #デジモン #가챠 #덕질",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "figure",
+      "category_name": "피규어/굿즈",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oaklmcE00cEhDS2FDRFZSZnZ4UXV5a3ozdnZLLUo2UER3ZGZZQ3hPaERfS2Jyamg4WGl1RDBRbzkwUmtUY2hQaUpwV0RKUktzYkE?oc=5",
+      "image": null,
+      "timestamp": 1788937200,
+      "created_at": "2026-09-09 16:00"
+    },
+    {
       "id": "d8d066dc4ef0d5f228e04ebaea48457f",
       "title": "[트윗] 아구몬 등에 업혀 동네 한 바퀴🦖👧🏻 성지순례 코스가 된 바로 그 장면 👾9월 16일 메가박스 단독 개봉👾 #디지몬어드벤처 #디지몬어드벤처극장판 #디지몬어드벤처운명적만남 #디지몬어드벤처우리들의워게임 - X",
       "snippet": "X(트위터) 디지몬 공식/굿즈 속보 트윗입니다.",
@@ -12336,21 +12478,6 @@
       "created_at": "2026-09-06 09:57",
       "title_orig": "ブラキモン | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク",
       "title_ja": "ブラキモン | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク"
-    },
-    {
-      "id": "cfacad211616ced1eafc04ff85193441",
-      "title": "[일본뉴스] 「신대응 감사」의 목소리도, 복각 디지바이스의 통신 오류에 왜 어댑터 배포로 대응했는가",
-      "snippet": "「神対応感謝」の声も、復刻デジヴァイスの通信不具合になぜアダプター配布で応じたのか shiritomo",
-      "source": "shiritomo",
-      "source_badge": "일본뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE94emNQVGhfU2NMaDBJbUstZFFZQTNmSG00Qjdsc1NvR2JxZ0kxSWVKX3VxQWw3dmp6a0lWRkVWOVRWVmEwLWFF?oc=5",
-      "image": null,
-      "timestamp": 1788591600,
-      "created_at": "2026-09-05 16:00",
-      "title_orig": "「神対応感謝」の声も、復刻デジヴァイスの通信不具合になぜアダプター配布で応じたのか",
-      "title_ja": "「神対応感謝」の声も、復刻デジヴァイスの通信不具合になぜアダプター配布で応じたのか"
     },
     {
       "id": "93cfb36216af4fc9dd9fc863dc0b10d3",
