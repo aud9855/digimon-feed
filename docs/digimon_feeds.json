@@ -1,64 +1,65 @@
 {
-  "last_updated": "2026-12-05 07:54:37",
-  "total_count": 884,
+  "last_updated": "2026-12-05 13:00:30",
+  "total_count": 880,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.7
+      "seconds": 1.5
     },
     {
       "name": "Google News (EN)",
-      "count": 33,
+      "count": 32,
       "errors": 0,
-      "seconds": 1.6
+      "seconds": 1.4
     },
     {
       "name": "Google News (JA)",
       "count": 34,
       "errors": 0,
-      "seconds": 1.6
+      "seconds": 1.3
     },
     {
       "name": "루리웹 모형정보",
-      "count": 32,
-      "errors": 0,
-      "seconds": 2.2
+      "count": 0,
+      "errors": 4,
+      "seconds": 128.1,
+      "last_error": "Ruliweb (디지바이스) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017?search_type=subject&search_key=%EB%94%94%EC%A7%80%EB%B0%94%EC%9D%B4%EC%8A%A4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=44"
     },
     {
       "name": "디시 디지몬",
       "count": 0,
       "errors": 1,
-      "seconds": 0.9,
+      "seconds": 0.7,
       "last_error": "DC digimon HTTP 403"
     },
     {
       "name": "디시 디지카",
       "count": 0,
       "errors": 1,
-      "seconds": 1.0,
+      "seconds": 0.7,
       "last_error": "DC tcg_digimon HTTP 404"
     },
     {
       "name": "TCG 포털",
       "count": 11,
       "errors": 0,
-      "seconds": 1.1
+      "seconds": 0.8
     },
     {
       "name": "WithTheWill",
       "count": 0,
       "errors": 1,
-      "seconds": 0.2,
+      "seconds": 0.1,
       "last_error": "WithTheWill crawling failed: 403 Client Error: Forbidden for url: https://withthewill.net/forums/announcements-and-news.10/index.rss"
     },
     {
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "YouTube",
@@ -74,9 +75,9 @@
     },
     {
       "name": "Instagram",
-      "count": 75,
+      "count": 73,
       "errors": 0,
-      "seconds": 3.0
+      "seconds": 2.5
     },
     {
       "name": "하비 매체",
@@ -88,49 +89,50 @@
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9
+      "seconds": 0.8
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.5
+      "seconds": 0.9
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 31,
       "errors": 0,
-      "seconds": 2.8
+      "seconds": 1.7
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 22,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.1
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.2
     },
     {
       "name": "루리웹 게임·애니",
-      "count": 24,
-      "errors": 0,
-      "seconds": 1.7
+      "count": 0,
+      "errors": 3,
+      "seconds": 96.1,
+      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015?search_type=subject&search_key=디지몬) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015?search_type=subject&search_key=%EB%94%94%EC%A7%80%EB%AA%AC (Caused by Con"
     },
     {
       "name": "아카라이브",
       "count": 0,
       "errors": 0,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.6
+      "seconds": 0.4
     }
   ],
   "feeds": [
@@ -2220,6 +2222,21 @@
       "title_ja": "祝30周年！デジモンとたまごっちが入れ替わっちゃった！？ それぞれのキャラクターを育成できる記念セットが登場！"
     },
     {
+      "id": "44f839f5fafa5ef5767999f111f2c990",
+      "title": "[일본뉴스] 『디지몬』과 『다마고치』가 각각 서로 바뀐 기념 세트 예약 개시. '아구몬치'나 '마메치몬' 등의 다마고치나 디지몬 육성을 즐길 수 있다",
+      "snippet": "『デジモン』と『たまごっち』がそれぞれ入れ替わった記念セットが予約開始。「アグモンっち」や「マメチモン」などのたまごっちやデジモンの育成が楽しめる 電ファミニコゲーマー",
+      "source": "電ファミニコゲーマー",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81MFJCdVNsV3JKV2hsZTVOYWU0WlVrTTR3Z1hxSmhJVGRlcV8xSmtNbFFJa25wN2RhMW1xVmJlcG9lLU9feURBeHpiN1NFeU9CanZKY1V6MFE?oc=5",
+      "image": null,
+      "timestamp": 1795420800,
+      "created_at": "2026-11-23 17:00",
+      "title_orig": "『デジモン』と『たまごっち』がそれぞれ入れ替わった記念セットが予約開始。「アグモンっち」や「マメチモン」などのたまごっちやデジモンの育成が楽しめる",
+      "title_ja": "『デジモン』と『たまごっち』がそれぞれ入れ替わった記念セットが予約開始。「アグモンっち」や「マメチモン」などのたまごっちやデジモンの育成が楽しめる"
+    },
+    {
       "id": "5d3ffe3c2592b946d90eb16ea9a2b993",
       "title": "[일본뉴스] 디지몬과 다마고치가 서로 바뀌어 버렸다!? 30주년 특별 기념 세트 등장",
       "snippet": "デジモンとたまごっちが入れ替わっちゃった!? 30周年特別記念セットが登場 電撃オンライン",
@@ -2291,21 +2308,6 @@
       "created_at": "2026-11-23 12:28",
       "title_orig": "祝30周年記念セット‼ DIGIMON TAMAGOTCHI＆TAMAGOTCHI DIGIMON",
       "title_ja": "祝30周年記念セット‼ DIGIMON TAMAGOTCHI＆TAMAGOTCHI DIGIMON"
-    },
-    {
-      "id": "44f839f5fafa5ef5767999f111f2c990",
-      "title": "[일본뉴스] 『디지몬』과 『다마고치』가 각각 서로 바뀐 기념 세트 예약 개시. '아구몬치'나 '마메치몬' 등의 다마고치나 디지몬 육성을 즐길 수 있다",
-      "snippet": "『デジモン』と『たまごっち』がそれぞれ入れ替わった記念セットが予約開始。「アグモンっち」や「マメチモン」などのたまごっちやデジモンの育成が楽しめる 電ファミニコゲーマー",
-      "source": "電ファミニコゲーマー",
-      "source_badge": "일본뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81MFJCdVNsV3JKV2hsZTVOYWU0WlVrTTR3Z1hxSmhJVGRlcV8xSmtNbFFJa25wN2RhMW1xVmJlcG9lLU9feURBeHpiN1NFeU9CanZKY1V6MFE?oc=5",
-      "image": null,
-      "timestamp": 1795404480,
-      "created_at": "2026-11-23 12:28",
-      "title_orig": "『デジモン』と『たまごっち』がそれぞれ入れ替わった記念セットが予約開始。「アグモンっち」や「マメチモン」などのたまごっちやデジモンの育成が楽しめる",
-      "title_ja": "『デジモン』と『たまごっち』がそれぞれ入れ替わった記念セットが予約開始。「アグモンっち」や「マメチモン」などのたまごっちやデジモンの育成が楽しめる"
     },
     {
       "id": "86990d2c05a58fc63dcab92c0c654927",
@@ -12471,66 +12473,6 @@
       "image": null,
       "timestamp": 1788678000,
       "created_at": "2026-09-06 16:00"
-    },
-    {
-      "id": "3864c8d4a766cd74695c022252557990",
-      "title": "[일본뉴스] 트리케라몬 | CHARACTER | DIGIMON BEATBREAK - 디지몬 비트브레이크",
-      "snippet": "トリケラモン | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク 東映アニメーション",
-      "source": "東映アニメーション",
-      "source_badge": "일본뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVnR6a2RYN0tDWWFFRDBlVGVxZUhrT1ZQS0tUb0oxS2xIRlFZaWhMLWxuaEM5STMzenczLTJhVldBcDB1eVNGMGo1OU1jWEpvSE9ZekhFYldiZWw1ZGpxc1dkdFpGNEc0dlhrM0Q3cFMxemNPTnRVa09xUWJBcy14TQ?oc=5",
-      "image": null,
-      "timestamp": 1788666165,
-      "created_at": "2026-09-06 12:42",
-      "title_orig": "トリケラモン | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク",
-      "title_ja": "トリケラモン | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク"
-    },
-    {
-      "id": "cf955660d7c510439db5dcd11382e303",
-      "title": "[일본뉴스] 니시노 센카 | CHARACTER | DIGIMON BEATBREAK - 디지몬 비트브레이크",
-      "snippet": "西野センカ | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク 東映アニメーション",
-      "source": "東映アニメーション",
-      "source_badge": "일본뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxV1hPb0VfeHg2M3pIbmJxcmR3N3d2MjZEb0tJbFZrSS1CTHg3LTFwXzl0LWVaWUlVUC1GNzBpMUlua2ZIVnd6VXl4cUZLQXdMN0JCalIwbUpGRllvdlNrNWRlV0NteUlyU05sR2xDOVFUYUZ6YkJB?oc=5",
-      "image": null,
-      "timestamp": 1788665079,
-      "created_at": "2026-09-06 12:24",
-      "title_orig": "西野センカ | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク",
-      "title_ja": "西野センカ | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク"
-    },
-    {
-      "id": "1090d592380b35b4549ae18aed5cd945",
-      "title": "[일본뉴스] 텐마 타스크 | CHARACTER | DIGIMON BEATBREAK - 디지몬 비트브레이크",
-      "snippet": "天馬タスク | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク 東映アニメーション",
-      "source": "東映アニメーション",
-      "source_badge": "일본뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KcXF0Y204TW0tclNXT0RNVnRZX3ZaMU1tQk5BR3BlU05EN3RnaTZMX083YjY3ZUc0WnBCNlM2dlpJbXdsSkxEWHkzYl9MQXBmci16LXlnM2JMR2VDR0pyT3pndkNLa0Q0REVrc0d4MGJFLWhCdnVj?oc=5",
-      "image": null,
-      "timestamp": 1788664888,
-      "created_at": "2026-09-06 12:21",
-      "title_orig": "天馬タスク | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク",
-      "title_ja": "天馬タスク | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク"
-    },
-    {
-      "id": "d9877bdf42b43ad54df97fcf5b5e0c78",
-      "title": "[일본뉴스] 브라키몬 | CHARACTER | DIGIMON BEATBREAK - 디지몬 비트브레이크",
-      "snippet": "ブラキモン | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク 東映アニメーション",
-      "source": "東映アニメーション",
-      "source_badge": "일본뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVVVFZUpLcmlzVDRhUHp6RnZlbk02cTgyd1lfSTh5WXppd2xvY25TWC1CVjJQRW5IZkxPVm5wQWpFTmNxczZabkVxZFhLVWtGM2E0bEp2bkg0aTV0ejl3YU1meVF6Z25WZXlyX1RWMVhCN1k1eUdWR2hOa2VSbWpVeA?oc=5",
-      "image": null,
-      "timestamp": 1788656256,
-      "created_at": "2026-09-06 09:57",
-      "title_orig": "ブラキモン | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク",
-      "title_ja": "ブラキモン | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク"
     },
     {
       "id": "93cfb36216af4fc9dd9fc863dc0b10d3",
