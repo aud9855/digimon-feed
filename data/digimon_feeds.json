@@ -1,19 +1,19 @@
 {
-  "last_updated": "2026-12-06 20:10:26",
-  "total_count": 889,
+  "last_updated": "2026-12-07 04:43:14",
+  "total_count": 891,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 1.8
     },
     {
       "name": "Google News (EN)",
       "count": 33,
       "errors": 0,
-      "seconds": 1.5
+      "seconds": 1.6
     },
     {
       "name": "Google News (JA)",
@@ -25,7 +25,7 @@
       "name": "루리웹 모형정보",
       "count": 32,
       "errors": 0,
-      "seconds": 2.9
+      "seconds": 1.9
     },
     {
       "name": "디시 디지몬",
@@ -38,14 +38,14 @@
       "name": "디시 디지카",
       "count": 0,
       "errors": 1,
-      "seconds": 0.9,
+      "seconds": 0.8,
       "last_error": "DC tcg_digimon HTTP 404"
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 1.0
+      "seconds": 1.1
     },
     {
       "name": "WithTheWill",
@@ -58,37 +58,37 @@
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 0.2
+      "seconds": 0.3
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.5
+      "seconds": 0.6
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.4
+      "seconds": 0.5
     },
     {
       "name": "Instagram",
       "count": 71,
       "errors": 0,
-      "seconds": 2.6
+      "seconds": 3.1
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 0.8
+      "seconds": 1.0
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9
+      "seconds": 0.8
     },
     {
       "name": "공식 뉴스 (digimon.net)",
@@ -100,40 +100,53 @@
       "name": "공식 상품 (digimon.net)",
       "count": 31,
       "errors": 0,
-      "seconds": 2.5
+      "seconds": 2.4
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 23,
       "errors": 0,
-      "seconds": 1.1
+      "seconds": 2.0
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.2
+      "seconds": 1.4
     },
     {
       "name": "루리웹 게임·애니",
-      "count": 25,
+      "count": 24,
       "errors": 0,
-      "seconds": 1.8
+      "seconds": 1.5
     },
     {
       "name": "아카라이브",
       "count": 0,
       "errors": 0,
-      "seconds": 0.2
+      "seconds": 0.3
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.4
+      "seconds": 0.5
     }
   ],
   "feeds": [
+    {
+      "id": "aa387685418516ceaff06e546e051a55",
+      "title": "[해외뉴스] Digimon World Re:Digitize: Decode [Rina] Part 21 Palmon joins the City!",
+      "snippet": "Digimon World Re:Digitize: Decode [Rina] Part 21 Palmon joins the City! YouTube",
+      "source": "YouTube",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5iWmlBM2JfSGFOc05kSE5nemRiemRkSW1rTkYtcEJKSGU4ZWhLeU9OQ2daTDVnaW8yWWc3WUViSTBjdw?oc=5",
+      "image": null,
+      "timestamp": 1796562001,
+      "created_at": "2026-12-06 22:00"
+    },
     {
       "id": "8c2decb2e5f8927e24dd37a1b313b42b",
       "title": "[애니뉴스] 디지몬 스토리: 타임 스트레인저, 바이오하자드 레퀴엠 외 다수의 게임이 2026 플레이스테이션 파트너 어워드 수상",
@@ -433,6 +446,19 @@
       "created_at": "2026-12-03 18:00",
       "title_orig": "【デジモンUP】ゲッコーモンの評価と性能",
       "title_ja": "【デジモンUP】ゲッコーモンの評価と性能"
+    },
+    {
+      "id": "d52e2665fd02bab63eab0f1a1c504036",
+      "title": "[일본뉴스] 【デジモンUP】デビモンの評価と性能",
+      "snippet": "【デジモンUP】デビモンの評価と性能 GameWith",
+      "source": "GameWith",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9rbFlEYWtXd01pZk9HUGYtQU9QcUFud1FWSkd6LXFRWTJfMHBnUllVY1BnN1VGdzFmekJORGppWUdzX0l2VmZGRzMzTVQ?oc=5",
+      "image": null,
+      "timestamp": 1796288388,
+      "created_at": "2026-12-03 17:59"
     },
     {
       "id": "36e50bb2028f8db2eb4c27614ac6d8c8",
@@ -1732,6 +1758,20 @@
       "timestamp": 1795593600,
       "created_at": "2026-11-25 17:00",
       "title_orig": "Digimon Alysion"
+    },
+    {
+      "id": "eacf8ad0e541842a9dec39805d2e3f28",
+      "title": "[해외뉴스] DIGIMON ALYSION 전 세계 183개 국가 및 지역에서 공식 출시!",
+      "snippet": "DIGIMON ALYSION Officially Launches in 183 Countries and Regions Worldwide! Yahoo Finance",
+      "source": "Yahoo Finance",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQmxrZklXRldMbUdFOHRHQjBpT09xWDRFV2FncExtbnZ4Nm13XzItODNfQlJPZ1MwVDJoUC1MRHMyaDlrWDdZX2FHTHU5YWVkcnAxb0ZFdkdSZ18ycEVfTHpPQzh1VTE2T0FVQzBDVllFM0FmbGxacEt5aW9VZldEZW9paFFLSHNlZHk0M3UyekJGak1fV2g3SVdyXzFOMlBBVk1KU2lYRjlJelk?oc=5",
+      "image": null,
+      "timestamp": 1795593600,
+      "created_at": "2026-11-25 17:00",
+      "title_orig": "DIGIMON ALYSION Officially Launches in 183 Countries and Regions Worldwide!"
     },
     {
       "id": "824f85f3c2bf0ec478123bd328bc6009",
@@ -12333,21 +12373,6 @@
       "image": null,
       "timestamp": 1789110000,
       "created_at": "2026-09-11 16:00"
-    },
-    {
-      "id": "bca4a35a30f1bbec36c9213924621c65",
-      "title": "[일본뉴스] 반다이남코 엔터테인먼트 공식 사이트",
-      "snippet": "バンダイナムコエンターテインメント公式サイト デジモンUP",
-      "source": "デジモンUP",
-      "source_badge": "일본뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vM1ZmUElUTVViVGRtQ3AyRmhlN01ZMFptSHFEcUtJZEhMWkk1a3lOWUZFTU93MkVJUlNvNkd1UVdVcENpZFkxTUJkVQ?oc=5",
-      "image": null,
-      "timestamp": 1789110000,
-      "created_at": "2026-09-11 16:00",
-      "title_orig": "バンダイナムコエンターテインメント公式サイト",
-      "title_ja": "バンダイナムコエンターテインメント公式サイト"
     },
     {
       "id": "9cafb7a0853994ea7bda7e66acf542ea",
