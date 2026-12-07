@@ -1,29 +1,29 @@
 {
-  "last_updated": "2026-12-07 10:42:11",
-  "total_count": 892,
+  "last_updated": "2026-12-07 19:44:19",
+  "total_count": 890,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.6
+      "seconds": 1.4
     },
     {
       "name": "Google News (EN)",
-      "count": 33,
+      "count": 34,
       "errors": 0,
-      "seconds": 1.5
+      "seconds": 1.3
     },
     {
       "name": "Google News (JA)",
-      "count": 33,
+      "count": 32,
       "errors": 0,
-      "seconds": 1.7
+      "seconds": 1.4
     },
     {
       "name": "루리웹 모형정보",
-      "count": 32,
+      "count": 31,
       "errors": 0,
       "seconds": 1.8
     },
@@ -38,7 +38,7 @@
       "name": "디시 디지카",
       "count": 0,
       "errors": 1,
-      "seconds": 0.9,
+      "seconds": 0.8,
       "last_error": "DC tcg_digimon HTTP 404"
     },
     {
@@ -58,13 +58,13 @@
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 0.3
+      "seconds": 0.2
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.6
+      "seconds": 0.5
     },
     {
       "name": "X(트위터)",
@@ -74,21 +74,21 @@
     },
     {
       "name": "Instagram",
-      "count": 71,
+      "count": 72,
       "errors": 0,
-      "seconds": 2.7
+      "seconds": 3.0
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9
+      "seconds": 0.8
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9
+      "seconds": 0.8
     },
     {
       "name": "공식 뉴스 (digimon.net)",
@@ -100,7 +100,7 @@
       "name": "공식 상품 (digimon.net)",
       "count": 31,
       "errors": 0,
-      "seconds": 2.2
+      "seconds": 2.4
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
@@ -112,13 +112,13 @@
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.2
+      "seconds": 1.1
     },
     {
       "name": "루리웹 게임·애니",
-      "count": 24,
+      "count": 23,
       "errors": 0,
-      "seconds": 1.0
+      "seconds": 1.4
     },
     {
       "name": "아카라이브",
@@ -130,7 +130,7 @@
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.6
+      "seconds": 0.4
     }
   ],
   "feeds": [
@@ -12471,6 +12471,32 @@
       "created_at": "2026-09-10 16:00"
     },
     {
+      "id": "9e177706912413972ba2d3fccb41918a",
+      "title": "[인스타] 사전 예약 서두르세요! 메가박스(@megaboxon)가 디지몬 팝콘통을 출시합니다🍿 영화 개봉을 맞아 선보이는 굿즈인데요. 아구몬부터 파피몬, 피요몬, 텐타몬 등 총 8종의 팝콘통과 키링이 랜덤으로 들어있어요. 디지몬 세대 에디터는 벌써부터 추억 돋고 반가운데요. 과",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "figure",
+      "category_name": "피규어/굿즈",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zaHBoN1Vxa2pWN0ZtclN5NFZaNmVzU0pzRDBhd1NIZ2dUTGI2Q0dDVGdJVWhaYndNd1c0YVdBeVExTzFGRmxnX1ZkWjk1bGtXNFE?oc=5",
+      "image": null,
+      "timestamp": 1789023600,
+      "created_at": "2026-09-10 16:00"
+    },
+    {
+      "id": "c005a55a7a5f51a29eeb6770666a687d",
+      "title": "[인스타] 🥚 이거 보자마자 추억 소환된 사람? 어릴 때 TV 앞에서 디지몬을 기다리던 ’선택받은 아이들‘이 어느새 어른이 됐는데요…👀 이번엔 메가박스에서 디지타마를 팝콘 버켓으로 만날 수 있다고 합니다! 버켓만 귀여운 게 아니라 디지몬 키링까지 함께 들어있고, 무려 8종 중",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "sns",
+      "category_name": "SNS/해외",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DcVFaWUJHMzdxYV9HbmhXY3hFaU9SMjNzbFBJdnVUdTQxcmJtMlZ1WUY5TnZDam16UU15eWllMGlFVWhFM2YzZE5ROGo3b3VjMXc?oc=5",
+      "image": null,
+      "timestamp": 1789023600,
+      "created_at": "2026-09-10 16:00"
+    },
+    {
       "id": "00c559d339a7962a0ca8bce22f335ac4",
       "title": "[루리웹] 디지몬 게임 공식 어카운트. 게시물 기재 오류 사과",
       "snippet": "루리웹 콘솔뉴스 디지몬 최신 소식입니다.",
@@ -12495,19 +12521,6 @@
       "image": null,
       "timestamp": 1788966000,
       "created_at": "2026-09-10 00:00"
-    },
-    {
-      "id": "9e177706912413972ba2d3fccb41918a",
-      "title": "[인스타] 사전 예약 서두르세요! 메가박스(@megaboxon)가 디지몬 팝콘통을 출시합니다🍿 영화 개봉을 맞아 선보이는 굿즈인데요. 아구몬부터 파피몬, 피요몬, 텐타몬 등 총 8종의 팝콘통과 키링이 랜덤으로 들어있어요. 디지몬 세대 에디터는 벌써부터 추억 돋고 반가운데요. 과",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zaHBoN1Vxa2pWN0ZtclN5NFZaNmVzU0pzRDBhd1NIZ2dUTGI2Q0dDVGdJVWhaYndNd1c0YVdBeVExTzFGRmxnX1ZkWjk1bGtXNFE?oc=5",
-      "image": null,
-      "timestamp": 1788937200,
-      "created_at": "2026-09-09 16:00"
     },
     {
       "id": "89dcc511541c9850d649e6cbf34a4b28",
@@ -12600,45 +12613,6 @@
       "image": null,
       "timestamp": 1788937200,
       "created_at": "2026-09-09 16:00"
-    },
-    {
-      "id": "d8d066dc4ef0d5f228e04ebaea48457f",
-      "title": "[트윗] 아구몬 등에 업혀 동네 한 바퀴🦖👧🏻 성지순례 코스가 된 바로 그 장면 👾9월 16일 메가박스 단독 개봉👾 #디지몬어드벤처 #디지몬어드벤처극장판 #디지몬어드벤처운명적만남 #디지몬어드벤처우리들의워게임 - X",
-      "snippet": "X(트위터) 디지몬 공식/굿즈 속보 트윗입니다.",
-      "source": "X(트위터)",
-      "source_badge": "X(트위터)",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04aUtYd2M0YWJSUGlOTGg0Q1gyaGJqS3BTbERpalRrcVZUWnVRWk9wd291U1JOb09Iamlxc0xBVFJIdXJaN2tEMU80d09lY0s3c0ZrQnpFbGtyNkZZUXBvQjlpdndhTktoVnc?oc=5",
-      "image": null,
-      "timestamp": 1788850800,
-      "created_at": "2026-09-08 16:00"
-    },
-    {
-      "id": "a82d57d33d8ae5bfb28e525186603ad0",
-      "title": "[인스타] 요즘 뜨개질에 맛들려서 디지몬 인형을 만들고 있어요.. 레진 피규어보다 만족도가 높은 디지몬 인형들💕 제 손에서 태어난 귀요미들 좀 보고가세요!!! 아니 저 분명히 취미로 시작했는데..? 왜 공장 돌리고 있죠..?😭 #디지몬어드벤처 #디지몬 #뜨개질 #잎새몬 #깜몬",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuY0VZOWdYZXN1MEpjbVo3NEVuZVlBZEV5cXZfZE0tMWg1UmNnbE9SUWIyR3ZkdVYwbm9rZ21MX3dYTl9McmZlTDU5UWtaa1daQUE?oc=5",
-      "image": null,
-      "timestamp": 1788850800,
-      "created_at": "2026-09-08 16:00"
-    },
-    {
-      "id": "3ba73c225c057f3418967939499750ad",
-      "title": "[인스타] POV : [디지몬] 마지막 장면에 과몰입해버린 홍보담당자 (D-1) 😭🦖 🚨제18회 DMZ국제다큐멘터리영화제 개막까지 단 D-1일!! 🚨 ”여러분, 내일 뭐 할 거에요?“ 🦖 ”당연히 DMZ국제다큐멘터리영화제 오셔야죠!“ 🎬✨ 드디어 내일, 가슴 웅장해지는 다큐멘터리의 축제가 시작",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "sns",
-      "category_name": "SNS/해외",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTZTVPb0RuYWpMY0FYWTFMU2h3am1MbVF5MTRHTE54SXZBbTVHYVNvb2g0Skd4Z0E5MFg0T1lZZUh2S09sZDZIblBvNzhBZEdCY0VhNk9n?oc=5",
-      "image": null,
-      "timestamp": 1788850800,
-      "created_at": "2026-09-08 16:00"
     },
     {
       "id": "93cfb36216af4fc9dd9fc863dc0b10d3",
