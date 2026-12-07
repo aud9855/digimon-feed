@@ -1,31 +1,31 @@
 {
-  "last_updated": "2026-12-07 04:43:14",
-  "total_count": 891,
+  "last_updated": "2026-12-07 10:42:11",
+  "total_count": 892,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.8
+      "seconds": 1.6
     },
     {
       "name": "Google News (EN)",
       "count": 33,
       "errors": 0,
-      "seconds": 1.6
+      "seconds": 1.5
     },
     {
       "name": "Google News (JA)",
       "count": 33,
       "errors": 0,
-      "seconds": 1.5
+      "seconds": 1.7
     },
     {
       "name": "루리웹 모형정보",
       "count": 32,
       "errors": 0,
-      "seconds": 1.9
+      "seconds": 1.8
     },
     {
       "name": "디시 디지몬",
@@ -38,14 +38,14 @@
       "name": "디시 디지카",
       "count": 0,
       "errors": 1,
-      "seconds": 0.8,
+      "seconds": 0.9,
       "last_error": "DC tcg_digimon HTTP 404"
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 1.1
+      "seconds": 1.0
     },
     {
       "name": "WithTheWill",
@@ -70,25 +70,25 @@
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.5
+      "seconds": 0.4
     },
     {
       "name": "Instagram",
       "count": 71,
       "errors": 0,
-      "seconds": 3.1
+      "seconds": 2.7
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 1.0
+      "seconds": 0.9
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.8
+      "seconds": 0.9
     },
     {
       "name": "공식 뉴스 (digimon.net)",
@@ -100,43 +100,57 @@
       "name": "공식 상품 (digimon.net)",
       "count": 31,
       "errors": 0,
-      "seconds": 2.4
+      "seconds": 2.2
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 23,
       "errors": 0,
-      "seconds": 2.0
+      "seconds": 1.1
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 1.2
     },
     {
       "name": "루리웹 게임·애니",
       "count": 24,
       "errors": 0,
-      "seconds": 1.5
+      "seconds": 1.0
     },
     {
       "name": "아카라이브",
       "count": 0,
       "errors": 0,
-      "seconds": 0.3
+      "seconds": 0.2
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.5
+      "seconds": 0.6
     }
   ],
   "feeds": [
     {
+      "id": "cd05cf434f5ee59a25c14014f5cf0461",
+      "title": "[위키몬 신규] 이마이시 스스무",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (Susumu Imaishi)입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/Susumu_Imaishi",
+      "image": null,
+      "timestamp": 1796605196,
+      "created_at": "2026-12-07 09:59",
+      "title_orig": "Susumu Imaishi"
+    },
+    {
       "id": "aa387685418516ceaff06e546e051a55",
-      "title": "[해외뉴스] Digimon World Re:Digitize: Decode [Rina] Part 21 Palmon joins the City!",
+      "title": "[해외뉴스] 디지몬 월드 리:디지타이즈 디코드 [리나] 파트 21 팔몬이 마을에 합류!",
       "snippet": "Digimon World Re:Digitize: Decode [Rina] Part 21 Palmon joins the City! YouTube",
       "source": "YouTube",
       "source_badge": "해외뉴스",
@@ -145,7 +159,8 @@
       "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5iWmlBM2JfSGFOc05kSE5nemRiemRkSW1rTkYtcEJKSGU4ZWhLeU9OQ2daTDVnaW8yWWc3WUViSTBjdw?oc=5",
       "image": null,
       "timestamp": 1796562001,
-      "created_at": "2026-12-06 22:00"
+      "created_at": "2026-12-06 22:00",
+      "title_orig": "Digimon World Re:Digitize: Decode [Rina] Part 21 Palmon joins the City!"
     },
     {
       "id": "8c2decb2e5f8927e24dd37a1b313b42b",
@@ -449,7 +464,7 @@
     },
     {
       "id": "d52e2665fd02bab63eab0f1a1c504036",
-      "title": "[일본뉴스] 【デジモンUP】デビモンの評価と性能",
+      "title": "[일본뉴스] 【디지몬 UP】 데블몬의 평가와 성능",
       "snippet": "【デジモンUP】デビモンの評価と性能 GameWith",
       "source": "GameWith",
       "source_badge": "일본뉴스",
@@ -458,7 +473,9 @@
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9rbFlEYWtXd01pZk9HUGYtQU9QcUFud1FWSkd6LXFRWTJfMHBnUllVY1BnN1VGdzFmekJORGppWUdzX0l2VmZGRzMzTVQ?oc=5",
       "image": null,
       "timestamp": 1796288388,
-      "created_at": "2026-12-03 17:59"
+      "created_at": "2026-12-03 17:59",
+      "title_orig": "【デジモンUP】デビモンの評価と性能",
+      "title_ja": "【デジモンUP】デビモンの評価と性能"
     },
     {
       "id": "36e50bb2028f8db2eb4c27614ac6d8c8",
@@ -10596,6 +10613,19 @@
       "created_at": "2026-10-10 16:00"
     },
     {
+      "id": "c07d98e381893568a7a915803aee2420",
+      "title": "[인스타] 3,000원으로 즐기는 갓성비 할로윈 코스튬 모자의 핀은 떼어버리고 끈 달아줬더니 잘 맞고 찰떡입니다👻 📍다이소 호박 바구니 소형 오렌지 1079757 📍다이소 호박 바구니 소형 퍼플 1079758 📍다이소 할로윈 마녀 모자 머리핀 2개입 1079823 #디지몬 #다이소추천 #할",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "sns",
+      "category_name": "SNS/해외",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11cjktbE4wUFF5TDVIX3JiR1JoVW9UVEI1Q3RNTW9Od3BlVEdKZ0lhNGRIOXRwd3E5TW91YWZLNzNld1o0NTZTbVhBVzUyeTY1bGc?oc=5",
+      "image": null,
+      "timestamp": 1791615600,
+      "created_at": "2026-10-10 16:00"
+    },
+    {
       "id": "1e2542a34b1a833e1800ea65186cd597",
       "title": "[인스타] 야가미 타이치(신태일) 디지몬 어드벤처 . #lego #legomoc #legostagram #digimon #digimonadventure",
       "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
@@ -12609,20 +12639,6 @@
       "image": null,
       "timestamp": 1788850800,
       "created_at": "2026-09-08 16:00"
-    },
-    {
-      "id": "c2278f7e5b3903cee387c8851c6fea46",
-      "title": "[하비뉴스] 하비숍] | 디지몬 비트브레이크 아크릴 스탠드 레이나 & 프리스티몬 (마린 룩 ver.) (예약)",
-      "snippet": "Hobby Shop] | DIGIMON BEATBREAK Acrylic Stand Reina & Pristimon (Marine Look ver)(Pre-order) AmiAmi",
-      "source": "AmiAmi",
-      "source_badge": "하비뉴스",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SWnJQaTNuci1HeUpaMzNQZDA1WGRWOEVhb1NSbHh0b3hzak96SXVzMHJIX2dxb1RZVXctMktBdUMxX2I5N0NUMUZQZXFycm1Qamc5a0tlMTNzbGNESTU2ZW1KQzY5UQ?oc=5",
-      "image": null,
-      "timestamp": 1788810667,
-      "created_at": "2026-09-08 04:51",
-      "title_orig": "Hobby Shop] | DIGIMON BEATBREAK Acrylic Stand Reina & Pristimon (Marine Look ver)(Pre-order)"
     },
     {
       "id": "93cfb36216af4fc9dd9fc863dc0b10d3",
