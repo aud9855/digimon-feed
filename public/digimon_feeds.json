@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-07 19:44:19",
-  "total_count": 890,
+  "last_updated": "2026-12-08 09:13:55",
+  "total_count": 893,
   "retention_days": 90,
   "sources": [
     {
@@ -13,32 +13,33 @@
       "name": "Google News (EN)",
       "count": 34,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.6
     },
     {
       "name": "Google News (JA)",
-      "count": 32,
+      "count": 33,
       "errors": 0,
       "seconds": 1.4
     },
     {
       "name": "루리웹 모형정보",
-      "count": 31,
-      "errors": 0,
-      "seconds": 1.8
+      "count": 0,
+      "errors": 4,
+      "seconds": 128.1,
+      "last_error": "Ruliweb (디지바이스) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017?search_type=subject&search_key=%EB%94%94%EC%A7%80%EB%B0%94%EC%9D%B4%EC%8A%A4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=44"
     },
     {
       "name": "디시 디지몬",
       "count": 0,
       "errors": 1,
-      "seconds": 0.9,
+      "seconds": 0.7,
       "last_error": "DC digimon HTTP 403"
     },
     {
       "name": "디시 디지카",
       "count": 0,
       "errors": 1,
-      "seconds": 0.8,
+      "seconds": 0.7,
       "last_error": "DC tcg_digimon HTTP 404"
     },
     {
@@ -58,82 +59,96 @@
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.5
+      "seconds": 0.6
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.4
+      "seconds": 0.5
     },
     {
       "name": "Instagram",
       "count": 72,
       "errors": 0,
-      "seconds": 3.0
+      "seconds": 2.8
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 0.8
+      "seconds": 1.0
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.8
+      "seconds": 0.9
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 0.8
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 31,
       "errors": 0,
-      "seconds": 2.4
+      "seconds": 1.8
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 23,
       "errors": 0,
-      "seconds": 1.1
+      "seconds": 1.5
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.1
+      "seconds": 1.4
     },
     {
       "name": "루리웹 게임·애니",
-      "count": 23,
-      "errors": 0,
-      "seconds": 1.4
+      "count": 0,
+      "errors": 3,
+      "seconds": 96.1,
+      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015?search_type=subject&search_key=디지몬) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015?search_type=subject&search_key=%EB%94%94%EC%A7%80%EB%AA%AC (Caused by Con"
     },
     {
       "name": "아카라이브",
       "count": 0,
       "errors": 0,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.4
+      "seconds": 0.5
     }
   ],
   "feeds": [
+    {
+      "id": "8c6a9d895e74463f858676493f7ff8d9",
+      "title": "[영상] 갑자기 출시해버린 디지몬 공식 신작 모바일 게임 생각보다 잘 만들었다...? [디지몬 알리시온]",
+      "snippet": "YouTube 최신 디지몬 공식/인기 영상입니다.",
+      "source": "YouTube",
+      "source_badge": "유튜브",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iWl9mbkRKZHBrbERDVV9qbEVYOVI4dG16bUhTY25tVGktRWtma2xTQmNaMXFsQldBRndBaHhSOVpZUkgwWE55R2JyTExhdmtTc1FHeFRB?oc=5",
+      "image": null,
+      "timestamp": 1796630420,
+      "created_at": "2026-12-07 17:00"
+    },
     {
       "id": "cd05cf434f5ee59a25c14014f5cf0461",
       "title": "[위키몬 신규] 이마이시 스스무",
@@ -203,6 +218,21 @@
       "timestamp": 1796508625,
       "created_at": "2026-12-06 07:10",
       "title_orig": "R-AREA"
+    },
+    {
+      "id": "ae9900be4927bb345b5be9d18b616687",
+      "title": "[일본뉴스] 『디지몬』 10월부터 명에피소드 재방송, 팬 투표로 선정된 4개 작품의 이야기 「우리가 선택한 베스트 어드벤처」",
+      "snippet": "『デジモン』10月から名エピソード再放送 ファン投票で選ばれた4作品の物語「僕らが選んだベストアドベンチャー」 山陽新聞",
+      "source": "山陽新聞",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56ZktqenUtYmJ4b0RHLUdhMThMTVYzSE5QdlFxQll2ZnlKZV9DaGtreUEwU1U5TUZ5SGdyX3N2UGczVktHMU1abktnTjNZTXUtR3pNODdMblZSVjVN?oc=5",
+      "image": null,
+      "timestamp": 1796457600,
+      "created_at": "2026-12-05 17:00",
+      "title_orig": "『デジモン』10月から名エピソード再放送 ファン投票で選ばれた4作品の物語「僕らが選んだベストアドベンチャー」",
+      "title_ja": "『デジモン』10月から名エピソード再放送 ファン投票で選ばれた4作品の物語「僕らが選んだベストアドベンチャー」"
     },
     {
       "id": "32b9dbd10a49154d76100fc361849df7",
@@ -2430,6 +2460,21 @@
       "created_at": "2026-11-23 17:00",
       "title_orig": "『デジモン』と『たまごっち』がそれぞれ入れ替わった記念セットが予約開始。「アグモンっち」や「マメチモン」などのたまごっちやデジモンの育成が楽しめる",
       "title_ja": "『デジモン』と『たまごっち』がそれぞれ入れ替わった記念セットが予約開始。「アグモンっち」や「マメチモン」などのたまごっちやデジモンの育成が楽しめる"
+    },
+    {
+      "id": "0ca97c69568d4f20701a9e74ddbb495a",
+      "title": "[일본뉴스] 축 30주년! 디지몬과 다마고치가 뒤바뀌어 버렸다!? 각자의 캐릭터를 육성할 수 있는 기념 세트가 등장!",
+      "snippet": "祝30周年！デジモンとたまごっちが入れ替わっちゃった！？それぞれのキャラクターを育成できる記念セットが登場！ Excite エキサイト",
+      "source": "Excite エキサイト",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13cU9oUWZHSjFYQVIxWVBOaWd4N1YxekZmMXdSXzh4MUd3SU55T2R6cXlOY2NpS2l3MVBuTnZCRThjZjd5Yl9FRnJtUXZ5VzlyN1NQc0Y4VkFlTVE3V1EzVzRB?oc=5",
+      "image": null,
+      "timestamp": 1795420800,
+      "created_at": "2026-11-23 17:00",
+      "title_orig": "祝30周年！デジモンとたまごっちが入れ替わっちゃった！？それぞれのキャラクターを育成できる記念セットが登場！",
+      "title_ja": "祝30周年！デジモンとたまごっちが入れ替わっちゃった！？それぞれのキャラクターを育成できる記念セットが登場！"
     },
     {
       "id": "5d3ffe3c2592b946d90eb16ea9a2b993",
@@ -7576,6 +7621,21 @@
       "title_orig": "Digimon Alysion pre-registration now available"
     },
     {
+      "id": "7d9357cb9e218f851c35753388093385",
+      "title": "[일본뉴스] 「디지몬 카드 게임」을 스마트폰으로 즐길 수 있는 「디지몬 알리시온」, 사전 등록 접수 개시. 룰은 거의 그대로 유지되며, 본작 한정 신규 카드도 등장",
+      "snippet": "「デジモンカードゲーム」をスマホで遊べる「デジモンアリシオン」，事前登録受付を開始。ルールはほぼそのままで，本作限定の新規カードも登場 4Gamer.net",
+      "source": "4Gamer.net",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tREJldlo0dU1NMUVKU2hwY3BjdUhlYzl5bkVDdkFORGI4RnhfRE9ZRlVmN3NSMjZfY0NPOXhnSWFTanJGclVENG5NMDRGRkhFZlRsS1YtLWtuTV9qb0p5QTZ6NA?oc=5",
+      "image": null,
+      "timestamp": 1793170800,
+      "created_at": "2026-10-28 16:00",
+      "title_orig": "「デジモンカードゲーム」をスマホで遊べる「デジモンアリシオン」，事前登録受付を開始。ルールはほぼそのままで，本作限定の新規カードも登場",
+      "title_ja": "「デジモンカードゲーム」をスマホで遊べる「デジモンアリシオン」，事前登録受付を開始。ルールはほぼそのままで，本作限定の新規カードも登場"
+    },
+    {
       "id": "0a63144b78c976e0c3f34b230d5cd796",
       "title": "[해외뉴스] 디지몬 알리시온 사전 등록 접수 중",
       "snippet": "Digimon Alysion Pre-Registrations Are Now Live GamerBraves",
@@ -7676,21 +7736,6 @@
       "created_at": "2026-10-28 13:03",
       "title_orig": "【デジモンUP】マグナモン(SP Ver.)の評価と性能",
       "title_ja": "【デジモンUP】マグナモン(SP Ver.)の評価と性能"
-    },
-    {
-      "id": "7d9357cb9e218f851c35753388093385",
-      "title": "[일본뉴스] 「디지몬 카드 게임」을 스마트폰으로 즐길 수 있는 「디지몬 알리시온」, 사전 등록 접수 개시. 룰은 거의 그대로 유지되며, 본작 한정 신규 카드도 등장",
-      "snippet": "「デジモンカードゲーム」をスマホで遊べる「デジモンアリシオン」，事前登録受付を開始。ルールはほぼそのままで，本作限定の新規カードも登場 4Gamer.net",
-      "source": "4Gamer.net",
-      "source_badge": "일본뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tREJldlo0dU1NMUVKU2hwY3BjdUhlYzl5bkVDdkFORGI4RnhfRE9ZRlVmN3NSMjZfY0NPOXhnSWFTanJGclVENG5NMDRGRkhFZlRsS1YtLWtuTV9qb0p5QTZ6NA?oc=5",
-      "image": null,
-      "timestamp": 1793160048,
-      "created_at": "2026-10-28 13:00",
-      "title_orig": "「デジモンカードゲーム」をスマホで遊べる「デジモンアリシオン」，事前登録受付を開始。ルールはほぼそのままで，本作限定の新規カードも登場",
-      "title_ja": "「デジモンカードゲーム」をスマホで遊べる「デジモンアリシオン」，事前登録受付を開始。ルールはほぼそのままで，本作限定の新規カードも登場"
     },
     {
       "id": "e534d7b0e3068943215bebe7a82da253",
@@ -8275,21 +8320,6 @@
       "timestamp": 1792809900,
       "created_at": "2026-10-24 11:45",
       "title_orig": "10 Most Powerful Digimon Mega Evolutions, Ranked"
-    },
-    {
-      "id": "ae9900be4927bb345b5be9d18b616687",
-      "title": "[일본뉴스] 『디지몬』 10월부터 명에피소드 재방송, 팬 투표로 선정된 4개 작품의 이야기 「우리가 선택한 베스트 어드벤처」",
-      "snippet": "『デジモン』10月から名エピソード再放送 ファン投票で選ばれた4作品の物語「僕らが選んだベストアドベンチャー」 山陽新聞",
-      "source": "山陽新聞",
-      "source_badge": "일본뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56ZktqenUtYmJ4b0RHLUdhMThMTVYzSE5QdlFxQll2ZnlKZV9DaGtreUEwU1U5TUZ5SGdyX3N2UGczVktHMU1abktnTjNZTXUtR3pNODdMblZSVjVN?oc=5",
-      "image": null,
-      "timestamp": 1792794554,
-      "created_at": "2026-10-24 07:29",
-      "title_orig": "『デジモン』10月から名エピソード再放送 ファン投票で選ばれた4作品の物語「僕らが選んだベストアドベンチャー」",
-      "title_ja": "『デジモン』10月から名エピソード再放送 ファン投票で選ばれた4作品の物語「僕らが選んだベストアドベンチャー」"
     },
     {
       "id": "d7cff86441ca3d8226dc6b8e0fc46d54",
@@ -12403,6 +12433,21 @@
       "image": null,
       "timestamp": 1789110000,
       "created_at": "2026-09-11 16:00"
+    },
+    {
+      "id": "bca4a35a30f1bbec36c9213924621c65",
+      "title": "[일본뉴스] 반다이 남코 엔터테인먼트 공식 사이트",
+      "snippet": "バンダイナムコエンターテインメント公式サイト デジモンUP",
+      "source": "デジモンUP",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vM1ZmUElUTVViVGRtQ3AyRmhlN01ZMFptSHFEcUtJZEhMWkk1a3lOWUZFTU93MkVJUlNvNkd1UVdVcENpZFkxTUJkVQ?oc=5",
+      "image": null,
+      "timestamp": 1789110000,
+      "created_at": "2026-09-11 16:00",
+      "title_orig": "バンダイナムコエンターテインメント公式サイト",
+      "title_ja": "バンダイナムコエンターテインメント公式サイト"
     },
     {
       "id": "9cafb7a0853994ea7bda7e66acf542ea",
