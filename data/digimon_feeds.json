@@ -1,29 +1,29 @@
 {
-  "last_updated": "2026-12-09 16:22:29",
-  "total_count": 891,
+  "last_updated": "2026-12-10 07:57:55",
+  "total_count": 897,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 2.0
-    },
-    {
-      "name": "Google News (EN)",
-      "count": 34,
-      "errors": 0,
-      "seconds": 1.9
-    },
-    {
-      "name": "Google News (JA)",
-      "count": 34,
-      "errors": 0,
       "seconds": 1.5
     },
     {
+      "name": "Google News (EN)",
+      "count": 33,
+      "errors": 0,
+      "seconds": 1.4
+    },
+    {
+      "name": "Google News (JA)",
+      "count": 33,
+      "errors": 0,
+      "seconds": 1.6
+    },
+    {
       "name": "루리웹 모형정보",
-      "count": 32,
+      "count": 31,
       "errors": 0,
       "seconds": 2.1
     },
@@ -31,21 +31,21 @@
       "name": "디시 디지몬",
       "count": 0,
       "errors": 1,
-      "seconds": 0.9,
+      "seconds": 1.1,
       "last_error": "DC digimon HTTP 403"
     },
     {
       "name": "디시 디지카",
       "count": 0,
       "errors": 1,
-      "seconds": 0.9,
+      "seconds": 1.1,
       "last_error": "DC tcg_digimon HTTP 404"
     },
     {
       "name": "TCG 포털",
       "count": 11,
       "errors": 0,
-      "seconds": 0.9
+      "seconds": 1.0
     },
     {
       "name": "WithTheWill",
@@ -56,9 +56,10 @@
     },
     {
       "name": "Wikimon 신규 문서",
-      "count": 15,
-      "errors": 0,
-      "seconds": 0.2
+      "count": 0,
+      "errors": 1,
+      "seconds": 20.1,
+      "last_error": "Wikimon API crawling failed: HTTPSConnectionPool(host='wikimon.net', port=443): Max retries exceeded with url: /api.php?action=query&list=recentchanges&rctype=new&rcnamespace=0&rclimit=15&format=json (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='wikimon.net', port=443): Read timed out. (rea"
     },
     {
       "name": "YouTube",
@@ -74,15 +75,15 @@
     },
     {
       "name": "Instagram",
-      "count": 70,
+      "count": 73,
       "errors": 0,
-      "seconds": 3.1
+      "seconds": 2.8
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 0.9
     },
     {
       "name": "해외 애니 뉴스",
@@ -94,19 +95,19 @@
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 1.3
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 31,
       "errors": 0,
-      "seconds": 2.7
+      "seconds": 2.4
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 24,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.1
     },
     {
       "name": "피규어 샵",
@@ -116,9 +117,9 @@
     },
     {
       "name": "루리웹 게임·애니",
-      "count": 26,
+      "count": 23,
       "errors": 0,
-      "seconds": 1.8
+      "seconds": 1.3
     },
     {
       "name": "아카라이브",
@@ -135,6 +136,79 @@
   ],
   "feeds": [
     {
+      "id": "73fa02888fd00c3c3aa902a05773cc20",
+      "title": "[일본뉴스] 그레이몬과 피요몬 등을 도트 디자인으로 입체화! 『디지몬』의 도트 피규어 참 시리즈 제2탄이 가샤폰에 등장!",
+      "snippet": "グレイモンやピヨモンなどをドットデザインで立体化！『デジモン』のドットフィギュアチャームシリーズ第2弾がガシャポンに登場！ 電撃ホビーウェブ",
+      "source": "電撃ホビーウェブ",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpTzJTazhXODduTEpBeTdRMFIyNHRnaUZxQy1QLWtBYnpQd0xjTE4zZkZhckROdnEyaFY3YzI3UjBtQUlUbThDUDRicDJLaVdz?oc=5",
+      "image": null,
+      "timestamp": 1796810545,
+      "created_at": "2026-12-09 19:02",
+      "title_orig": "グレイモンやピヨモンなどをドットデザインで立体化！『デジモン』のドットフィギュアチャームシリーズ第2弾がガシャポンに登場！",
+      "title_ja": "グレイモンやピヨモンなどをドットデザインで立体化！『デジモン』のドットフィギュアチャームシリーズ第2弾がガシャポンに登場！"
+    },
+    {
+      "id": "3b713e6c1fcff26712bed90726f7e7d3",
+      "title": "[인스타] 반다이의 휴대용 육성 게임기 ‘디지몬 오리지널 NEW WAVE’ 시리즈 세 번째 제품이 출시됩니다. 앞서 나온 1·2탄이 대부분 품절된 시리즈로, 이번에는 본체 앞면 전체에 아트워크를 입힌 네 가지 디자인으로 선보이며, 디지볼루션 가부몬과 그래피티 가부몬, 픽셀 디지에",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "figure",
+      "category_name": "피규어/굿즈",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mUXJ3WlBvNVZoMUVJa3ZJdzZ3dTNScUlaazNid1FhUDJjdUJJV3NFMmxVekRMV0lZbHpnYUtzWW9ST1JWZ1J5X1NsUmp6ZDRmaFE?oc=5",
+      "image": null,
+      "timestamp": 1796806603,
+      "created_at": "2026-12-09 17:56"
+    },
+    {
+      "id": "9bf6955073c4e35d0c6b94dbae488599",
+      "title": "[일본뉴스] 「디지몬 테이머즈」 레나몬＆마키노 루키의 늠름한 자태가 피규어로! 카드 슬래시 장면도 재현할 수 있는 2체 세트가 재판(인사이드)",
+      "snippet": "「デジモンテイマーズ」レナモン＆牧野留姫の凛々しい立ち姿がフィギュアに！カードスラッシュのシーンも再現できる2体セットが再販（インサイド） Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5RGpDY2Y2cjVFeE9uS01hRGxUOVpyajNiX28yNVlyLTFKMTNuMUF5MXUwU211SGs2UW91VHJmQm5QTG04OTdNVU1md0g5Y3h3TURYelBxWjJqLWs4STNUOHc1VEZYU2JLZFdIUHJvdTdCY181WVBSVW0taVRHYXc?oc=5",
+      "image": null,
+      "timestamp": 1796806203,
+      "created_at": "2026-12-09 17:50",
+      "title_orig": "「デジモンテイマーズ」レナモン＆牧野留姫の凛々しい立ち姿がフィギュアに！カードスラッシュのシーンも再現できる2体セットが再販（インサイド）",
+      "title_ja": "「デジモンテイマーズ」レナモン＆牧野留姫の凛々しい立ち姿がフィギュアに！カードスラッシュのシーンも再現できる2体セットが再販（インサイド）"
+    },
+    {
+      "id": "18cb8fda96ba222a488da21139c7d2ac",
+      "title": "[일본뉴스] 【디지몬 UP】 메르쿠리몬(SP Ver.)의 평가와 성능",
+      "snippet": "【デジモンUP】メルクリモン(SP Ver.)の評価と性能 GameWith",
+      "source": "GameWith",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1HdExsZm9uMERwTVN4cmhaV1BsbzM1RzBHRnFGTFRiWWhpeV9nRHVhOFBEaGlxQzhvd29qQkJHaVczcWVfOTJWU0hSV3U?oc=5",
+      "image": null,
+      "timestamp": 1796802797,
+      "created_at": "2026-12-09 16:53",
+      "title_orig": "【デジモンUP】メルクリモン(SP Ver.)の評価と性能",
+      "title_ja": "【デジモンUP】メルクリモン(SP Ver.)の評価と性能"
+    },
+    {
+      "id": "6208f6aa32d566ffecebb75389f30f2c",
+      "title": "[일본뉴스] 【디지몬 UP】 블랙가트몬(시로키 아스나 Ver.)의 평가와 성능",
+      "snippet": "【デジモンUP】ブラックテイルモン(城木明日奈Ver.)の評価と性能 GameWith",
+      "source": "GameWith",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBVSmJKY0ZRaTVVUGtZYUJwdktUVXNrRnlDZGN5ZUVoX0dwOTlqTmdFc2xpUUxoU3IwWGF3SGY5V0NoU2VMbXdmZEpkZjk?oc=5",
+      "image": null,
+      "timestamp": 1796802426,
+      "created_at": "2026-12-09 16:47",
+      "title_orig": "【デジモンUP】ブラックテイルモン(城木明日奈Ver.)の評価と性能",
+      "title_ja": "【デジモンUP】ブラックテイルモン(城木明日奈Ver.)の評価と性能"
+    },
+    {
       "id": "3ab4890a20e93edb070a580e59c11bf0",
       "title": "[루리웹] 극장판 두 사람은 프리큐어 S☆S & 디지몬 세이버즈 THE MOVIE ...",
       "snippet": "루리웹 애니정보 디지몬 최신 소식입니다.",
@@ -144,8 +218,8 @@
       "category_name": "게임/공식애니",
       "link": "https://bbs.ruliweb.com/family/211/board/300015/read/2445316",
       "image": null,
-      "timestamp": 1796782080,
-      "created_at": "2026-12-09 11:08"
+      "timestamp": 1796742000,
+      "created_at": "2026-12-09 00:00"
     },
     {
       "id": "ea2f19903e71f5f8e9dde03eb237d769",
@@ -242,6 +316,21 @@
       "timestamp": 1796689058,
       "created_at": "2026-12-08 09:17",
       "title_orig": "Digimon and Tamagotchi’s 30th Anniversary Collab Devices Get Official US Release"
+    },
+    {
+      "id": "c7757a3de2619342e2a0ea759496b69d",
+      "title": "[일본뉴스] 【디지몬 UP】 시련의 유적 진행 방법과 공략 팁",
+      "snippet": "【デジモンUP】試練の遺跡の進め方と攻略のコツ GameWith",
+      "source": "GameWith",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAyUGFaZ1k2NzRrbld5UlVrQ2tydTVFTTdLSWpfc1l3dzNFeFVnQzU0VzBDa3NvbmdzaFYxak5qcno0dFpucXlab3hKX0s?oc=5",
+      "image": null,
+      "timestamp": 1796637069,
+      "created_at": "2026-12-07 18:51",
+      "title_orig": "【デジモンUP】試練の遺跡の進め方と攻略のコツ",
+      "title_ja": "【デジモンUP】試練の遺跡の進め方と攻略のコツ"
     },
     {
       "id": "0c541ba9d9cdbc634a15751e98ce9e10",
@@ -568,6 +657,21 @@
       "title_ja": "【期間限定公開】デジモンユニバース アプリモンスターズ 第10話「アプモンたちのあこがれ！伝説のセブンコード会！」"
     },
     {
+      "id": "6e71a096408a0c1baaa4ab7ee35c6cc4",
+      "title": "[일본뉴스] 【디지몬 UP】 크리티컬 타입 추천 빌드",
+      "snippet": "【デジモンUP】クリティカルタイプのおすすめビルド GameWith",
+      "source": "GameWith",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fNXJCSkFkVTBuUkd4MF94T19OR2hKeDctelpQUmpvZW1QYUoweVczSjU2ZG5qNHZnR19jeHdKbE40RzNRMDU3RWprUWE?oc=5",
+      "image": null,
+      "timestamp": 1796288925,
+      "created_at": "2026-12-03 18:08",
+      "title_orig": "【デジモンUP】クリティカルタイプのおすすめビルド",
+      "title_ja": "【デジモンUP】クリティカルタイプのおすすめビルド"
+    },
+    {
       "id": "c17716d9c45f493948efe1e22dab9937",
       "title": "[일본뉴스] 【디지몬 UP】 진화할 수 있는 디지몬과 진화 루트 정리",
       "snippet": "【デジモンUP】進化できるデジモンと進化ルートまとめ GameWith",
@@ -581,6 +685,21 @@
       "created_at": "2026-12-03 18:08",
       "title_orig": "【デジモンUP】進化できるデジモンと進化ルートまとめ",
       "title_ja": "【デジモンUP】進化できるデジモンと進化ルートまとめ"
+    },
+    {
+      "id": "2151914b6c1143e573e0e7bb5134d0cc",
+      "title": "[일본뉴스] 【디지몬 UP】 디지바이스 사용법 | 폼 변경",
+      "snippet": "【デジモンUP】デジヴァイスの使い方 | フォルム変更 GameWith",
+      "source": "GameWith",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5GTkNfSEFQcmtKdXFFTG1HS0t2dzBtRHBRRVRrVGIzQlF6cFNuSTdGQ0l1SEdWZ0wyX3JkNzQ0Y25MZVlUNDhWaHFZYXA?oc=5",
+      "image": null,
+      "timestamp": 1796288869,
+      "created_at": "2026-12-03 18:07",
+      "title_orig": "【デジモンUP】デジヴァイスの使い方 | フォルム変更",
+      "title_ja": "【デジモンUP】デジヴァイスの使い方 | フォルム変更"
     },
     {
       "id": "03f631673227a91a674368477f19b21a",
@@ -1299,20 +1418,6 @@
       "title_orig": "Digimon is trading places with Tamagotchi for its 30th anniversary."
     },
     {
-      "id": "6364afa3ab247621c66775bf6f8852e1",
-      "title": "[해외뉴스] 신작 게임 다이제스트: 디지몬 알리시온, 몬스터 헌터 라이즈, 필드 데이, 크루즈 셰프 등",
-      "snippet": "New game digest: Digimon Alysion, Monster Hunter Rise, Field Day, Cruise Chefs, more Mobilegamer.biz",
-      "source": "Mobilegamer.biz",
-      "source_badge": "해외뉴스",
-      "category": "game",
-      "category_name": "신작/공식속보",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc1B5c003VGpqQlBCalZCdFdjVkphTTVBd2dvcFNkRFJtXzBGR0FLNV90QlZoZzc3aVpwQlZsc1F0VUYxZzlpbEdqUFBLTkliQnBodnJEQ2JqaXRlRm5NQnlIWDhLRlNfdU1iajB0NEFrbTVfQmZkY2FqcVZ0YnRNc2QzX0JWSVVHZG9IVWVGSlIyOEVGMnhuTm1FOUJkN1lGTWJFTjJXaw?oc=5",
-      "image": null,
-      "timestamp": 1795776051,
-      "created_at": "2026-11-27 19:40",
-      "title_orig": "New game digest: Digimon Alysion, Monster Hunter Rise, Field Day, Cruise Chefs, more"
-    },
-    {
       "id": "9101290e5c9d4722afcb8858e0fbb1e6",
       "title": "[일본뉴스] 보도자료: 11월 29일(일) 방송되는 『우리가 고른 베스트 어드벤처』는 TV 애니메이션 「디지몬 어드벤처」 중 제39화 [2대 궁극진화! 어둠을 날려버려라!]를 방송! (PR TIMES)",
       "snippet": "プレスリリース：11月29日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンアドベンチャー」より、第39話［二大究極進化！闇をぶっとばせ！］を放送！（PR TIMES） 毎日新聞",
@@ -1341,6 +1446,20 @@
       "created_at": "2026-11-27 18:09",
       "title_orig": "11月29日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンアドベンチャー」より、第39話【二大究極進化！闇をぶっとばせ！】を放送！ | 東映アニメーション株式会社のプレスリリース",
       "title_ja": "11月29日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンアドベンチャー」より、第39話【二大究極進化！闇をぶっとばせ！】を放送！ | 東映アニメーション株式会社のプレスリリース"
+    },
+    {
+      "id": "6364afa3ab247621c66775bf6f8852e1",
+      "title": "[해외뉴스] 신작 게임 다이제스트: 디지몬 알리시온, 몬스터 헌터 라이즈, 필드 데이, 크루즈 셰프 등",
+      "snippet": "New game digest: Digimon Alysion, Monster Hunter Rise, Field Day, Cruise Chefs, more Mobilegamer.biz",
+      "source": "Mobilegamer.biz",
+      "source_badge": "해외뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc1B5c003VGpqQlBCalZCdFdjVkphTTVBd2dvcFNkRFJtXzBGR0FLNV90QlZoZzc3aVpwQlZsc1F0VUYxZzlpbEdqUFBLTkliQnBodnJEQ2JqaXRlRm5NQnlIWDhLRlNfdU1iajB0NEFrbTVfQmZkY2FqcVZ0YnRNc2QzX0JWSVVHZG9IVWVGSlIyOEVGMnhuTm1FOUJkN1lGTWJFTjJXaw?oc=5",
+      "image": null,
+      "timestamp": 1795766400,
+      "created_at": "2026-11-27 17:00",
+      "title_orig": "New game digest: Digimon Alysion, Monster Hunter Rise, Field Day, Cruise Chefs, more"
     },
     {
       "id": "ef362fd56ee735f940cfa57a964f94eb",
@@ -1552,21 +1671,6 @@
       "timestamp": 1795678584,
       "created_at": "2026-11-26 16:36",
       "title_orig": "DIGIMON ALYSION is Now Available on iOS and Android"
-    },
-    {
-      "id": "6e71a096408a0c1baaa4ab7ee35c6cc4",
-      "title": "[일본뉴스] 【디지몬 UP】 크리티컬 타입 추천 빌드",
-      "snippet": "【デジモンUP】クリティカルタイプのおすすめビルド GameWith",
-      "source": "GameWith",
-      "source_badge": "일본뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fNXJCSkFkVTBuUkd4MF94T19OR2hKeDctelpQUmpvZW1QYUoweVczSjU2ZG5qNHZnR19jeHdKbE40RzNRMDU3RWprUWE?oc=5",
-      "image": null,
-      "timestamp": 1795675713,
-      "created_at": "2026-11-26 15:48",
-      "title_orig": "【デジモンUP】クリティカルタイプのおすすめビルド",
-      "title_ja": "【デジモンUP】クリティカルタイプのおすすめビルド"
     },
     {
       "id": "df5ad2a9379d3fa8b9ba2f9de9f989e1",
@@ -2200,6 +2304,21 @@
       "created_at": "2026-11-24 17:00"
     },
     {
+      "id": "8a7e5a3a0c891c24d0c963420d37b3a4",
+      "title": "[일본뉴스] 「다마고치」와 「디지몬」의 30주년을 기념한 기념 세트가 프리미엄 반다이에서 예약 접수 중! 서로 바뀐 두 작품의 캐릭터를 육성할 수 있다",
+      "snippet": "「たまごっち」と「デジモン」の30周年を記念した記念セットがプレミアムバンダイで予約受付中！入れ替わった両作品のキャラが育成できる Gamer",
+      "source": "Gamer",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9objl3V0pydUhpNmRkaUxSS0pES2tYa1E0UEtZcVlBaGJuVncwTV83YXEtbXZZRFRIUThzRTVBZVk1RkhkY2tKTC1nYWVtWFJScDdLcA?oc=5",
+      "image": null,
+      "timestamp": 1795507200,
+      "created_at": "2026-11-24 17:00",
+      "title_orig": "「たまごっち」と「デジモン」の30周年を記念した記念セットがプレミアムバンダイで予約受付中！入れ替わった両作品のキャラが育成できる",
+      "title_ja": "「たまごっち」と「デジモン」の30周年を記念した記念セットがプレミアムバンダイで予約受付中！入れ替わった両作品のキャラが育成できる"
+    },
+    {
       "id": "e4029330706e48c272f9b545f81def2e",
       "title": "[해외뉴스] 디지몬과 다마고치, 30주년 기념 특별 세트로 서로의 세계를 교체",
       "snippet": "Digimon and Tamagotchi Swap Worlds for a Special 30th Anniversary Celebration Set Hypebeast",
@@ -2343,21 +2462,6 @@
       "created_at": "2026-11-24 12:08"
     },
     {
-      "id": "8a7e5a3a0c891c24d0c963420d37b3a4",
-      "title": "[일본뉴스] 「다마고치」와 「디지몬」의 30주년을 기념한 기념 세트가 프리미엄 반다이에서 예약 접수 중! 서로 바뀐 두 작품의 캐릭터를 육성할 수 있다",
-      "snippet": "「たまごっち」と「デジモン」の30周年を記念した記念セットがプレミアムバンダイで予約受付中！入れ替わった両作品のキャラが育成できる Gamer",
-      "source": "Gamer",
-      "source_badge": "일본뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9objl3V0pydUhpNmRkaUxSS0pES2tYa1E0UEtZcVlBaGJuVncwTV83YXEtbXZZRFRIUThzRTVBZVk1RkhkY2tKTC1nYWVtWFJScDdLcA?oc=5",
-      "image": null,
-      "timestamp": 1795489380,
-      "created_at": "2026-11-24 12:03",
-      "title_orig": "「たまごっち」と「デジモン」の30周年を記念した記念セットがプレミアムバンダイで予約受付中！入れ替わった両作品のキャラが育成できる",
-      "title_ja": "「たまごっち」と「デジモン」の30周年を記念した記念セットがプレミアムバンダイで予約受付中！入れ替わった両作品のキャラが育成できる"
-    },
-    {
       "id": "867ac54b19f478df120057d3ecb277c4",
       "title": "[영상] 반다이, 다마고치에서 아구몬 & 디지몬에서 마메치 키우는 30주년 기념 세트 공개 - 구성 : 달걀형 ‘디지몬 다마고치’와 사각형 ‘다마고치 디지몬’ 각 1대 - 달걀형 : 아구몬·그레이몬·메탈그레이몬 등을 다마고치 스타일로 키울 수 있음 - 사각형 : 마메치·구치파치 등을 디지",
       "snippet": "YouTube 최신 디지몬 공식/인기 영상입니다.",
@@ -2369,20 +2473,6 @@
       "image": null,
       "timestamp": 1795487462,
       "created_at": "2026-11-24 11:31"
-    },
-    {
-      "id": "07923b1eb31a8904afccf8000db02de8",
-      "title": "[해외뉴스] 디지몬 시리즈를 한자리에: '디지몬 어드벤처: 운명으로 이어진 만남 전' 개최 예정",
-      "snippet": "Digimon Series in One Place: 'Digimon Adventure: Destined Together Exhibition' to Be Held Inven Global",
-      "source": "Inven Global",
-      "source_badge": "해외뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOTdtRGdEbUxtQ3VtWHoxMlJfVWdWRzVXeS02d3VkdXVWMkgwdHJkUjBIVFFpd2hfQTlRRTJKSWcwcXFqVmxZNHBOLXF2d19UR1lQeUJiT21IM0pkUGgzeW02VTRrZnMyRHVqQldTQWgtcnRTLVkyRkdFZGFmUnJIak1pb2VnU0FGUER4TFhqWkd1NklrZVE5Yi1JeHdqaGFqMkNWSUJidFB4RlRGUFlFcHRjcnlFVzV1c2ZyRUYzT0hfWUp0NGo0?oc=5",
-      "image": null,
-      "timestamp": 1795481740,
-      "created_at": "2026-11-24 09:55",
-      "title_orig": "Digimon Series in One Place: 'Digimon Adventure: Destined Together Exhibition' to Be Held"
     },
     {
       "id": "a03914ba8ff48029d62bbf2e15a687f2",
@@ -2567,6 +2657,20 @@
       "created_at": "2026-11-23 17:53",
       "title_orig": "たまごっち×デジモン、30周年の記念セットが予約開始――価格8,800円、発送は2027年6月",
       "title_ja": "たまごっち×デジモン、30周年の記念セットが予約開始――価格8,800円、発送は2027年6月"
+    },
+    {
+      "id": "07923b1eb31a8904afccf8000db02de8",
+      "title": "[해외뉴스] 디지몬 시리즈를 한자리에: '디지몬 어드벤처: 운명으로 이어진 만남 전' 개최 예정",
+      "snippet": "Digimon Series in One Place: 'Digimon Adventure: Destined Together Exhibition' to Be Held Inven Global",
+      "source": "Inven Global",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOTdtRGdEbUxtQ3VtWHoxMlJfVWdWRzVXeS02d3VkdXVWMkgwdHJkUjBIVFFpd2hfQTlRRTJKSWcwcXFqVmxZNHBOLXF2d19UR1lQeUJiT21IM0pkUGgzeW02VTRrZnMyRHVqQldTQWgtcnRTLVkyRkdFZGFmUnJIak1pb2VnU0FGUER4TFhqWkd1NklrZVE5Yi1JeHdqaGFqMkNWSUJidFB4RlRGUFlFcHRjcnlFVzV1c2ZyRUYzT0hfWUp0NGo0?oc=5",
+      "image": null,
+      "timestamp": 1795420800,
+      "created_at": "2026-11-23 17:00",
+      "title_orig": "Digimon Series in One Place: 'Digimon Adventure: Destined Together Exhibition' to Be Held"
     },
     {
       "id": "7a367c8aaebb50987a4bcd12f650491e",
@@ -4104,6 +4208,21 @@
       "timestamp": 1794765549,
       "created_at": "2026-11-16 02:59",
       "title_orig": "Digimon Alysion Times (November 15th, 2026)"
+    },
+    {
+      "id": "49289eb6182d7e3f2587f6228eae0c52",
+      "title": "[하비뉴스] 디지몬 카드 게임 공식 카드 슬리브 05 4종 세트 [반다이] 《07월 예약》",
+      "snippet": "デジモンカードゲーム オフィシャルカードスリーブ05 4種セット[バンダイ]《０７月予約》 あみあみ",
+      "source": "아미아미",
+      "source_badge": "하비뉴스",
+      "category": "figure",
+      "category_name": "피규어/굿즈",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tdVhhS0w5UUxjVjhMUnEwc29xQXl2emV1T3JKNGVFS3pmdWxWdl9DYS1rX2xvUkhHV1FEMUh4Z3hWTUY0RTZ3ekRjMTZNZzY3UzVYY1A0dmxGazcwYXBMRjVpZXZveXNwNk1n?oc=5",
+      "image": null,
+      "timestamp": 1794761482,
+      "created_at": "2026-11-16 01:51",
+      "title_orig": "デジモンカードゲーム オフィシャルカードスリーブ05 4種セット[バンダイ]《０７月予約》",
+      "title_ja": "デジモンカードゲーム オフィシャルカードスリーブ05 4種セット[バンダイ]《０７月予約》"
     },
     {
       "id": "f8ead4f343303abc9a7191323e9c9e17",
@@ -7384,21 +7503,6 @@
       "title_ja": "【デジモンUP】タクティカルメモリーの入手方法と使い方"
     },
     {
-      "id": "2151914b6c1143e573e0e7bb5134d0cc",
-      "title": "[일본뉴스] 【디지몬 UP】 디지바이스 사용법 | 폼 변경",
-      "snippet": "【デジモンUP】デジヴァイスの使い方 | フォルム変更 GameWith",
-      "source": "GameWith",
-      "source_badge": "일본뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5GTkNfSEFQcmtKdXFFTG1HS0t2dzBtRHBRRVRrVGIzQlF6cFNuSTdGQ0l1SEdWZ0wyX3JkNzQ0Y25MZVlUNDhWaHFZYXA?oc=5",
-      "image": null,
-      "timestamp": 1793262841,
-      "created_at": "2026-10-29 17:34",
-      "title_orig": "【デジモンUP】デジヴァイスの使い方 | フォルム変更",
-      "title_ja": "【デジモンUP】デジヴァイスの使い方 | フォルム変更"
-    },
-    {
       "id": "3ca801c9f4a81c1a3e7238ca51520cb0",
       "title": "[일본뉴스] 【디지몬 UP】 파트너의 레벨 올리기와 진화 방법",
       "snippet": "【デジモンUP】パートナーのレベル上げと進化方法 GameWith",
@@ -8908,21 +9012,6 @@
       "created_at": "2026-10-22 12:53",
       "title_orig": "画像・写真 | PHP騒動『サマーウォーズ』『デジモン』連想で話題 細田守作品の世界と同じく大混乱「オメガモン頑張って！」 2枚目",
       "title_ja": "画像・写真 | PHP騒動『サマーウォーズ』『デジモン』連想で話題 細田守作品の世界と同じく大混乱「オメガモン頑張って！」 2枚目"
-    },
-    {
-      "id": "c7757a3de2619342e2a0ea759496b69d",
-      "title": "[일본뉴스] 【디지몬 UP】 시련의 유적 진행 방법과 보상",
-      "snippet": "【デジモンUP】試練の遺跡の進め方と報酬 GameWith",
-      "source": "GameWith",
-      "source_badge": "일본뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAyUGFaZ1k2NzRrbld5UlVrQ2tydTVFTTdLSWpfc1l3dzNFeFVnQzU0VzBDa3NvbmdzaFYxak5qcno0dFpucXlab3hKX0s?oc=5",
-      "image": null,
-      "timestamp": 1792638731,
-      "created_at": "2026-10-22 12:12",
-      "title_orig": "【デジモンUP】試練の遺跡の進め方と報酬",
-      "title_ja": "【デジモンUP】試練の遺跡の進め方と報酬"
     },
     {
       "id": "10fbd85a35bb305dcefd2a10b277ad12",
