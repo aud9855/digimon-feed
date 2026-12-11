@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-12-10 20:01:55",
-  "total_count": 897,
+  "last_updated": "2026-12-11 13:09:57",
+  "total_count": 905,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.7
+      "seconds": 1.9
     },
     {
       "name": "Google News (EN)",
       "count": 34,
       "errors": 0,
-      "seconds": 1.7
+      "seconds": 1.5
     },
     {
       "name": "Google News (JA)",
-      "count": 33,
+      "count": 34,
       "errors": 0,
       "seconds": 1.6
     },
@@ -25,20 +25,20 @@
       "name": "루리웹 모형정보",
       "count": 32,
       "errors": 0,
-      "seconds": 2.3
+      "seconds": 2.5
     },
     {
       "name": "디시 디지몬",
       "count": 0,
       "errors": 1,
-      "seconds": 1.2,
+      "seconds": 0.9,
       "last_error": "DC digimon HTTP 403"
     },
     {
       "name": "디시 디지카",
       "count": 0,
       "errors": 1,
-      "seconds": 1.2,
+      "seconds": 0.9,
       "last_error": "DC tcg_digimon HTTP 404"
     },
     {
@@ -51,7 +51,7 @@
       "name": "WithTheWill",
       "count": 0,
       "errors": 1,
-      "seconds": 0.1,
+      "seconds": 0.2,
       "last_error": "WithTheWill crawling failed: 403 Client Error: Forbidden for url: https://withthewill.net/forums/announcements-and-news.10/index.rss"
     },
     {
@@ -64,7 +64,7 @@
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.6
+      "seconds": 0.5
     },
     {
       "name": "X(트위터)",
@@ -74,9 +74,9 @@
     },
     {
       "name": "Instagram",
-      "count": 71,
+      "count": 67,
       "errors": 0,
-      "seconds": 3.0
+      "seconds": 2.7
     },
     {
       "name": "하비 매체",
@@ -94,31 +94,31 @@
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.5
+      "seconds": 1.4
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 31,
       "errors": 0,
-      "seconds": 2.6
+      "seconds": 2.4
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
-      "count": 23,
+      "count": 24,
       "errors": 0,
-      "seconds": 1.2
+      "seconds": 1.3
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 1.5
     },
     {
       "name": "루리웹 게임·애니",
-      "count": 26,
+      "count": 25,
       "errors": 0,
-      "seconds": 2.7
+      "seconds": 1.6
     },
     {
       "name": "아카라이브",
@@ -130,10 +130,97 @@
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.5
+      "seconds": 0.6
     }
   ],
   "feeds": [
+    {
+      "id": "1458d116b00fdebda789879ac197a925",
+      "title": "[일본뉴스] Snow Man 사쿠마 다이스케의 캐리커처에 인터넷 충격, 『디지몬』 디자이너 와타나베 켄지가 그려 \"대박이라고\"",
+      "snippet": "Snow Man・佐久間大介の似顔絵にネット衝撃 『デジモン』デザイナー・渡辺けんじ描く「エグイって」 オリコンニュース",
+      "source": "オリコンニュース",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BZjZWQVd1azVDYm1MdUtIVkVZMHdqZ0l4RHNiSEotY3RtT1lPZUUwdWtkS1gxck9YZmI3c1QzUUVZTlFWSURfY2gxTzdiM1FmUFA5WlBn?oc=5",
+      "image": null,
+      "timestamp": 1796949300,
+      "created_at": "2026-12-11 09:35",
+      "title_orig": "Snow Man・佐久間大介の似顔絵にネット衝撃 『デジモン』デザイナー・渡辺けんじ描く「エグイって」",
+      "title_ja": "Snow Man・佐久間大介の似顔絵にネット衝撃 『デジモン』デザイナー・渡辺けんじ描く「エグイって」"
+    },
+    {
+      "id": "439166dfcb2a4c58dc3b1d9ccf106bee",
+      "title": "[공식] 디지몬 도감에 새로 리스크몬, 레프티리몬, 루비우스드라몬을 추가!",
+      "snippet": "디지몬 공식 사이트 ニュース",
+      "source": "digimon.net",
+      "source_badge": "디지몬웹",
+      "category": "game",
+      "category_name": "일반/뉴스",
+      "link": "https://digimon.net/topic/detail.php?id=2118",
+      "image": null,
+      "timestamp": 1796914800,
+      "created_at": "2026-12-11 00:00",
+      "title_orig": "デジモン図鑑に、新たにリスクモン、レプティリモン、ルビウスドラモンを追加！",
+      "title_ja": "デジモン図鑑に、新たにリスクモン、レプティリモン、ルビウスドラモンを追加！"
+    },
+    {
+      "id": "0cb4bd1200428857e077208291af38aa",
+      "title": "[일본뉴스] 『디지몬』 Snow Man 사쿠마 다이스케의 캐리커처 그려, 와타나베 켄지의 그림에 본인 깜짝! 임페리얼드라몬들과 쓰리샷 (오리콘)",
+      "snippet": "『デジモン』Snow Man・佐久間大介の似顔絵描く 渡辺けんじの絵に本人驚き！インペリアルドラモンたちと3ショット (オリコン) Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUlZlclhPZjJ3Z3Ntd0NDbzQ1TzN6WWRHUWg5R084Q1ZvT1hnTmNpcGpJaUtmX3pEN0M5LTRMOHBWLV9SU1VFbURGOXBwSTdXZEJKZ0NJNjNwTk5tc2tIVGIzZXFsYTNlc0xLbjBhRU5Ha003aXNSZmhwZWhWYzI3Rk5vZUxvbmhCWGx5LXZB?oc=5",
+      "image": null,
+      "timestamp": 1796902748,
+      "created_at": "2026-12-10 20:39",
+      "title_orig": "『デジモン』Snow Man・佐久間大介の似顔絵描く 渡辺けんじの絵に本人驚き！インペリアルドラモンたちと3ショット (オリコン)",
+      "title_ja": "『デジモン』Snow Man・佐久間大介の似顔絵描く 渡辺けんじの絵に本人驚き！インペリアルドラモンたちと3ショット (オリコン)"
+    },
+    {
+      "id": "691c550c8c0be6fcc1adf1947ade7fa8",
+      "title": "[일본뉴스] 『디지몬』 Snow Man 사쿠마 다이스케의 캐리커처 그려, 와타나베 켄지의 그림에 본인 깜짝! 임페리얼드라몬들과 쓰리샷",
+      "snippet": "『デジモン』Snow Man・佐久間大介の似顔絵描く 渡辺けんじの絵に本人驚き!インペリアルドラモンたちと3ショット オリコンニュース",
+      "source": "オリコンニュース",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiZGNod2tOVVFDQ01yRERCb3ZDZEY5MWl3T2hNT05hOGc3YXA3NGV6QVNtVDBLOFFEejBLbFBUUWxmMVBCUjZvRVJ1R2k3ZnAzMnJWdldR?oc=5",
+      "image": null,
+      "timestamp": 1796902740,
+      "created_at": "2026-12-10 20:39",
+      "title_orig": "『デジモン』Snow Man・佐久間大介の似顔絵描く 渡辺けんじの絵に本人驚き!インペリアルドラモンたちと3ショット",
+      "title_ja": "『デジモン』Snow Man・佐久間大介の似顔絵描く 渡辺けんじの絵に本人驚き!インペリアルドラモンたちと3ショット"
+    },
+    {
+      "id": "9ef201b96ef5862570cfd2c4a250ebf2",
+      "title": "[인스타] 국내 최초 디지몬 전시가 홍대에 떴다 🔥 디지몬 어드벤처가 으로 내일부터 홍대 스테이지 비밀에 찾아왔는데 디지몬 애니메이션 9개 시리즈를 한번에 볼 수 있고 세계 최초 공개되는 신규 3D 조형물까지! 디지몬 좋아하면 당장 홍대로 달려가세요🔥 🎁 예매 특전 ✔ 비밀(b",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GeXN1WDJrM2MtMmZpblBzSVZ3NlNPVGZDb29RWHlvd2VTZVdhZy1rTmd0RDA2UTA1WkhFRF8ta0xzYVBPT3F3VmRoRGwxbTdrTXAxanNn?oc=5",
+      "image": null,
+      "timestamp": 1796896039,
+      "created_at": "2026-12-10 18:47"
+    },
+    {
+      "id": "6be09c145737b75194e6ed0d5c95eae7",
+      "title": "[해외뉴스] 디지몬 앨리시온 파트 25 제4장: 4-3 이치에",
+      "snippet": "Digimon Alysion Part 25 Chapter 4: 4-3 Ichie YouTube",
+      "source": "YouTube",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80NGthdHl5bE1nelhoS2Z1bC0zb1p5OGQtZ2otaUMzVWFqbTdBd0xvTHBJMERXRUpURUwwOGd1eW15ai15YVc0cVJLQlNCdDVEekxxZ25rb2JUMjNI?oc=5",
+      "image": null,
+      "timestamp": 1796893218,
+      "created_at": "2026-12-10 18:00",
+      "title_orig": "Digimon Alysion Part 25 Chapter 4: 4-3 Ichie"
+    },
     {
       "id": "b9bb1f8600bc413d9d3476c8861d3d37",
       "title": "[현장] 추억의 ‘디지몬’ 홍대에 떴다…닷밀 ‘함께하는 운명展’ 개막",
@@ -146,6 +233,20 @@
       "image": null,
       "timestamp": 1796888353,
       "created_at": "2026-12-10 16:39"
+    },
+    {
+      "id": "10ef996b59ba9a728f0c7b0543c260ae",
+      "title": "[인스타] 전시회 «디지몬 어드벤처: 우리를 잇는 운명»의 신상품 라인업 발표!** 기다린 보람이 있었습니다. 전시회 굿즈를 확대할 새로운 한정 상품 셀렉션이 찾아옵니다. 모든 l",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "sns",
+      "category_name": "SNS/해외",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xb2FNR1luaEtNb3hFaFVrZThwSFlxaVJidGEzdFVvYlY1RnF4RGlMLUVvZ3ZFWkd0LWR2TXlUaGtnMTFaT1I5RDlhZDRCRFdZUHc?oc=5",
+      "image": null,
+      "timestamp": 1796886344,
+      "created_at": "2026-12-10 16:05",
+      "title_orig": "¡Se anuncia una nueva lista de productos de la exposición «Digimon Adventure: Un destino que nos une»!** La espera ha merecido la pena: llega una nueva selección de artículos exclusivos para ampliar el merchandising de la exposición. ¡Descubre todas l"
     },
     {
       "id": "cbb85dea658f0ce58c16eca8942a79f3",
@@ -945,21 +1046,6 @@
       "title_ja": "真面目に仕事してます【デジモンタイムストレンジャー】#６０"
     },
     {
-      "id": "648c89e1a7f567b4d036eedf245507b2",
-      "title": "[일본뉴스] 「디지몬」 도트 피규어 참 제2탄! 그레이몬과 파타몬 등 총 6종, 로고 플레이트 W 참 사양 가샤퐁이 12월 3째 주 출시",
-      "snippet": "「デジモン」ドットフィギュアチャーム第2弾！グレイモンやパタモンなど全6種、ロゴプレートのWチャーム仕様ガシャポンが12月第3週発売 インサイド",
-      "source": "インサイド",
-      "source_badge": "일본뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxYjV3dE44SWhYLUhqTGQ4SzFsc25tbWdRWVpyS1laQ3pOYlo0T3NscDRLZVBNZmtKSi1Ld255bTJJODIwMlhvU3oyOUI2Sk9kR2FqN2s2YTV2aFM1WG9ReDhMZEN3TjBBd3c?oc=5",
-      "image": null,
-      "timestamp": 1796200803,
-      "created_at": "2026-12-02 17:40",
-      "title_orig": "「デジモン」ドットフィギュアチャーム第2弾！グレイモンやパタモンなど全6種、ロゴプレートのWチャーム仕様ガシャポンが12月第3週発売",
-      "title_ja": "「デジモン」ドットフィギュアチャーム第2弾！グレイモンやパタモンなど全6種、ロゴプレートのWチャーム仕様ガシャポンが12月第3週発売"
-    },
-    {
       "id": "8714e6b1d3cc2f149969ed4d1d394ab1",
       "title": "[일본뉴스] 「디지몬」 도트 피규어 참 제2탄! 그레이몬과 파타몬 등 총 6종, 로고 플레이트 W 참 사양 가샤퐁이 12월 3째 주 출시(인사이드)",
       "snippet": "「デジモン」ドットフィギュアチャーム第2弾！グレイモンやパタモンなど全6種、ロゴプレートのWチャーム仕様ガシャポンが12月第3週発売（インサイド） Yahoo!ニュース",
@@ -988,6 +1074,21 @@
       "created_at": "2026-12-02 17:40",
       "title_orig": "「デジモン」ドットフィギュアチャーム第2弾！グレイモンやパタモンなど全6種、ロゴプレートのWチャーム仕様ガシャポンが12月第3週発売 (インサイド)",
       "title_ja": "「デジモン」ドットフィギュアチャーム第2弾！グレイモンやパタモンなど全6種、ロゴプレートのWチャーム仕様ガシャポンが12月第3週発売 (インサイド)"
+    },
+    {
+      "id": "648c89e1a7f567b4d036eedf245507b2",
+      "title": "[일본뉴스] 「디지몬」 도트 피규어 참 제2탄! 그레이몬과 파타몬 등 총 6종, 로고 플레이트 W 참 사양 가샤퐁이 12월 3째 주 출시",
+      "snippet": "「デジモン」ドットフィギュアチャーム第2弾！グレイモンやパタモンなど全6種、ロゴプレートのWチャーム仕様ガシャポンが12月第3週発売 インサイド",
+      "source": "インサイド",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxYjV3dE44SWhYLUhqTGQ4SzFsc25tbWdRWVpyS1laQ3pOYlo0T3NscDRLZVBNZmtKSi1Ld255bTJJODIwMlhvU3oyOUI2Sk9kR2FqN2s2YTV2aFM1WG9ReDhMZEN3TjBBd3c?oc=5",
+      "image": null,
+      "timestamp": 1796198400,
+      "created_at": "2026-12-02 17:00",
+      "title_orig": "「デジモン」ドットフィギュアチャーム第2弾！グレイモンやパタモンなど全6種、ロゴプレートのWチャーム仕様ガシャポンが12月第3週発売",
+      "title_ja": "「デジモン」ドットフィギュアチャーム第2弾！グレイモンやパタモンなど全6種、ロゴプレートのWチャーム仕様ガシャポンが12月第3週発売"
     },
     {
       "id": "8bf6c810817640cf2cbfedbf8a11f70c",
@@ -2382,8 +2483,8 @@
       "category_name": "일반/뉴스",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSnR5bWVaUTN0b0xuNkxPMFV4UjVPMjh4V2pMRnlnUjR5YW1Vb0NZdFVZS3I5UXM1cXVQbzNlRFlEX1dPMWZaZlg3Yml0emxFRXBXOGR0WVVLOXdCZWdiS0ZhTE1XRkE5TFlKSGRBbVZDMnhXdjJmWDBTdUdXXzRka01ubDJrVm81SkhGazl4Zmctd1pkZmNYazFNUVVZTVdCc3JTNFc3d2lSVy05Z0lENWJxTQ?oc=5",
       "image": null,
-      "timestamp": 1795503699,
-      "created_at": "2026-11-24 16:01",
+      "timestamp": 1795507200,
+      "created_at": "2026-11-24 17:00",
       "title_orig": "Digimon and Tamagotchi Swap Worlds for a Special 30th Anniversary Celebration Set"
     },
     {
@@ -2600,20 +2701,6 @@
       "title_orig": "Tamagotchi Digimon"
     },
     {
-      "id": "45a8d6d70c3c8fc198d2b6ba427b320f",
-      "title": "[해외뉴스] 다마고치 & 디지몬 크로스오버 버추얼 펫 발표",
-      "snippet": "Tamagotchi & Digimon Crossover Virtual Pets Announced Siliconera",
-      "source": "Siliconera",
-      "source_badge": "해외뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQejJubDJXRUE1eXNzbVNxc01UZnlEbWVVVXpLaEUzblhRWlU5REhtSEkzV005VmxqQm55VWFuaXg0TkdIdXpWOS1ScHc1ZGdlWFdSLWRqX3FYeEh1bjFqYlZhcllDMVA1a29ZdDlGWWRSc2Nrb3oxYkZWMTFOQWRIUGNoT2U2Zw?oc=5",
-      "image": null,
-      "timestamp": 1795467600,
-      "created_at": "2026-11-24 06:00",
-      "title_orig": "Tamagotchi & Digimon Crossover Virtual Pets Announced"
-    },
-    {
       "id": "4b159c27f538b2245cc6d6d9d535b460",
       "title": "[위키몬 신규] 디지몬 다마고치",
       "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (Digimon Tamagotchi)입니다.",
@@ -2685,19 +2772,6 @@
       "title_orig": "Bandai Unveils 30th Anniversary Crossover Bundles for Digimon and Tamagotchi"
     },
     {
-      "id": "51ac2e9cf5cfc7c0e8d5b391a81823c1",
-      "title": "[트윗] 【추천상품💿/#CD】 #디지몬_어드벤처 #디지몬 🍀여름 캠프를 떠났던 선택받은✨ 아이들👥 이상한🌊 조류에 휘말려 이세계➖ 디지털 월드에👾 날아왔다‼️ 그곳에서 만난💫 디지몬🦖을 ⚔️파트너로 삼아 세상을 구하는 이야기🎶 \"지금, 모험이 진화한다❕\" 💿 「Butter-Fly」 💿 「 - X",
-      "snippet": "X(트위터) 디지몬 공식/굿즈 속보 트윗입니다.",
-      "source": "X(트위터)",
-      "source_badge": "X(트위터)",
-      "category": "sns",
-      "category_name": "SNS/영상",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5MWVRZFdOcUJlam1ySS1pQ25qc24wNHc5dnN0N3p2RDFoSDVCWWp6UGpWZ0dBZGRjVGRiZEdkTU5hSFNwV2VwbUVsYUo1RHNPZ2tfVlNvS0Ixd3NKcXlyejZzdEh5RkU?oc=5",
-      "image": null,
-      "timestamp": 1795427533,
-      "created_at": "2026-11-23 18:52"
-    },
-    {
       "id": "850bb1f161100aad4cb5a814c5152e76",
       "title": "[일본뉴스] 다마고치×디지몬, 30주년 기념 세트 예약 개시――가격 8,800엔, 발송은 2027년 6월",
       "snippet": "たまごっち×デジモン、30周年の記念セットが予約開始――価格8,800円、発送は2027年6月 shiritomo",
@@ -2711,6 +2785,33 @@
       "created_at": "2026-11-23 17:53",
       "title_orig": "たまごっち×デジモン、30周年の記念セットが予約開始――価格8,800円、発送は2027年6月",
       "title_ja": "たまごっち×デジモン、30周年の記念セットが予約開始――価格8,800円、発送は2027年6月"
+    },
+    {
+      "id": "45a8d6d70c3c8fc198d2b6ba427b320f",
+      "title": "[해외뉴스] 다마고치 & 디지몬 크로스오버 버추얼 펫 발표",
+      "snippet": "Tamagotchi & Digimon Crossover Virtual Pets Announced Siliconera",
+      "source": "Siliconera",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQejJubDJXRUE1eXNzbVNxc01UZnlEbWVVVXpLaEUzblhRWlU5REhtSEkzV005VmxqQm55VWFuaXg0TkdIdXpWOS1ScHc1ZGdlWFdSLWRqX3FYeEh1bjFqYlZhcllDMVA1a29ZdDlGWWRSc2Nrb3oxYkZWMTFOQWRIUGNoT2U2Zw?oc=5",
+      "image": null,
+      "timestamp": 1795420800,
+      "created_at": "2026-11-23 17:00",
+      "title_orig": "Tamagotchi & Digimon Crossover Virtual Pets Announced"
+    },
+    {
+      "id": "51ac2e9cf5cfc7c0e8d5b391a81823c1",
+      "title": "[트윗] 【추천상품💿/#CD】 #디지몬_어드벤처 #디지몬 🍀여름 캠프를 떠났던 선택받은✨ 아이들👥 이상한🌊 조류에 휘말려 이세계➖ 디지털 월드에👾 날아왔다‼️ 그곳에서 만난💫 디지몬🦖을 ⚔️파트너로 삼아 세상을 구하는 이야기🎶 \"지금, 모험이 진화한다❕\" 💿 「Butter-Fly」 💿 「 - X",
+      "snippet": "X(트위터) 디지몬 공식/굿즈 속보 트윗입니다.",
+      "source": "X(트위터)",
+      "source_badge": "X(트위터)",
+      "category": "sns",
+      "category_name": "SNS/영상",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5MWVRZFdOcUJlam1ySS1pQ25qc24wNHc5dnN0N3p2RDFoSDVCWWp6UGpWZ0dBZGRjVGRiZEdkTU5hSFNwV2VwbUVsYUo1RHNPZ2tfVlNvS0Ixd3NKcXlyejZzdEh5RkU?oc=5",
+      "image": null,
+      "timestamp": 1795420800,
+      "created_at": "2026-11-23 17:00"
     },
     {
       "id": "07923b1eb31a8904afccf8000db02de8",
@@ -12579,6 +12680,20 @@
       "created_at": "2026-09-15 16:00",
       "title_orig": "BANPRESTOプライズ「デジモン DIGIVICE STAND！アグモン」デジヴァイス型台座の第2弾商品画像公開！",
       "title_ja": "BANPRESTOプライズ「デジモン DIGIVICE STAND！アグモン」デジヴァイス型台座の第2弾商品画像公開！"
+    },
+    {
+      "id": "cc1c97294ca956125ffb256ed1d2cd67",
+      "title": "[해외뉴스] 반프레스토, 디지바이스 스탠드 공개! 인기 디지바이스 베이스 시리즈 제2탄, 아구몬 프라이즈 피규어!",
+      "snippet": "BANPRESTO Unveils DIGIVICE STAND! Agumon Prize Figure, Second in the Popular Digivice Base Series! 玩具人 TOY PEOPLE",
+      "source": "玩具人 TOY PEOPLE",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtTDMtZ0V4S1BGWkhxbjJRVHhodXZrZkh5RnRsNHU0blUtcEM5UFotMV9IdEdwTE9haXc0Yjl5LW5RclF5TTlCZHhQRldiSVhU?oc=5",
+      "image": null,
+      "timestamp": 1789455600,
+      "created_at": "2026-09-15 16:00",
+      "title_orig": "BANPRESTO Unveils DIGIVICE STAND! Agumon Prize Figure, Second in the Popular Digivice Base Series!"
     },
     {
       "id": "a08daecee63ad5ed4bdee352ba3e6343",
