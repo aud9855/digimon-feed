@@ -1,70 +1,70 @@
 {
-  "last_updated": "2026-12-11 13:09:57",
-  "total_count": 905,
+  "last_updated": "2026-12-12 06:36:49",
+  "total_count": 919,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.9
+      "seconds": 1.8
     },
     {
       "name": "Google News (EN)",
-      "count": 34,
+      "count": 33,
       "errors": 0,
-      "seconds": 1.5
+      "seconds": 1.9
     },
     {
       "name": "Google News (JA)",
       "count": 34,
       "errors": 0,
-      "seconds": 1.6
+      "seconds": 1.5
     },
     {
       "name": "루리웹 모형정보",
       "count": 32,
       "errors": 0,
-      "seconds": 2.5
+      "seconds": 1.8
     },
     {
       "name": "디시 디지몬",
       "count": 0,
       "errors": 1,
-      "seconds": 0.9,
+      "seconds": 1.2,
       "last_error": "DC digimon HTTP 403"
     },
     {
       "name": "디시 디지카",
       "count": 0,
       "errors": 1,
-      "seconds": 0.9,
+      "seconds": 1.2,
       "last_error": "DC tcg_digimon HTTP 404"
     },
     {
       "name": "TCG 포털",
-      "count": 11,
+      "count": 12,
       "errors": 0,
-      "seconds": 1.1
+      "seconds": 1.0
     },
     {
       "name": "WithTheWill",
       "count": 0,
       "errors": 1,
-      "seconds": 0.2,
+      "seconds": 0.1,
       "last_error": "WithTheWill crawling failed: 403 Client Error: Forbidden for url: https://withthewill.net/forums/announcements-and-news.10/index.rss"
     },
     {
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 0.2
+      "seconds": 0.3
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.5
+      "seconds": 0.4
     },
     {
       "name": "X(트위터)",
@@ -74,15 +74,15 @@
     },
     {
       "name": "Instagram",
-      "count": 67,
+      "count": 73,
       "errors": 0,
-      "seconds": 2.7
+      "seconds": 2.9
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9
+      "seconds": 0.8
     },
     {
       "name": "해외 애니 뉴스",
@@ -94,31 +94,31 @@
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 1.3
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 31,
       "errors": 0,
-      "seconds": 2.4
+      "seconds": 2.2
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
-      "count": 24,
+      "count": 23,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.2
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.5
+      "seconds": 1.3
     },
     {
       "name": "루리웹 게임·애니",
       "count": 25,
       "errors": 0,
-      "seconds": 1.6
+      "seconds": 1.3
     },
     {
       "name": "아카라이브",
@@ -130,10 +130,181 @@
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.6
+      "seconds": 0.5
     }
   ],
   "feeds": [
+    {
+      "id": "5aea8ac83272d887100a43b22f4b3092",
+      "title": "[일본뉴스] 12월 13일(일) 방송되는 『우리가 고른 베스트 어드벤처』는 TV 애니메이션 「디지몬 어드벤처」에서 【제52화】",
+      "snippet": "12月13日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンアドベンチャー」より、【第52話】 ニコニコニュース",
+      "source": "ニコニコニュース",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QOHNpMlV3R2I0Z2N5cld1OFY0OG5iUnI2bGVrdGd2aXJlQjhGYkVyc01lMHNjcFhkaUp4cG5VZkR6Ukg4YmVubEQwSmxVWENUYmRnbVFjU3llTHBWVmxqREpadktPRmxheHVqcTk2c0hieTVEanQxcw?oc=5",
+      "image": null,
+      "timestamp": 1797016881,
+      "created_at": "2026-12-12 04:21",
+      "title_orig": "12月13日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンアドベンチャー」より、【第52話】",
+      "title_ja": "12月13日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンアドベンチャー」より、【第52話】"
+    },
+    {
+      "id": "033bd1eb4552be2b6222a25b7d1b14d4",
+      "title": "[위키몬 신규] 쿠쿤",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (Kukun)입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/Kukun",
+      "image": null,
+      "timestamp": 1797016866,
+      "created_at": "2026-12-12 04:21",
+      "title_orig": "Kukun"
+    },
+    {
+      "id": "1559cb11f1767809a845c0a7662f0654",
+      "title": "[위키몬 신규] BT-28",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (BT-28)입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/BT-28",
+      "image": null,
+      "timestamp": 1797011307,
+      "created_at": "2026-12-12 02:48"
+    },
+    {
+      "id": "184dd99883fe13a6599670cf47d884d6",
+      "title": "[위키몬 신규] ST-27",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (ST-27)입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/ST-27",
+      "image": null,
+      "timestamp": 1797009637,
+      "created_at": "2026-12-12 02:20"
+    },
+    {
+      "id": "a3731542f8ac9b6c7cb29b02855dacb1",
+      "title": "[일본뉴스] 「디지몬일 필요성은…?」 디지몬 어드벤처 02 THE BEGINNING 05 님의 영화 리뷰(감상・평가)",
+      "snippet": "「デジモンである必要性は…？」デジモンアドベンチャー02 THE BEGINNING 05さんの映画レビュー（感想・評価） 映画.com",
+      "source": "映画.com",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nb1QwWm11V2JLbjBiMHM3NlMxUl9DRFpicnZLcjVKMFZBRWJxNjRvRHdCZFYzWHJ6RzF5TWxGV2lTbFJVeThESkVTVkVYWjBrV3p0X3BEbEQ?oc=5",
+      "image": null,
+      "timestamp": 1796994393,
+      "created_at": "2026-12-11 22:06",
+      "title_orig": "「デジモンである必要性は…？」デジモンアドベンチャー02 THE BEGINNING 05さんの映画レビュー（感想・評価）",
+      "title_ja": "「デジモンである必要性は…？」デジモンアドベンチャー02 THE BEGINNING 05さんの映画レビュー（感想・評価）"
+    },
+    {
+      "id": "7032ec0e97697dafca975a41b812dde5",
+      "title": "[트윗] 【추천상품💿/#CD】 #디지몬 #DIGIMON #디지몬어드벤처 #디지몬비트브레이크 · · ────────── ·𖥸· ────────── · · 그 시절, 우리는 모두 선택받은 아이들이었다 · · ────────── ·𖥸· ────────── · · 새로운 모험의 설렘부터🪽 가슴 - X",
+      "snippet": "X(트위터) 디지몬 공식/굿즈 속보 트윗입니다.",
+      "source": "X(트위터)",
+      "source_badge": "X(트위터)",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40S2hkd0t4djJmQkhXVWF1Y0Uzb1VzeXY5R1RDT1NzUWFpSlZKODkwNERzR2hCeWZ0c0pJZVEweDZwaGRXdEdIdHVVLUpGaEpKS0NWN1VnNkx0UkFkT0lQWmhjUE4?oc=5",
+      "image": null,
+      "timestamp": 1796986505,
+      "created_at": "2026-12-11 19:55"
+    },
+    {
+      "id": "b5a6aa61f8068e14fa5509d83031cd33",
+      "title": "[하비뉴스] 디지몬 세이버즈 반짝반짝 캔배지 화모던 Ver. 8개들이 BOX [KADOKAWA] 《03월 예약》",
+      "snippet": "デジモンセイバーズ キラキラ缶バッジ 和モダンVer. 8個入りBOX[KADOKAWA]《０３月予約》 あみあみ",
+      "source": "아미아미",
+      "source_badge": "하비뉴스",
+      "category": "figure",
+      "category_name": "피규어/굿즈",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1d2xRU2xaVS0tUjVHeWY3YWJxcXdCMjR1aGlCUXQwY2R5akw1NDNrQ0hEY1N6Ny1XZmtPZkIyQlhkcjZWbUkwMl9FdlpsRGM5ay1BWFMwazBicTd3LXRyVk9MUkJWb2hzbGIxU1NpVU1QeGxNMExsYw?oc=5",
+      "image": null,
+      "timestamp": 1796981940,
+      "created_at": "2026-12-11 18:39",
+      "title_orig": "デジモンセイバーズ キラキラ缶バッジ 和モダンVer. 8個入りBOX[KADOKAWA]《０３月予約》",
+      "title_ja": "デジモンセイバーズ キラキラ缶バッジ 和モダンVer. 8個入りBOX[KADOKAWA]《０３月予約》"
+    },
+    {
+      "id": "221fd5f9ec2af056e4c17c521334b402",
+      "title": "[하비뉴스] 디지몬 테이머즈 볼펜 다과회 Ver. 임프몬 [KADOKAWA] 《03월 예약》",
+      "snippet": "デジモンテイマーズ ボールペン お茶会Ver. インプモン[KADOKAWA]《０３月予約》 あみあみ",
+      "source": "아미아미",
+      "source_badge": "하비뉴스",
+      "category": "figure",
+      "category_name": "피규어/굿즈",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ldnFfeW5lRkZpczlNSXA3VFBmSW9SZnZVblE2TDFDXzMzcEE5Qk5LN1AxdVhodG04NjE2OWZ2ek1jZzlIOGJ6TXpzNExQdjk0MzZudXJMZm5KMVo1amJndHJ6ZFJRWk1ZRnVrY2ZWcUh3TW9xR3hDcg?oc=5",
+      "image": null,
+      "timestamp": 1796981939,
+      "created_at": "2026-12-11 18:38",
+      "title_orig": "デジモンテイマーズ ボールペン お茶会Ver. インプモン[KADOKAWA]《０３月予約》",
+      "title_ja": "デジモンテイマーズ ボールペン お茶会Ver. インプモン[KADOKAWA]《０３月予約》"
+    },
+    {
+      "id": "7cd12663b7de9ff283f401706ed31bd9",
+      "title": "[하비뉴스] 디지몬 테이머즈 오로라 아크릴 카드 10개들이 BOX [KADOKAWA] 《03월 예약》",
+      "snippet": "デジモンテイマーズ オーロラアクリルカード 10個入りBOX[KADOKAWA]《０３月予約》 あみあみ",
+      "source": "아미아미",
+      "source_badge": "하비뉴스",
+      "category": "figure",
+      "category_name": "피규어/굿즈",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03RFcxZHY4TzhNU3VPQnRXbWZKQklYRi1kUkdHaW5FbnNhLUlNRWlUWTRERHlPWmc3UlFsT2ZMMm1rdHRSUWZ5SDd1SFFoU3gySDkxd2hMV3Y4OHJ3ajcxZzg2enpyS2pUREc5VHJuNzctOUExWjJGRg?oc=5",
+      "image": null,
+      "timestamp": 1796981939,
+      "created_at": "2026-12-11 18:38",
+      "title_orig": "デジモンテイマーズ オーロラアクリルカード 10個入りBOX[KADOKAWA]《０３月予約》",
+      "title_ja": "デジモンテイマーズ オーロラアクリルカード 10個入りBOX[KADOKAWA]《０３月予約》"
+    },
+    {
+      "id": "e832f20137d05ebb5fedf8c98276ca15",
+      "title": "[하비뉴스] 디지몬 세이버즈 오로라 아크릴 카드 8개들이 BOX [KADOKAWA] 《03월 예약》",
+      "snippet": "デジモンセイバーズ オーロラアクリルカード 8個入りBOX[KADOKAWA]《０３月予約》 あみあみ",
+      "source": "아미아미",
+      "source_badge": "하비뉴스",
+      "category": "figure",
+      "category_name": "피규어/굿즈",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFByejlrMzd6UG1BcVROd1VWbFplUzJJRVZVM3pBd0RxOC1rTDgwVHNacGJndHZEQ3NwUm9aT2dMNXZqRFJJZjV2R1VhZHBFMTVtN3M2ZGdTdFBWYmg5RDV2RWc0Xzg5cktKVFk4eUVHY0ZuMXVDNVpSVg?oc=5",
+      "image": null,
+      "timestamp": 1796981938,
+      "created_at": "2026-12-11 18:38",
+      "title_orig": "デジモンセイバーズ オーロラアクリルカード 8個入りBOX[KADOKAWA]《０３月予約》",
+      "title_ja": "デジモンセイバーズ オーロラアクリルカード 8個入りBOX[KADOKAWA]《０３月予約》"
+    },
+    {
+      "id": "81209705f1e78db79a3667235b492aa1",
+      "title": "어른도 아이도 ‘선택받은 아이들’…닷밀, 디지몬 어드벤처展 개막",
+      "snippet": "어른도 아이도 ‘선택받은 아이들’…닷밀, 디지몬 어드벤처展 개막 동아일보",
+      "source": "동아일보",
+      "source_badge": "뉴스",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lbzYxdTIwMEZESXNSRkMwY1BRemJITlA1elJjVkpmSFd2bHBCd0c4bHVMX3V2T1JLNjE1RGtrWXlzQUxkRE81T3IxaXl6a0FtcWNDeG9rcjRxWktXT192emc1VU5qZlRjeFMxYTd0MXlwTm1nSnfSAWZBVV95cUxOX3ZSTng0c1plVU0wZ2RoRjN3aktvd01rczIwbVZzbV80ejdLMzR2SU5tU0k3Qk1oV0VCb0ZjcEtHRWNvdDdkLVZPbUw1YmdnZ0lhYWU2TkhPY2dKdURXMVQyNFZuamc?oc=5",
+      "image": null,
+      "timestamp": 1796972100,
+      "created_at": "2026-12-11 15:55"
+    },
+    {
+      "id": "d7394fa849d63ebcd367343db1b4e7a0",
+      "title": "[일본뉴스] 사쿠마 다이스케의 캐리커처 & “유키다루몬”을 디지몬 디자이너가 공개! 그 외 만화가가 그린 사쿠마 캐리커처 모음도 「너무 대단하다」 「귀중한 순간을 직접 목격했다」 「사랑이 전해져 훈훈하다」",
+      "snippet": "佐久間大介の似顔絵＆“ユキダルモン”をデジモンデザイナーが披露！ほか漫画家作の佐久間似顔絵まとめも「すごすぎる」「貴重な瞬間を目の当たりにしてしまった」「愛が届いてほっこり」 THE FIRST TIMES",
+      "source": "THE FIRST TIMES",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNQWRNa2dlZ0hoZnhnalhScWpsbFl3TFozdGo1S2dIcjJGLTEzNHJ1OVJKRlpVSjdKS3NOd01Fa25pU2NjVTBkLWJKYnVhVnFxWkZZWk9fblk?oc=5",
+      "image": null,
+      "timestamp": 1796972004,
+      "created_at": "2026-12-11 15:53",
+      "title_orig": "佐久間大介の似顔絵＆“ユキダルモン”をデジモンデザイナーが披露！ほか漫画家作の佐久間似顔絵まとめも「すごすぎる」「貴重な瞬間を目の当たりにしてしまった」「愛が届いてほっこり」",
+      "title_ja": "佐久間大介の似顔絵＆“ユキダルモン”をデジモンデザイナーが披露！ほか漫画家作の佐久間似顔絵まとめも「すごすぎる」「貴重な瞬間を目の当たりにしてしまった」「愛が届いてほっこり」"
+    },
     {
       "id": "1458d116b00fdebda789879ac197a925",
       "title": "[일본뉴스] Snow Man 사쿠마 다이스케의 캐리커처에 인터넷 충격, 『디지몬』 디자이너 와타나베 켄지가 그려 \"대박이라고\"",
@@ -148,6 +319,21 @@
       "created_at": "2026-12-11 09:35",
       "title_orig": "Snow Man・佐久間大介の似顔絵にネット衝撃 『デジモン』デザイナー・渡辺けんじ描く「エグイって」",
       "title_ja": "Snow Man・佐久間大介の似顔絵にネット衝撃 『デジモン』デザイナー・渡辺けんじ描く「エグイって」"
+    },
+    {
+      "id": "0d2899e5b28a615b265660bbcd79282b",
+      "title": "[일본뉴스] Snow Man 사쿠마 다이스케의 캐리커처에 인터넷 충격 『디지몬』 디자이너 와타나베 켄지 그림에 「대박이다」 (오리콘)",
+      "snippet": "Snow Man・佐久間大介の似顔絵にネット衝撃 『デジモン』デザイナー・渡辺けんじ描く「エグイって」 (オリコン) Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUkFSaHpkY1RibEp3cWFlR0ZMVk4zRGtuUXpmTTVWVkt4blhHOURYVzRIcThUTnF0b2FsN0JwSFVldURUVTRZWEVrcWRZaERrUC1KeUdiSmwtVHBZWWdVVmNIcU9DSjZwUTl2XzlSOFh1NEdKc3FVRF9SRVAtY0dHOTdrQ2YyNGVsNS1aeXRR?oc=5",
+      "image": null,
+      "timestamp": 1796949300,
+      "created_at": "2026-12-11 09:35",
+      "title_orig": "Snow Man・佐久間大介の似顔絵にネット衝撃 『デジモン』デザイナー・渡辺けんじ描く「エグイって」 (オリコン)",
+      "title_ja": "Snow Man・佐久間大介の似顔絵にネット衝撃 『デジモン』デザイナー・渡辺けんじ描く「エグイって」 (オリコン)"
     },
     {
       "id": "439166dfcb2a4c58dc3b1d9ccf106bee",
@@ -247,6 +433,20 @@
       "timestamp": 1796886344,
       "created_at": "2026-12-10 16:05",
       "title_orig": "¡Se anuncia una nueva lista de productos de la exposición «Digimon Adventure: Un destino que nos une»!** La espera ha merecido la pena: llega una nueva selección de artículos exclusivos para ampliar el merchandising de la exposición. ¡Descubre todas l"
+    },
+    {
+      "id": "d4d547c42ab6c8f33515b6caecb5f8a8",
+      "title": "[해외뉴스] 격돌, 디지몬의 왕 (2021)",
+      "snippet": "Clash, the King of Digimon (2021) IMDb",
+      "source": "IMDb",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONGVLQkpVRU9yMkZMTTliMlI2TlludGRYYUJfX3NzenBBQmk1cW9fWmZUREY1b3hQTHZQaWx6OUpNbk9QRndMOWV1TS1JLS1kaERjZzJRT3dkZGppLWJvLUpQRUg2WllwZXoyTlFyUEpTSU5HYkc5M2Y5cldYNVZzZU8tdjNta3lT?oc=5",
+      "image": null,
+      "timestamp": 1796879441,
+      "created_at": "2026-12-10 14:10",
+      "title_orig": "Clash, the King of Digimon (2021)"
     },
     {
       "id": "cbb85dea658f0ce58c16eca8942a79f3",
@@ -942,8 +1142,8 @@
       "category_name": "카드게임(TCG)",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcU11U3NjQlFtQVBkMnd1Z3FMY216cXR3Q29mZTdMMklCZEx4R2xycm05TTdIR1VPWXlyVnhrS3dpMHpTU1N3aGVRV0VZcmNaNzNsTjAxXzFTMlNyX0xFTjltT1FzZFZQamR6SUhxU3Q0TFJJOEI1ZlNiNFgzd3BLS1A1Wm5IRnYtZk5IZmFXNGsxN2M?oc=5",
       "image": null,
-      "timestamp": 1796278521,
-      "created_at": "2026-12-03 15:15",
+      "timestamp": 1796284800,
+      "created_at": "2026-12-03 17:00",
       "title_orig": "DigimonCG Decks: BT27 IGNITION OF X + EX14 MALEVOLENT VII"
     },
     {
@@ -1100,8 +1300,8 @@
       "category_name": "카드게임(TCG)",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BSGJ1Q2V5RUJ1N1F2SXZpbmdEV3F1SW4tU3p0SUx1cl9YUnhGaGFoZDMtZW9Cbm1uQXprb0JKMWtFWWI4cjVVdUtSVHZWdmhuVllURC1n?oc=5",
       "image": null,
-      "timestamp": 1796173598,
-      "created_at": "2026-12-02 10:06"
+      "timestamp": 1796198400,
+      "created_at": "2026-12-02 17:00"
     },
     {
       "id": "41d5e66e46d8eac63c1d407d48bad8ea",
@@ -2118,19 +2318,6 @@
       "title_ja": "オンラインカードゲーム「デジモンアリシオン」が正式リリース！バトルイベント「バトルカーニバル Ver.デュークモン」も11月26日より開催"
     },
     {
-      "id": "ae5d0b136bcded54341d68b94d1a20d4",
-      "title": "[네이버] 디지몬 마스터즈 온라인",
-      "snippet": "디지몬 마스터즈 온라인 NAVER",
-      "source": "네이버 게임",
-      "source_badge": "네이버",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Od25xa2lDaHgwbEk4QmhTV0V5azd2R092MnE0YmVLWUJfTC1SU0hueVZUcWtUb1FhZ2lHTkhqTURNZXVZOUJwTVJZNXBnMXVGdzEycENBMTdGWEpzWWhWREg4NU81QXgtZ3JIV3VsQjBYNVlrZDk3SS1OWQ?oc=5",
-      "image": null,
-      "timestamp": 1795598410,
-      "created_at": "2026-11-25 18:20"
-    },
-    {
       "id": "0c619f8d21ebdbc0134c912135fa893a",
       "title": "[일본뉴스] 【디지몬 UP】 타치카와 미미(미나)&팔몬은 뽑아야 할까?",
       "snippet": "【デジモンUP】太刀川ミミ＆パルモンは引くべき？ GameWith",
@@ -2972,6 +3159,19 @@
       "created_at": "2026-11-23 12:28",
       "title_orig": "祝30周年記念セット‼ DIGIMON TAMAGOTCHI＆TAMAGOTCHI DIGIMON",
       "title_ja": "祝30周年記念セット‼ DIGIMON TAMAGOTCHI＆TAMAGOTCHI DIGIMON"
+    },
+    {
+      "id": "10c3ae10a51b6f1cd5096e52dbe7c72d",
+      "title": "[인스타] ★최신 카드 소개★ 12월 23일 발매 예정인 『DAWN OF LIBERATOR』의 최신 카드를 소개합니다. 오늘 공개할 카드는 「마스터티라노몬」입니다. https://digimoncard.co.kr/ #디지몬카드게임 #디지몬 #デジカ #DigimonCardGame",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "figure",
+      "category_name": "피규어/굿즈",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95c3NYT3phQ1RYNTYwQlNqZkdyRzA3ZDlDVWdUZjJOQ3BCOG9iR0Z0dTEzdUlaVUp3S09nMUFZcXNxM285VWhDYTJWUW1JakZzRUE?oc=5",
+      "image": null,
+      "timestamp": 1795402966,
+      "created_at": "2026-11-23 12:02"
     },
     {
       "id": "86990d2c05a58fc63dcab92c0c654927",
@@ -4018,6 +4218,19 @@
       "created_at": "2026-11-16 19:35",
       "title_orig": "新作『DIGIMON ALYSION（デジモンアリシオン）』事前登録者が40万人突破！ 新キャラ「魁シシコ」も解禁",
       "title_ja": "新作『DIGIMON ALYSION（デジモンアリシオン）』事前登録者が40万人突破！ 新キャラ「魁シシコ」も解禁"
+    },
+    {
+      "id": "1a42f14cb244509de472018c49672756",
+      "title": "[네이버] 디지몬 마스터즈 온라인",
+      "snippet": "디지몬 마스터즈 온라인 NAVER",
+      "source": "네이버 게임",
+      "source_badge": "네이버",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyVXV0cmZiUDVjbWhVVlVQUng3WTRzbWx4alFsSDJZUXA3SGczOUxxZTg2Y29sZ3NTZmVybkRxdXAtaHc3SXlVMWdCeGtiZWhtMzlpckI0TUFlQ0tKbmlteGlXdUJtWEFvRmVITnRGNWZJLWZKbm9mN0NlQQ?oc=5",
+      "image": null,
+      "timestamp": 1794824404,
+      "created_at": "2026-11-16 19:20"
     },
     {
       "id": "db458c9698028dd034d17a1df858d4ab",
@@ -12297,6 +12510,20 @@
       "created_at": "2026-09-26 16:00"
     },
     {
+      "id": "91e20681cb80d31176ab2ccdab0f0c81",
+      "title": "[인스타] 데블몬 #digimon #devimon",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "sns",
+      "category_name": "SNS/해외",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Ickc3eGVJOWozQjkteWRiUk5fU1Y1em5jMUhmd0VHcXN4c3Z2SjJDVFFaWVExSGxHcE53MmJTQ0F2ZkNBTk9EXzI0UEdsdFpuQWc?oc=5",
+      "image": null,
+      "timestamp": 1790406000,
+      "created_at": "2026-09-26 16:00",
+      "title_orig": "Devimon #digimon #devimon"
+    },
+    {
       "id": "9a368b9ba1bd6ed4ddd576898731a288",
       "title": "[디지카] 내 건담 덱 | 에그맨 덱 빌더",
       "snippet": "My Gundam Decks | Egman Deck Builder Egman Deck Builder",
@@ -12818,32 +13045,6 @@
       "created_at": "2026-09-13 12:37",
       "title_orig": "エクスティラノモン | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク",
       "title_ja": "エクスティラノモン | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク"
-    },
-    {
-      "id": "e0ffbc3c5b06c5c10f33de0ab684fa22",
-      "title": "[인스타] ★최신 카드 소개★ 9월 18일 발매 예정인 『HACKERS' SLUMBER』의 최신 카드를 소개합니다. 오늘 공개할 카드는 「개굴몬」입니다. https://digimoncard.co.kr/ #디지몬카드게임 #디지몬 #デジカ #DigimonCardGame",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xY0V4ZUF4OUtQTTQ3MmZLMDgwd18ybi10MlFnUnV3cV9mQ2FNX0xWYUxHT2NaRXN6YTFTSFZpbHlQZ2tKMnA1VVBZZm40dndLd3c?oc=5",
-      "image": null,
-      "timestamp": 1789196400,
-      "created_at": "2026-09-12 16:00"
-    },
-    {
-      "id": "74e1c3f43c195b9051206b451e27bce0",
-      "title": "[인스타] ★최신 카드 소개★ 9월 18일 발매 예정인 『HACKERS' SLUMBER』의 박스 프로모 카드를 소개합니다. 오늘 공개할 카드는 「사기사카 히로코」「모니카 시몬즈」「시로키 아스나」입니다. https://digimoncard.co.kr/ #디지몬카드게임 #디지몬 #デジカ #DigimonCardGame",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HcjVKUUhMWlpHcjVKbVBqQnhoYW41ci04YXlhR1owR05KRmExUnluZ1dpRktxWTBNWFJLRDA2LTV6c3QtelQzVi1GakhiZEpGenc?oc=5",
-      "image": null,
-      "timestamp": 1789196400,
-      "created_at": "2026-09-12 16:00"
     },
     {
       "id": "93cfb36216af4fc9dd9fc863dc0b10d3",
