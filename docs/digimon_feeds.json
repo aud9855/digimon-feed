@@ -1,51 +1,51 @@
 {
-  "last_updated": "2026-12-12 06:36:49",
-  "total_count": 919,
+  "last_updated": "2026-12-12 20:37:08",
+  "total_count": 926,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.8
+      "seconds": 1.5
     },
     {
       "name": "Google News (EN)",
       "count": 33,
       "errors": 0,
-      "seconds": 1.9
+      "seconds": 1.3
     },
     {
       "name": "Google News (JA)",
       "count": 34,
       "errors": 0,
-      "seconds": 1.5
+      "seconds": 1.3
     },
     {
       "name": "루리웹 모형정보",
       "count": 32,
       "errors": 0,
-      "seconds": 1.8
+      "seconds": 2.1
     },
     {
       "name": "디시 디지몬",
       "count": 0,
       "errors": 1,
-      "seconds": 1.2,
+      "seconds": 0.8,
       "last_error": "DC digimon HTTP 403"
     },
     {
       "name": "디시 디지카",
       "count": 0,
       "errors": 1,
-      "seconds": 1.2,
+      "seconds": 0.8,
       "last_error": "DC tcg_digimon HTTP 404"
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 1.0
+      "seconds": 0.9
     },
     {
       "name": "WithTheWill",
@@ -58,82 +58,167 @@
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 0.3
+      "seconds": 0.2
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.4
+      "seconds": 0.5
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.5
+      "seconds": 0.4
     },
     {
       "name": "Instagram",
-      "count": 73,
+      "count": 71,
       "errors": 0,
-      "seconds": 2.9
+      "seconds": 2.2
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 0.8
+      "seconds": 0.7
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9
+      "seconds": 0.7
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.2
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 31,
       "errors": 0,
-      "seconds": 2.2
+      "seconds": 2.3
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 23,
       "errors": 0,
-      "seconds": 1.2
+      "seconds": 1.1
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.1
     },
     {
       "name": "루리웹 게임·애니",
-      "count": 25,
+      "count": 24,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.4
     },
     {
       "name": "아카라이브",
       "count": 0,
       "errors": 0,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.5
+      "seconds": 0.4
     }
   ],
   "feeds": [
+    {
+      "id": "c5788f8daf93bef186df8b4b280f5ea9",
+      "title": "[루리웹] 디지몬 스토리 타임 스트레인저 DLC 영웅의 유지 스토리 트레일러, 키비...",
+      "snippet": "루리웹 PC뉴스 디지몬 최신 소식입니다.",
+      "source": "루리웹 PC뉴스",
+      "source_badge": "루리웹",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://bbs.ruliweb.com/news/board/1003/read/2361113",
+      "image": null,
+      "timestamp": 1797075180,
+      "created_at": "2026-12-12 20:33"
+    },
+    {
+      "id": "6c72ef4b74a88455fccede22fd4dd447",
+      "title": "[루리웹] 디지몬 스토리 타임 스트레인저 - 영웅의 유지 스토리 트레일러, 키비주얼",
+      "snippet": "루리웹 콘솔뉴스 디지몬 최신 소식입니다.",
+      "source": "루리웹 콘솔뉴스",
+      "source_badge": "루리웹",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://bbs.ruliweb.com/news/board/1001/read/2368341",
+      "image": null,
+      "timestamp": 1797075120,
+      "created_at": "2026-12-12 20:32"
+    },
+    {
+      "id": "6305cd3193679bbc42b3af8eadadd5e9",
+      "title": "[일본뉴스] TV 애니메이션 「디지몬 세이버즈」 방영 20주년! 기념 일러스트 해금! 팬 필견! 시리즈 디렉터 이토 나오유키 × 시리즈 구성 야마구치 료타의 스페셜 인터뷰도 공개!",
+      "snippet": "TVアニメ「デジモンセイバーズ」放送20周年！記念イラストを解禁！ファン必見！シリーズディレクター・伊藤尚往×シリーズ構成・山口亮太のスペシャルインタビューも公開！ PR TIMES",
+      "source": "PR TIMES",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2ajh3bXBxX01VcUg0Z0xBNHdSQ2hsa29nWUdYNGk1QXRqYXNra3VlaGg0WTJkMjFUOUt5cGc4NjhPYm55cjdFRVJ6bVRvOW0wa1c2eGUzQzhuR2tNNWtUUXpxR1dZWXlvU0E?oc=5",
+      "image": null,
+      "timestamp": 1797075001,
+      "created_at": "2026-12-12 20:30",
+      "title_orig": "TVアニメ「デジモンセイバーズ」放送20周年！記念イラストを解禁！ファン必見！シリーズディレクター・伊藤尚往×シリーズ構成・山口亮太のスペシャルインタビューも公開！",
+      "title_ja": "TVアニメ「デジモンセイバーズ」放送20周年！記念イラストを解禁！ファン必見！シリーズディレクター・伊藤尚往×シリーズ構成・山口亮太のスペシャルインタビューも公開！"
+    },
+    {
+      "id": "6c5e6a6b540ed0da909040559cac6c89",
+      "title": "[일본뉴스] 『디지몬 스토리 타임 스트레인저』 대형 DLC의 최신 영상 공개. 감마몬, 라라몬, 레올몬 등 등장 캐릭터와 디지몬 일거 공개",
+      "snippet": "『デジモンストーリー タイムストレンジャー』大型DLCの最新映像が公開。ガンマモン、ララモン、レオルモンなど登場キャラやデジモン一挙解禁 ファミ通",
+      "source": "ファミ通",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90WUJabElpaDV5N2RsZjlIcTZEUWx5UE5aRHVlVW9zWVFNdmdEVmY5QUhQSkpDLU51bnlzakdrQWs0dldZSzk4eEoyU2ppcm8xc1duUlNRRQ?oc=5",
+      "image": null,
+      "timestamp": 1797074640,
+      "created_at": "2026-12-12 20:24",
+      "title_orig": "『デジモンストーリー タイムストレンジャー』大型DLCの最新映像が公開。ガンマモン、ララモン、レオルモンなど登場キャラやデジモン一挙解禁",
+      "title_ja": "『デジモンストーリー タイムストレンジャー』大型DLCの最新映像が公開。ガンマモン、ララモン、レオルモンなど登場キャラやデジモン一挙解禁"
+    },
+    {
+      "id": "12ddc32a231b9b0fbf26e514c0d824bb",
+      "title": "[해외뉴스] 넷플릭스의 46분짜리 디스토피아 명작은 아이작 아시모프와 디지몬의 만남이다",
+      "snippet": "Netflix's 46-Minute Dystopian Masterpiece Is Isaac Asimov Meets Digimon ScreenRant",
+      "source": "ScreenRant",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpU01uWGItaU9DaVdoQjZnWElJMlRPcFp2YmJOMHUxUnFqME5neHRZTnU1YUJySnB2MDUzQjdhdUZkd3NELTUzbHBjcFpQQ3EzcUNkQ1VISmhFXzhib1BOVm1pUGpwRk9mXzRwQmJLT29qcVJzR0Iw?oc=5",
+      "image": null,
+      "timestamp": 1797034500,
+      "created_at": "2026-12-12 09:15",
+      "title_orig": "Netflix's 46-Minute Dystopian Masterpiece Is Isaac Asimov Meets Digimon"
+    },
+    {
+      "id": "d9d118a0bd8ef0a6decc9b379af80fe7",
+      "title": "[일본뉴스] 사쿠마 다이스케의 캐리커처 & “프리지몬”을 디지몬 디자이너가 공개! 그 외 만화가가 그린 사쿠마 캐리커처 모음도 “너무 대단하다” “귀중한 순간을 직접 목격했다” “사랑이 전해져 훈훈하다” - 이미지 목록",
+      "snippet": "佐久間大介の似顔絵＆“ユキダルモン”をデジモンデザイナーが披露！ほか漫画家作の佐久間似顔絵まとめも「すごすぎる」「貴重な瞬間を目の当たりにしてしまった」「愛が届いてほっこり」 - 画像一覧 THE FIRST TIMES",
+      "source": "THE FIRST TIMES",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQWJLTXFOWVUycEtyNGVIYW01QUlqcDJyZTNSbGktM2lzWmFZSGFhYnJNZHpRTXFIQXNzYWJnLVhkeEdPcUFOUkZQN2dVRnktRU1teEhER3huRHZXR0FCQXBMek43V1Q4dkFtazA4d01GYTkxZUoyN21LRElaVF8yOA?oc=5",
+      "image": null,
+      "timestamp": 1797031922,
+      "created_at": "2026-12-12 08:32",
+      "title_orig": "佐久間大介の似顔絵＆“ユキダルモン”をデジモンデザイナーが披露！ほか漫画家作の佐久間似顔絵まとめも「すごすぎる」「貴重な瞬間を目の当たりにしてしまった」「愛が届いてほっこり」 - 画像一覧",
+      "title_ja": "佐久間大介の似顔絵＆“ユキダルモン”をデジモンデザイナーが披露！ほか漫画家作の佐久間似顔絵まとめも「すごすぎる」「貴重な瞬間を目の当たりにしてしまった」「愛が届いてほっこり」 - 画像一覧"
+    },
     {
       "id": "5aea8ac83272d887100a43b22f4b3092",
       "title": "[일본뉴스] 12월 13일(일) 방송되는 『우리가 고른 베스트 어드벤처』는 TV 애니메이션 「디지몬 어드벤처」에서 【제52화】",
@@ -278,6 +363,20 @@
       "title_ja": "デジモンセイバーズ オーロラアクリルカード 8個入りBOX[KADOKAWA]《０３月予約》"
     },
     {
+      "id": "29fc6bb065e6fb2f3380dd80f0c30bdd",
+      "title": "[해외뉴스] 디지몬 알리시온 파트 27 챕터 4: 4-5 걸스 데이 바우트",
+      "snippet": "Digimon Alysion Part 27 Chapter 4: 4-5 Girl's Day Bout YouTube",
+      "source": "YouTube",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4xdUVXSmNrRjh1MTlRZ0ZRZThkTF9XblFvNmNUUHJ6YU1RMkpkdmZXaU9QejF4QmdxRTNuTEhIOGM2QQ?oc=5",
+      "image": null,
+      "timestamp": 1796979631,
+      "created_at": "2026-12-11 18:00",
+      "title_orig": "Digimon Alysion Part 27 Chapter 4: 4-5 Girl's Day Bout"
+    },
+    {
       "id": "81209705f1e78db79a3667235b492aa1",
       "title": "어른도 아이도 ‘선택받은 아이들’…닷밀, 디지몬 어드벤처展 개막",
       "snippet": "어른도 아이도 ‘선택받은 아이들’…닷밀, 디지몬 어드벤처展 개막 동아일보",
@@ -336,6 +435,21 @@
       "title_ja": "Snow Man・佐久間大介の似顔絵にネット衝撃 『デジモン』デザイナー・渡辺けんじ描く「エグイって」 (オリコン)"
     },
     {
+      "id": "ab3af092f064b5b6290692355753897a",
+      "title": "[일본뉴스] 관련 사진 | Snow Man 사쿠마 다이스케 캐리커처에 인터넷 충격, 『디지몬』 디자이너 와타나베 켄지가 그려 “대박이다”",
+      "snippet": "関連写真 | Snow Man・佐久間大介の似顔絵にネット衝撃 『デジモン』デザイナー・渡辺けんじ描く「エグイって」 オリコンニュース",
+      "source": "オリコンニュース",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KcEtmejV2ekYwZFZndFdwcFB6dUtQLUE0Y3RyQ1hzNEJJSnZSX0c1Zjk0emplZmVuSHdYM0xRdnRJTjBIVEV2Y3hkQWNITDJSYjc0VkpUYWR2VzduWmJWVWMwZEMxWk4yalE?oc=5",
+      "image": null,
+      "timestamp": 1796949300,
+      "created_at": "2026-12-11 09:35",
+      "title_orig": "関連写真 | Snow Man・佐久間大介の似顔絵にネット衝撃 『デジモン』デザイナー・渡辺けんじ描く「エグイって」",
+      "title_ja": "関連写真 | Snow Man・佐久間大介の似顔絵にネット衝撃 『デジモン』デザイナー・渡辺けんじ描く「エグイって」"
+    },
+    {
       "id": "439166dfcb2a4c58dc3b1d9ccf106bee",
       "title": "[공식] 디지몬 도감에 새로 리스크몬, 레프티리몬, 루비우스드라몬을 추가!",
       "snippet": "디지몬 공식 사이트 ニュース",
@@ -379,6 +493,19 @@
       "created_at": "2026-12-10 20:39",
       "title_orig": "『デジモン』Snow Man・佐久間大介の似顔絵描く 渡辺けんじの絵に本人驚き!インペリアルドラモンたちと3ショット",
       "title_ja": "『デジモン』Snow Man・佐久間大介の似顔絵描く 渡辺けんじの絵に本人驚き!インペリアルドラモンたちと3ショット"
+    },
+    {
+      "id": "ed0b9d54c28a705fdc526293a425b11d",
+      "title": "[인스타] #광고 어드벤처부터 최신작까지, 추억의 디지몬 총출동 1999년 디지몬 어드벤처부터 최신 시리즈 디지몬 비트브레이크까지, 무려 9개 시리즈를 한자리에서 만나볼 수 있는 특별한 전시 〈디지몬 어드벤처: 함께하는 운명展〉 어릴 적 TV 앞에서 설레는 마음으로 보던 디",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IYVg4cnpIMWRSQ0NYUHVLcU1rUEdaLXp2ZFREUXY5M3VTS2JkTllYdFEtYllRTFppLU5yMS02djVOUGlQcm9lMWxwUndTeW1lNDZ4Ulln?oc=5",
+      "image": null,
+      "timestamp": 1796902133,
+      "created_at": "2026-12-10 20:28"
     },
     {
       "id": "9ef201b96ef5862570cfd2c4a250ebf2",
@@ -433,6 +560,19 @@
       "timestamp": 1796886344,
       "created_at": "2026-12-10 16:05",
       "title_orig": "¡Se anuncia una nueva lista de productos de la exposición «Digimon Adventure: Un destino que nos une»!** La espera ha merecido la pena: llega una nueva selección de artículos exclusivos para ampliar el merchandising de la exposición. ¡Descubre todas l"
+    },
+    {
+      "id": "3d8aab34f24e09241748229b76cfefb2",
+      "title": "[인스타] 선택 받은 아이들 특: 전시 보면서 눈물 흘림 어린 시절 TV 앞에 모여 디지몬을 보던 추억이 있다면 주목! 🦖 1999년 방영된 초대작 《디지몬 어드벤처》부터 최신작 《디지몬 비트브레이크》까지, 9개 애니메이션 시리즈를 한자리에서 만날 수 있는 전시가 홍대에 문을 엽니",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWMHc5RFRSZ0d2eEgyRldudTZkQzJoM0QtQUczUHJubnJmREFMUVlNVFNUaVBvTFBhTzdKMFFJSFo3Mm1jR0lDMG9kV2VncVVxS2p0V1pn?oc=5",
+      "image": null,
+      "timestamp": 1796885581,
+      "created_at": "2026-12-10 15:53"
     },
     {
       "id": "d4d547c42ab6c8f33515b6caecb5f8a8",
@@ -909,6 +1049,19 @@
       "image": null,
       "timestamp": 1796378810,
       "created_at": "2026-12-04 19:06"
+    },
+    {
+      "id": "7f46db82e9a84e49786c13c9cca346c4",
+      "title": "[디지카] 이벤트 - 12월 테이머 배틀",
+      "snippet": "이벤트 - 12월 테이머 배틀 디지몬 카드 게임",
+      "source": "공식 디지카KR",
+      "source_badge": "디지카",
+      "category": "card",
+      "category_name": "카드게임(TCG)",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zbEJocEJUdUhuT3hPVnhCTnRZVnNmNmZkVTNKM21BWG5EOXF1YjlmeEx1bW05UXIwYVk5WGxURC1XQWVFZG1BbEY5a3RxUQ?oc=5",
+      "image": null,
+      "timestamp": 1796371993,
+      "created_at": "2026-12-04 17:13"
     },
     {
       "id": "4805e9710ee19a1514a264dfce854025",
@@ -12987,64 +13140,6 @@
       "image": null,
       "timestamp": 1789311600,
       "created_at": "2026-09-14 00:00"
-    },
-    {
-      "id": "b34cb16609d15d9b01832ba950a9e77d",
-      "title": "[인스타] #반다이(BANDAI)가 TV 애니메이션 ‘#디지몬어드벤처’ 시리즈에 등장한 역대 디지바이스를 미니어처 패키지 참으로 재현한 ‘디지바이스 패키지 참 & 비스킷’을 2027년 1월 출시합니다. 디지바이스, D-3, 디아크, 디스캐너를 각각 2가지 컬러로 구성하고 시크릿 1종을",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15TktfdlE3QVVOQ0pOVlEyUHBhV2J3c2RFX00wc0VvcGhLRkxiMU1mZnU3dXplaVhzSXBncGdCWWpscEhVMVE0NUxUdDBfZzdRV2c?oc=5",
-      "image": null,
-      "timestamp": 1789282800,
-      "created_at": "2026-09-13 16:00"
-    },
-    {
-      "id": "35d506be91c7652b42ed0acf6669ac3f",
-      "title": "[일본뉴스] 스나몬 | CHARACTER | DIGIMON BEATBREAK - 디지몬 비트브레이크",
-      "snippet": "スナモン | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク 東映アニメーション",
-      "source": "東映アニメーション",
-      "source_badge": "일본뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM3Jwd1c0QzhrS2lQMzFtX0RGOWx6RFBjNnlaVTVhYXhpcW9Kdlpha2xzUkJnckxDRGp5RV85SmgyWHpXem9teWZoa05Ucy1vNkdLcnc0TXg4WExiNDkxcWtPMkNqZUVqSE1oSmRxelYyT3ZNd09iM2Y1U2hYeGdQLQ?oc=5",
-      "image": null,
-      "timestamp": 1789270629,
-      "created_at": "2026-09-13 12:37",
-      "title_orig": "スナモン | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク",
-      "title_ja": "スナモン | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク"
-    },
-    {
-      "id": "fef1deda6d974770fda0f52fd8c9ee60",
-      "title": "[일본뉴스] 데스메라몬 | CHARACTER | DIGIMON BEATBREAK - 디지몬 비트브레이크",
-      "snippet": "デスメラモン | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク 東映アニメーション",
-      "source": "東映アニメーション",
-      "source_badge": "일본뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ2FqLXlaV3Y2bVp6NjljRnBUOVo2b2RNVExyamFSQi03dnl0TXlfRk1URGptckRpYWwyMGg0RVJfeG5VVndEdFVvVnFOb0l2OHBURllMdjJZVHI3ZkliZm9lWVgxZmpRd2hnbHM3eXJBYmdVRUN1V2hjMnB6M20taA?oc=5",
-      "image": null,
-      "timestamp": 1789270628,
-      "created_at": "2026-09-13 12:37",
-      "title_orig": "デスメラモン | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク",
-      "title_ja": "デスメラモン | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク"
-    },
-    {
-      "id": "e24d0a56a105e09f079825456c8465c4",
-      "title": "[일본뉴스] 엑스티라노몬 | 캐릭터 | 디지몬 비트브레이크 - 디지몬 비트브레이크",
-      "snippet": "エクスティラノモン | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク 東映アニメーション",
-      "source": "東映アニメーション",
-      "source_badge": "일본뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVEZ1QnFxU1BLeFg5dmhNQ05VN0NiLWtKZzdKanJKUklrSkh1Z20zQ2ZYNkxLN2hzblNub0I1NjlQRG9CWnc0ZUxZTVNTdzkyTEhORjJ3Z0pvWHBSTUhuUmdJbTAtRkFtTk5nV1hwX28zNHpsbEd4Mk9jM2lTTklieA?oc=5",
-      "image": null,
-      "timestamp": 1789270628,
-      "created_at": "2026-09-13 12:37",
-      "title_orig": "エクスティラノモン | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク",
-      "title_ja": "エクスティラノモン | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク"
     },
     {
       "id": "93cfb36216af4fc9dd9fc863dc0b10d3",
