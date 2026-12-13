@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-13 12:32:39",
-  "total_count": 959,
+  "last_updated": "2026-12-14 03:40:29",
+  "total_count": 966,
   "retention_days": 90,
   "sources": [
     {
@@ -11,41 +11,41 @@
     },
     {
       "name": "Google News (EN)",
-      "count": 30,
+      "count": 29,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.7
     },
     {
       "name": "Google News (JA)",
-      "count": 33,
+      "count": 35,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.6
     },
     {
       "name": "루리웹 모형정보",
-      "count": 32,
+      "count": 31,
       "errors": 0,
-      "seconds": 1.7
+      "seconds": 1.8
     },
     {
       "name": "디시 디지몬",
       "count": 0,
       "errors": 1,
-      "seconds": 0.9,
+      "seconds": 1.6,
       "last_error": "DC digimon HTTP 403"
     },
     {
       "name": "디시 디지카",
       "count": 0,
       "errors": 1,
-      "seconds": 0.9,
+      "seconds": 1.6,
       "last_error": "DC tcg_digimon HTTP 404"
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 1.0
+      "seconds": 1.2
     },
     {
       "name": "WithTheWill",
@@ -70,25 +70,25 @@
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.4
+      "seconds": 0.6
     },
     {
       "name": "Instagram",
-      "count": 70,
+      "count": 68,
       "errors": 0,
-      "seconds": 2.3
+      "seconds": 3.1
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 0.7
+      "seconds": 1.1
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.8
+      "seconds": 0.9
     },
     {
       "name": "공식 뉴스 (digimon.net)",
@@ -100,11 +100,11 @@
       "name": "공식 상품 (digimon.net)",
       "count": 31,
       "errors": 0,
-      "seconds": 2.1
+      "seconds": 2.4
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
-      "count": 23,
+      "count": 24,
       "errors": 0,
       "seconds": 1.2
     },
@@ -112,13 +112,13 @@
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.0
+      "seconds": 1.2
     },
     {
       "name": "루리웹 게임·애니",
-      "count": 25,
+      "count": 24,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 2.5
     },
     {
       "name": "아카라이브",
@@ -130,22 +130,81 @@
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.4
+      "seconds": 0.5
     }
   ],
   "feeds": [
     {
-      "id": "c375f9ee74a01f1ba865c20950de9f9b",
-      "title": "[루리웹] [디지몬] 프로젝트 시동 예고 PV (2026.12.15 18:00)",
-      "snippet": "루리웹 애니정보 디지몬 최신 소식입니다.",
-      "source": "루리웹 애니정보",
-      "source_badge": "루리웹",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://bbs.ruliweb.com/family/211/board/300015/read/2445943",
+      "id": "01a07f69b6fe406a761ae16a15d4c897",
+      "title": "[위키몬 신규] 카스카베 무쿠로",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (Kasukabe Mukuro)입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/Kasukabe_Mukuro",
       "image": null,
-      "timestamp": 1797129600,
-      "created_at": "2026-12-13 11:40"
+      "timestamp": 1797178969,
+      "created_at": "2026-12-14 01:22",
+      "title_orig": "Kasukabe Mukuro"
+    },
+    {
+      "id": "0fa46d3cf07eb02062be3885d1f3b381",
+      "title": "[안드로이드] 반남, TCG 디지몬 크루세이더 안드로이드 출시",
+      "snippet": "[안드로이드] 반남, TCG 디지몬 크루세이더 안드로이드 출시 게임메카",
+      "source": "게임메카",
+      "source_badge": "뉴스",
+      "category": "card",
+      "category_name": "카드게임(TCG)",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSDByYlNLUmtqYkN1Tm11VUR0V1RnLTNIZFdNeS1tM29vQmdRRlI4Y0lkc1FIcGFPTHlyNlJZdDFOS01hblV4UzhfWWtSQTlYVVJ4OEpBT1VNZVlSZTNSOThZOWVwUDZOcUduQmZ2YS0yVF9jalNhbGN6a0gweWtkNUtGdllkMDJ2dGhWOWsyUndyc0w2?oc=5",
+      "image": null,
+      "timestamp": 1797167604,
+      "created_at": "2026-12-13 22:13"
+    },
+    {
+      "id": "c4e1c7d80b30ae4c35945c16be1dc09c",
+      "title": "[일본뉴스] 『디지몬 스토리 타임 스트레인저』 대형 DLC 「영웅의 유지」 스토리 트레일러 공개! 2027년 배포 예정",
+      "snippet": "『デジモンストーリー タイムストレンジャー』大型DLC「英雄の遺志」ストーリートレーラー公開！ 2027年配信予定 AppBank",
+      "source": "AppBank",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81OFhaSHFOaWFTT1hseWNEcVZFeHlxc0NqZlN3TFloLTZERUdYdkdodTM3MS1wU0FiQ1ZxTW9xN3Raam1WWUZXS3NXT0UxU2ZzRW1rWWxra1BUM3J6OXY4cA?oc=5",
+      "image": null,
+      "timestamp": 1797165513,
+      "created_at": "2026-12-13 21:38",
+      "title_orig": "『デジモンストーリー タイムストレンジャー』大型DLC「英雄の遺志」ストーリートレーラー公開！ 2027年配信予定",
+      "title_ja": "『デジモンストーリー タイムストレンジャー』大型DLC「英雄の遺志」ストーリートレーラー公開！ 2027年配信予定"
+    },
+    {
+      "id": "fad3ec109a87d631732db03f38b85f12",
+      "title": "[일본뉴스] 애니메이션 『디지몬 세이버즈』 전 48화 기간 한정 무료 배포. 20주년을 기념한 신규 일러스트, 메인 스태프 인터뷰 공개",
+      "snippet": "アニメ『デジモンセイバーズ』全48話が期間限定で無料配信。20周年を記念した描き下ろしイラスト、メインスタッフインタビュー解禁 ファミ通",
+      "source": "ファミ通",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pT0R5WXVYSHJRUkN4SWszYXNMUXN1TzlZT2pGam1sREtMbzQ4UUVmMjJiR0FMeHo5aGJrak9hSnc4Tlg5aF9FUVZjMGVnNS05UnlTVF9fOA?oc=5",
+      "image": null,
+      "timestamp": 1797151500,
+      "created_at": "2026-12-13 17:45",
+      "title_orig": "アニメ『デジモンセイバーズ』全48話が期間限定で無料配信。20周年を記念した描き下ろしイラスト、メインスタッフインタビュー解禁",
+      "title_ja": "アニメ『デジモンセイバーズ』全48話が期間限定で無料配信。20周年を記念した描き下ろしイラスト、メインスタッフインタビュー解禁"
+    },
+    {
+      "id": "3c5a8089c4f69d090b482fbdd891c3f0",
+      "title": "[일본뉴스] 「디지몬」 도트 피규어 참이 감성 자극! 그레이몬과 파타몬 등 전 6종, 로고 플레이트의 더블 참 사양 (인사이드)",
+      "snippet": "「デジモン」ドットフィギュアチャームがエモい！グレイモンやパタモンなど全6種、ロゴプレートのWチャーム仕様 (インサイド) Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbmExeXBQcUxQRHhSeVZVSGVxa25FTnFrRmNRM1hqb3MxS0JiUnJ3c2dEajk3X2hTVWZHUkNZeEpHeWNfRDJLR0RJVHM4YXROLXRWdktxd0pnbjhLXzItOTVySkZHN1k3cGY3R0lpT1d1YWVTVVB6aWxHc2loQkNDREw0NEVtT3NMbnBFY2RR?oc=5",
+      "image": null,
+      "timestamp": 1797129675,
+      "created_at": "2026-12-13 11:41",
+      "title_orig": "「デジモン」ドットフィギュアチャームがエモい！グレイモンやパタモンなど全6種、ロゴプレートのWチャーム仕様 (インサイド)",
+      "title_ja": "「デジモン」ドットフィギュアチャームがエモい！グレイモンやパタモンなど全6種、ロゴプレートのWチャーム仕様 (インサイド)"
     },
     {
       "id": "35ee7833e40077cb12bcb50f6a87f7db",
@@ -161,6 +220,21 @@
       "created_at": "2026-12-13 11:00",
       "title_orig": "「デジモン」ドットフィギュアチャームがエモい！グレイモンやパタモンなど全6種、ロゴプレートのWチャーム仕様（インサイド）",
       "title_ja": "「デジモン」ドットフィギュアチャームがエモい！グレイモンやパタモンなど全6種、ロゴプレートのWチャーム仕様（インサイド）"
+    },
+    {
+      "id": "3290ad0ff6f5cd5710b59699d1b942d3",
+      "title": "[일본뉴스] 반다이 남코, 디지몬의 대형 추가편에서 유타 일행의 스토리 영상 공개",
+      "snippet": "バンダイナムコ、デジモンの大型追加編でユウタたちの物語映像を公開 とれまがニュース",
+      "source": "とれまがニュース",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5meGh2MUw0Q3c4bTdBTUhQY051amFtcTdOWWlGbEFUbXNPejAxa1RadkxBaGxVSHBpa0RrbnRobVVWUnB6NWpvNHZXY24ycFl1MHRPSExIOUh4dFVpdzFZaVR3?oc=5",
+      "image": null,
+      "timestamp": 1797124813,
+      "created_at": "2026-12-13 10:20",
+      "title_orig": "バンダイナムコ、デジモンの大型追加編でユウタたちの物語映像を公開",
+      "title_ja": "バンダイナムコ、デジモンの大型追加編でユウタたちの物語映像を公開"
     },
     {
       "id": "64479e5ef065042482d4fd4f3e5c042c",
@@ -218,6 +292,21 @@
       "created_at": "2026-12-13 08:55",
       "title_orig": "あの頃の「選ばれし子どもたち」集まれ…歴代デジモンが勢ぞろい【現地ルポ】",
       "title_ja": "あの頃の「選ばれし子どもたち」集まれ…歴代デジモンが勢ぞろい【現地ルポ】"
+    },
+    {
+      "id": "0925e9d9b63ace24c4d61d30f7792d9f",
+      "title": "[인스타] 한국의 전시회 «디지몬: 공유된 운명»의 디지몬 비트브레이크 부스. #디지몬 #애니 #BEATBREAK #디퍼몬 #디지몬",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "sns",
+      "category_name": "SNS/해외",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YQjJmWndwekNSTWs5V01SWVRKN2poU24wYUJHZzU0akw4dFFMTHdYNktLQXZCLTlZWTdHbkVDNEJ6ajRWeHZSbHc1eWl6Zml6OWc?oc=5",
+      "image": null,
+      "timestamp": 1797118965,
+      "created_at": "2026-12-13 08:42",
+      "title_orig": "Stand de Digimon BeatBreak en la exhibición: «Digimon: Destinos compartidos», en Corea del sur. #Digimon #anime #BEATBREAK #Dippermon #デジモン",
+      "title_ja": "Stand de Digimon BeatBreak en la exhibición: «Digimon: Destinos compartidos», en Corea del sur. #Digimon #anime #BEATBREAK #Dippermon #デジモン"
     },
     {
       "id": "6a7cc40ad1c771ef61b05cdfac218c75",
@@ -333,6 +422,32 @@
       "title_ja": "『デジモンストーリー タイムストレンジャー』大型DLC「英雄の遺志」最新トレーラー公開！ 新主人公2人とともに2027年配信"
     },
     {
+      "id": "c375f9ee74a01f1ba865c20950de9f9b",
+      "title": "[루리웹] [디지몬] 프로젝트 시동 예고 PV (2026.12.15 18:00)",
+      "snippet": "루리웹 애니정보 디지몬 최신 소식입니다.",
+      "source": "루리웹 애니정보",
+      "source_badge": "루리웹",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://bbs.ruliweb.com/family/211/board/300015/read/2445943",
+      "image": null,
+      "timestamp": 1797087600,
+      "created_at": "2026-12-13 00:00"
+    },
+    {
+      "id": "91a4ebadf16c0efffb56950658e0e90d",
+      "title": "[루리웹] 디지몬 스토리 타임 스트레인저 - 영웅의 유지. 캐릭터 소개 유우타",
+      "snippet": "루리웹 콘솔뉴스 디지몬 최신 소식입니다.",
+      "source": "루리웹 콘솔뉴스",
+      "source_badge": "루리웹",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://bbs.ruliweb.com/news/board/1001/read/2368373",
+      "image": null,
+      "timestamp": 1797087600,
+      "created_at": "2026-12-13 00:00"
+    },
+    {
       "id": "24d35b6de9e11e570d50cc077c464183",
       "title": "[해외뉴스] 『디지몬 스토리 타임 스트레인저: 영웅의 유지』 확장팩 스토리 트레일러 공개",
       "snippet": "Digimon Story Time Stranger: A Hero’s Eternal Legacy Expansion Story Trailer Released NintendoSoup",
@@ -361,6 +476,20 @@
       "title_orig": "Digimon Story Time Stranger’s new DLC trailer threatens to revoke your existence"
     },
     {
+      "id": "d6363662756bab214f11133d00fc7266",
+      "title": "[해외뉴스] 『디지몬 스토리 타임 스트레인저: 영웅의 유지』 '스토리 트레일러' 공개",
+      "snippet": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released Nintendo Life",
+      "source": "Nintendo Life",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOWhZQmFEWEw3MUVPRktYd2NvZG5FWHBHUUVzQkZUeGxhU0dlcnZhckVrbGJ0RE9oa0F2OWhHUFU5ODlLSHAySDl1S25ramI1ZmUxNWN2WFlEVHNVNWU1UURyYW9NWGRKZEJMbEYxTjBEbmYxRGN6N21JNTVQU0JYWGlFSXpQZ3p6b1BEV2xoSUdrVDI1Y3JJNTdncGFpRGN5LWQzb3dta2N5TmlFdWZGSFcxTVBBQQ?oc=5",
+      "image": null,
+      "timestamp": 1797081840,
+      "created_at": "2026-12-12 22:24",
+      "title_orig": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released"
+    },
+    {
       "id": "d6b7e0a6e55662a268c961588fef3f90",
       "title": "[해외뉴스] 『디지몬 스토리: 타임 스트레인저』, '영웅의 유지' DLC 스토리 트레일러 공개",
       "snippet": "Digimon Story: Time Stranger releases story trailer for A Hero’s Eternal Legacy DLC Nintendo Everything",
@@ -373,20 +502,6 @@
       "timestamp": 1797081546,
       "created_at": "2026-12-12 22:19",
       "title_orig": "Digimon Story: Time Stranger releases story trailer for A Hero’s Eternal Legacy DLC"
-    },
-    {
-      "id": "d6363662756bab214f11133d00fc7266",
-      "title": "[해외뉴스] 『디지몬 스토리 타임 스트레인저: 영웅의 유지』 '스토리 트레일러' 공개",
-      "snippet": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released Nintendo Life",
-      "source": "Nintendo Life",
-      "source_badge": "해외뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOWhZQmFEWEw3MUVPRktYd2NvZG5FWHBHUUVzQkZUeGxhU0dlcnZhckVrbGJ0RE9oa0F2OWhHUFU5ODlLSHAySDl1S25ramI1ZmUxNWN2WFlEVHNVNWU1UURyYW9NWGRKZEJMbEYxTjBEbmYxRGN6N21JNTVQU0JYWGlFSXpQZ3p6b1BEV2xoSUdrVDI1Y3JJNTdncGFpRGN5LWQzb3dta2N5TmlFdWZGSFcxTVBBQQ?oc=5",
-      "image": null,
-      "timestamp": 1797080400,
-      "created_at": "2026-12-12 22:00",
-      "title_orig": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released"
     },
     {
       "id": "8fd87518393c93bbfdb509555645e9d0",
@@ -432,6 +547,21 @@
       "created_at": "2026-12-12 21:11",
       "title_orig": "『デジモンストーリー タイムストレンジャー』大型DLC「英雄の遺志」の最新映像にて、登場キャラやデジモンが一挙に公開",
       "title_ja": "『デジモンストーリー タイムストレンジャー』大型DLC「英雄の遺志」の最新映像にて、登場キャラやデジモンが一挙に公開"
+    },
+    {
+      "id": "daf23cc5df7e557b879d29f1ce5fc7e4",
+      "title": "[일본뉴스] 이미지·사진 | 디지몬 신 프로젝트 시동! 의문의 일러스트 공개 『디지몬 세이버즈』 20주년 기념 일러스트 & 전 48화 무료 공개 2번째 장",
+      "snippet": "画像・写真 | デジモン新プロジェクト始動！謎のイラスト公開 『デジモンセイバーズ』20周年で記念絵＆全48話無料公開へ 2枚目 オリコンニュース",
+      "source": "オリコンニュース",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14Vnl5M1JqUTZMcV9rb3B5SUt2WnMyb0p4ZDd3OXM3eDJnWHdBM3Vyai1qYjF1QnktN3dxOWk1bkJoVkF6U0cyZmhvWEdVWHJKdWZZeG9pMkhEUQ?oc=5",
+      "image": null,
+      "timestamp": 1797075881,
+      "created_at": "2026-12-12 20:44",
+      "title_orig": "画像・写真 | デジモン新プロジェクト始動！謎のイラスト公開 『デジモンセイバーズ』20周年で記念絵＆全48話無料公開へ 2枚目",
+      "title_ja": "画像・写真 | デジモン新プロジェクト始動！謎のイラスト公開 『デジモンセイバーズ』20周年で記念絵＆全48話無料公開へ 2枚目"
     },
     {
       "id": "80ef2acadca1a1dfae4d31fd9fd1c0b8",
@@ -1073,21 +1203,6 @@
       "title_orig": "🖤🤍Angewomon vs LadyDevimon for @electricboogaloopress ⚡️😸 Design I did a while ago that took me sooo long 💆‍♂️ Digimon has the most detailed character designs fr 😮‍💨 Ojalá les guste porque me demoré más que la chchchchchh"
     },
     {
-      "id": "73fa02888fd00c3c3aa902a05773cc20",
-      "title": "[하비뉴스] 그레이몬과 피요몬 등을 도트 디자인으로 입체화! 『디지몬』의 도트 피규어 참 시리즈 제2탄이 가샤폰에 등장!",
-      "snippet": "グレイモンやピヨモンなどをドットデザインで立体化！『デジモン』のドットフィギュアチャームシリーズ第2弾がガシャポンに登場！ 電撃ホビーウェブ",
-      "source": "전격하비",
-      "source_badge": "하비뉴스",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpTzJTazhXODduTEpBeTdRMFIyNHRnaUZxQy1QLWtBYnpQd0xjTE4zZkZhckROdnEyaFY3YzI3UjBtQUlUbThDUDRicDJLaVdz?oc=5",
-      "image": null,
-      "timestamp": 1796810545,
-      "created_at": "2026-12-09 19:02",
-      "title_orig": "グレイモンやピヨモンなどをドットデザインで立体化！『デジモン』のドットフィギュアチャームシリーズ第2弾がガシャポンに登場！",
-      "title_ja": "グレイモンやピヨモンなどをドットデザインで立体化！『デジモン』のドットフィギュアチャームシリーズ第2弾がガシャポンに登場！"
-    },
-    {
       "id": "3b713e6c1fcff26712bed90726f7e7d3",
       "title": "[인스타] 반다이의 휴대용 육성 게임기 ‘디지몬 오리지널 NEW WAVE’ 시리즈 세 번째 제품이 출시됩니다. 앞서 나온 1·2탄이 대부분 품절된 시리즈로, 이번에는 본체 앞면 전체에 아트워크를 입힌 네 가지 디자인으로 선보이며, 디지볼루션 가부몬과 그래피티 가부몬, 픽셀 디지에",
       "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
@@ -1144,6 +1259,19 @@
       "created_at": "2026-12-09 16:47",
       "title_orig": "【デジモンUP】ブラックテイルモン(城木明日奈Ver.)の評価と性能",
       "title_ja": "【デジモンUP】ブラックテイルモン(城木明日奈Ver.)の評価と性能"
+    },
+    {
+      "id": "9bd9947afd35149ccacb05830f8e6590",
+      "title": "[인스타] 그 시절 디지몬 감성 못 잃어 🥹 태일아 내일 뭐 할 거야? 👾 그 시절 추억을 불러일으키는 ‘디지몬 오리지널 뉴웨이브 3’ 4종을 가 먼저 만났습니다. 디지몬알과 파피몬 그래픽 등 본체 전면의 레트로하면서도 유니크한 아트워크가 특징인데요. 초대 ‘디지털 몬스터 Ver.1~5",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "sns",
+      "category_name": "SNS/해외",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WRXZ2aWx0X1hiYmRyblhOQUNKb01XUHNYck5sYmFyM1gzQ3BnZXdDc0duaHhKcG1fUnc1U3BCdXZXX1pvSU9YSTJoRnZlcU1WYXc?oc=5",
+      "image": null,
+      "timestamp": 1796781208,
+      "created_at": "2026-12-09 10:53"
     },
     {
       "id": "3ab4890a20e93edb070a580e59c11bf0",
@@ -1481,19 +1609,6 @@
       "created_at": "2026-12-05 00:00"
     },
     {
-      "id": "be2fc50cc18513b84822872e039b3d00",
-      "title": "[트윗] 【입고소식💿/#CD】 새로운 CD가 입고 되었습니다📢 #디지몬 #디지몬어드벤처 💿우리가 선택한 어드벤처OP 디지몬/SHAKARIKI!! #부산 #애니메이트 에서 만나요(づ｡◕‿‿◕｡)づ - X",
-      "snippet": "X(트위터) 디지몬 공식/굿즈 속보 트윗입니다.",
-      "source": "X(트위터)",
-      "source_badge": "X(트위터)",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuU0VGYWNqQkNNaWtVeFNzNWFPSDI1XzBiaWgyMEw1UXlFa1V3Vm9kcWhVaXhpLWdseGNwVnFTcHRJOGRod21jNUJpUHplcnlTVnkwbnh3N3F2WjgzZTJ2NllRRy0?oc=5",
-      "image": null,
-      "timestamp": 1796383650,
-      "created_at": "2026-12-04 20:27"
-    },
-    {
       "id": "dc54ccaddbfd9471aea2dd1da44fd9ac",
       "title": "[일본뉴스] 라쿠텐에서 『디지몬 서바이브』 34% 할인, 『하늘의 궤적 the 2nd』 30% 할인, 『데스 스트랜딩 밸류 셀렉션』 62% 할인으로 구매할 수 있는 세일 진행 중",
       "snippet": "楽天で『デジモンサヴァイブ』34％オフ、『空の軌跡 the 2nd』30％オフ、『デスストランディング バリューセレクション』62％オフで買えるセールが開催中 ファミ通",
@@ -1533,6 +1648,19 @@
       "image": null,
       "timestamp": 1796371993,
       "created_at": "2026-12-04 17:13"
+    },
+    {
+      "id": "be2fc50cc18513b84822872e039b3d00",
+      "title": "[트윗] 【입고소식💿/#CD】 새로운 CD가 입고 되었습니다📢 #디지몬 #디지몬어드벤처 💿우리가 선택한 어드벤처OP 디지몬/SHAKARIKI!! #부산 #애니메이트 에서 만나요(づ｡◕‿‿◕｡)づ - X",
+      "snippet": "X(트위터) 디지몬 공식/굿즈 속보 트윗입니다.",
+      "source": "X(트위터)",
+      "source_badge": "X(트위터)",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuU0VGYWNqQkNNaWtVeFNzNWFPSDI1XzBiaWgyMEw1UXlFa1V3Vm9kcWhVaXhpLWdseGNwVnFTcHRJOGRod21jNUJpUHplcnlTVnkwbnh3N3F2WjgzZTJ2NllRRy0?oc=5",
+      "image": null,
+      "timestamp": 1796371200,
+      "created_at": "2026-12-04 17:00"
     },
     {
       "id": "4805e9710ee19a1514a264dfce854025",
@@ -3886,6 +4014,19 @@
       "created_at": "2026-11-22 17:00",
       "title_orig": "デジモンとたまごっちが入れ替わっちゃった!? 30周年特別記念セットが登場",
       "title_ja": "デジモンとたまごっちが入れ替わっちゃった!? 30周年特別記念セットが登場"
+    },
+    {
+      "id": "fabe975561a2ede648b9b754537c4c9b",
+      "title": "[인스타] ★최신 카드 소개★ 12월 23일 발매 예정인 『DAWN OF LIBERATOR』의 최신 카드를 소개합니다. 오늘 공개할 카드는 「엘리자몬」입니다. https://digimoncard.co.kr/ #디지몬카드게임 #디지몬 #デジカ #DigimonCardGame",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "figure",
+      "category_name": "피규어/굿즈",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mRkVJTFptM3VuUU1Wd0l6ekRhMGpWSGw1dWFocWtFUGlGT2IzcU91QTRkRnlxbEw3X01fVlBwaVZuVVJWWkc3VUNDd2NjUDZkOHc?oc=5",
+      "image": null,
+      "timestamp": 1795334400,
+      "created_at": "2026-11-22 17:00"
     },
     {
       "id": "18082b435e01a83cbd9c8b11cf8790a2",
@@ -12168,6 +12309,20 @@
       "title_orig": "DIGIMON UP | Bandai Namco Entertainment Official Website"
     },
     {
+      "id": "ee6343d1fd3b25d0925fdc776926915e",
+      "title": "[디지카] 덱 정보",
+      "snippet": "Deck Information digimon card meta",
+      "source": "Digimon Meta",
+      "source_badge": "디지카",
+      "category": "card",
+      "category_name": "카드게임(TCG)",
+      "link": "https://news.google.com/rss/articles/CBMisARBVV95cUxNUFMya2QzRF9HaThpVzRMaFVmWW5LMFppNWRSa3BQWGdHTWtVdjZ2dW9rWFRENHZLVi1WbGRrUkVKeVdTcDFLS3QwUWpmLXlwa3dNa05lV2ZWU1Y4TmF3VURuN3l2bzZYNHdtRTREam8tU3Jja1owSFFDd1lXaEVvdnEteDl2MmlFSllaenRDMVVQa0JlUFhNak5SWUFPb2tiSG5yRU5Rd2NyQy1iYTh4aHh1OVotYXdnX3JraUd6R3AyU19HanhlSWgwUkQ0ZHdISng5T2pwSHRpYzNjcWd5NlNlRXlILUV2VUJiMV9tSEd0cXdlbnpxY0FFMThpaVBsTTJ1VzRtS255cG9nYzBHMDBiZ01hdnJlRzlONHExUUxNSnUyaTBDQXZUUFZlX18xRTFKRVdtYjZCM1Y0b08zOFJkWVUycUQzSUphX0lxSHVKdFVBX0NFbC1NdFlvNnNKckNERXd2RkJ6UGtCU0pyVmEtc29KaFVHNGVRT2xVLVNpNUNuLUdrcnp0VTZRcFNDc1p1R1YzejBaMWJ6WFVLWWZDY3BtT0U5aDkxM0hWRHR1a0FRZm9iX0NTQng4MUJUa0FuQkpUUTdpbFktdlpmSXE5Qk44LUVoR0gxTjRZQ09DaU92Ykw4Smgyel96cktEaVV1ZVYzU1N1SUgzbmdDSG9PTmNGclhkOUFmcDNYc3pDWms4REZSWVlSb1hCYVpqdkhYVDB2OVdNU1gzUktSUA?oc=5",
+      "image": null,
+      "timestamp": 1791356400,
+      "created_at": "2026-10-07 16:00",
+      "title_orig": "Deck Information"
+    },
+    {
       "id": "ba091baf0b45ce64835d5801715996e8",
       "title": "[해외뉴스] 『디지몬 스토리: 타임 스트레인저』의 체험판을 지금 닌텐도 스위치 및 닌텐도 스위치 2에서 플레이할 수 있습니다!",
       "snippet": "DIGIMON STORY TIME STRANGER’s demo is now available on Nintendo Switch and Nintendo Switch 2! Bandai Namco Eu",
@@ -13560,59 +13715,6 @@
       "timestamp": 1789455600,
       "created_at": "2026-09-15 16:00",
       "title_orig": "BANPRESTO Unveils DIGIVICE STAND! Agumon Prize Figure, Second in the Popular Digivice Base Series!"
-    },
-    {
-      "id": "a08daecee63ad5ed4bdee352ba3e6343",
-      "title": "[해외뉴스] 뉴욕 시장 조란 맘다니, 가장 좋아하는 애니메이션으로 '디지몬'을 꼽다",
-      "snippet": "NYC Mayor Zohran Mamdani Names ‘Digimon’ as His Favorite Anime IMDb",
-      "source": "IMDb",
-      "source_badge": "해외뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZSm5QZ1BNTDMxc2hSVGRqdEVQWWhES3VMTzdtVEpGNGJEWnYwWnhhbTJRZVJEMENJWlprNVBOT05WSV8yLWZ5aEhSWXZWUQ?oc=5",
-      "image": null,
-      "timestamp": 1789403007,
-      "created_at": "2026-09-15 01:23",
-      "title_orig": "NYC Mayor Zohran Mamdani Names ‘Digimon’ as His Favorite Anime"
-    },
-    {
-      "id": "0eda12f77cb754be90f43e1d82c167fe",
-      "title": "[루리웹] 디지몬 스토리 타임 스트레인저. 일본 게임 대상 2026 우수상 수상!",
-      "snippet": "루리웹 콘솔뉴스 디지몬 최신 소식입니다.",
-      "source": "루리웹 콘솔뉴스",
-      "source_badge": "루리웹",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://bbs.ruliweb.com/news/board/1001/read/2362620",
-      "image": null,
-      "timestamp": 1789398000,
-      "created_at": "2026-09-15 00:00"
-    },
-    {
-      "id": "bb03f27fc6ae7d7595633594ef5c5e4a",
-      "title": "[인스타] 아트그라피 회차 오픈⏰ 지금 예매하고 한정판 포스터 받아가세요 ! 📍 #디지몬 어드벤처 #아트그라피 증정 이벤트 - 일정 : 09/19(토), 09/20 (일) - 내용 : [아트그라피] 회차 관람 후 1좌석 당 1세트(2종) 전원 증정 🔗 예매 및 상세 정보는 프로필 링크 클릭 !",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWN1RtVk04RVMxc1FkN2F0TldwNVViNURXdzZTVFBGNTRZM1JUMWZTaHJmbUgxNEVJYjZpckNsZHpNODQxSjJfaUNlY252TEphMWc?oc=5",
-      "image": null,
-      "timestamp": 1789369200,
-      "created_at": "2026-09-14 16:00"
-    },
-    {
-      "id": "6dd3266401c2ffb464df6f86668c3709",
-      "title": "[인스타] 갑자기 또 새로운 이벤트가 나타났네요?? 그래도 이건 선착순은 이니니깐..😂 제가 마침 Led 무드등을 갖고 있는데 진짜 이쁩니다 ㅠ ;현지에서 6천엔 정도에 산듯) 다들 응모해보세요! #디지몬 #메가박스 #digimon #earlybirdpic #영화",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "sns",
-      "category_name": "SNS/해외",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83XzNRYk9JcmF4TDlRZXk0QnQ0LWVUNHBTcFc2UDlSeVRhZUtGQm8wSXYtYUxndjgtUkpxa1NNRmllNlF0WlhUczQtZ3ZCOTU4bFE?oc=5",
-      "image": null,
-      "timestamp": 1789369200,
-      "created_at": "2026-09-14 16:00"
     },
     {
       "id": "93cfb36216af4fc9dd9fc863dc0b10d3",
