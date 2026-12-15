@@ -402,6 +402,7 @@
       return escapeHtml(JSON.stringify(v ?? null));
     }
     function safeUrl(u) {
+      if (!u) return ''; // new URL(null, …) 은 '…/null' 이라는 멀쩡한 주소가 되어 없는 그림을 요청하게 됨
       try {
         const url = new URL(u, location.href);
         return (url.protocol === 'http:' || url.protocol === 'https:') ? url.href : '';
@@ -450,13 +451,39 @@
       return dateStr ? dateStr.split(' ')[0] : `${Math.floor(diff / 86400)}일 전`;
     }
 
-    // Title Cleaner
+    // Title Cleaner: 수집기가 붙인 말머리 제거 (같은 말이 배지에 있음). 목록은 crawl.py 의 SOURCE_PREFIXES 와 맞출 것
     function cleanTitle(rawTitle) {
       if (!rawTitle) return '';
       return rawTitle
-        .replace(/^\[(r\/digimon|r\/디지카|트윗|인스타|영상|해외공식|국내공식|뉴스|공식|공식 상품)\]\s*/i, '')
+        .replace(/^\[(r\/digimon|r\/디지카|트윗|인스타|영상|해외공식|국내공식|뉴스|공식|공식 상품|해외뉴스|일본뉴스|하비뉴스|애니뉴스|디지카|위키몬 신규|루리웹|아카라이브|네이버)\]\s*/i, '')
         .replace(/^【[^】]+】\s*/, '')
         .trim();
+    }
+
+    // 수집기가 요약이 없을 때 넣는 고정 문구 (crawl.py 의 snippet=). 배지·출처와 같은 말이라 보여 주지 않음
+    const FIXED_SNIPPET_RE = new RegExp('^(?:(?:' + [
+      '인스타그램 디지몬 관련 공개 게시물',
+      'X\\(트위터\\) 디지몬 공식/굿즈 속보 트윗',
+      'YouTube 최신 디지몬 공식/인기 영상',
+      '루리웹 피규어/프라모델/굿즈 정보 게시판 소식',
+      '디시인사이드 .{1,20} 갤러리 추천 개념글',
+      'WithTheWill 글로벌 디지몬 최신 뉴스',
+      'Wikimon에 새로 등록된 공식 신규 문서 \\(.*\\)',
+      '.{1,30} 디지몬 (?:최신 소식|관련 소식|카드게임 소식|하비/완구 소식|글로벌 보도)',
+    ].join('|') + ')입니다\\.|.{1,40} 보도자료|디지몬 공식 사이트 (?:ニュース|商品情報|뉴스|상품 정보))$');
+
+    const plainText = v => String(v || '').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+
+    // 카드에 보여 줄 요약. 새로 알려 주는 것이 없으면 ''
+    function cleanSnippet(item) {
+      const text = String(item.snippet || '').replace(/\u200b/g, '').replace(/\s*\.\.\.\s*Read more$/, '…').replace(/\s+/g, ' ').trim();
+      const plain = plainText(text);
+      if (!plain || FIXED_SNIPPET_RE.test(text)) return '';
+      const isGoogleNews = String(item.link || '').startsWith('https://news.google.com/');
+      const repeatsTitle = [item.title_orig, item.title, cleanTitle(item.title)].map(plainText).some(t =>
+        // 구글 뉴스의 요약은 늘 '제목 + 언론사'. 긴 제목은 요약 쪽이 120자에서 잘림
+        t && (t.startsWith(plain) || (isGoogleNews && plain.startsWith(t))));
+      return repeatsTitle ? '' : text;
     }
 
     // Bookmarks (스크랩)
@@ -742,6 +769,7 @@
         const isBked = bkIds.has(item.id);
         const relativeTime = formatRelativeTime(item.timestamp, item.created_at);
         const displayTitle = escapeHtml(cleanTitle(item.title));
+        const snippet = cleanSnippet(item);
         const link = safeUrl(item.link);
 
         const badgeStyle = item.source_badge === '루리웹' 
@@ -824,9 +852,9 @@
               ` : ''}
 
               <!-- Snippet Text -->
-              ${item.snippet ? `
+              ${snippet ? `
                 <p class="text-[13px] sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed line-clamp-2 my-1 font-medium">
-                  ${escapeHtml(item.snippet)}
+                  ${escapeHtml(snippet)}
                 </p>
               ` : ''}
 
@@ -937,7 +965,7 @@
       // 이미 SW가 있던 상태에서 새 버전으로 바뀔 때만 한 번 새로고침.
       const hadController = !!navigator.serviceWorker.controller;
       window.addEventListener('load', () => {
-        navigator.serviceWorker.register('sw.js?v=21').then((reg) => {
+        navigator.serviceWorker.register('sw.js?v=22').then((reg) => {
           reg.update();
         }).catch(console.error);
 

@@ -9,6 +9,7 @@ import html
 import tempfile
 import email.utils
 import threading
+import unicodedata
 from concurrent.futures import ThreadPoolExecutor
 from functools import partial
 from datetime import datetime, timedelta, timezone
@@ -940,6 +941,25 @@ def parse_release(text: str):
     }
 
 
+# 공식 상품 가격에 쓰이는 일본어 → 한국어 (긴 말 먼저)
+_PRICE_WORDS = [("パッケージ通常版", "패키지 일반판"), ("パッケージ版", "패키지판"), ("ダウンロード版", "다운로드판"),
+                ("他各種アリ", " 외 여러 종"), ("自販機", "자판기"), ("パック", "팩"), ("税込み", "세금 포함"), ("税込", "세금 포함"),
+                ("税抜き", "세금 별도"), ("税抜", "세금 별도"), ("各", "각 "), ("円", "엔"), ("~", "부터")]
+
+
+def ko_price(text: str) -> str:
+    """'4,378円(税込)' → '4,378엔(세금 포함)', '8800' → '8,800엔'. 이미 바꾼 글은 그대로"""
+    text = unicodedata.normalize("NFKC", clean_text(text))  # 전각 괄호·기호 → 반각
+    if re.fullmatch(r"[\d,]*\d", text):
+        return f"{int(text.replace(',', '')):,}엔"
+    text = re.sub(r"¥\s*([\d,]+)", r"\1엔", text)
+    for ja, ko in _PRICE_WORDS:
+        text = text.replace(ja, ko)
+    if text.count("(") == text.count(")") + 1:  # 공식 사이트 원문에 닫는 괄호가 빠진 상품이 있음
+        text += ")"
+    return text
+
+
 def release_fields(release) -> dict:
     """피드 항목에 저장하는 발매 기간 (웹 화면의 '다가오는 발매'가 사용). 발매일을 모르면 {}"""
     return {k: release[k] for k in ("release_date", "release_until")} if release else {}
@@ -1019,7 +1039,7 @@ def crawl_official_products():
                 safe_link = url if "item_type=1" in raw_link else raw_link
                 # 발매 예정 상품은 미래 날짜라 지금 시각으로 맞춤 (발매일은 요약에 표시)
                 ts = min(parse_date(release["release_until"]), now_ts) if release else now_ts
-                info = " · ".join(clean_text(x) for x in [release["text"] if release else c["release"], c["price"]] if x)
+                info = " · ".join(clean_text(x) for x in [release["text"] if release else c["release"], ko_price(c["price"])] if x)
                 items.append(make_item(
                     title=f"[공식 상품] {title}", link=safe_link,
                     id_key=f"{raw_link}_{c['title']}",  # 기존 id 유지를 위해 원래 추출값 사용
@@ -1293,13 +1313,14 @@ def normalize_existing(item: dict):
     if isinstance(item.get("category"), (list, tuple)):
         item["category"] = item["category"][0] if item["category"] else "general"
 
-    # 예전에 수집한 공식 상품: 요약 글에만 있는 발매일을 필드로 옮김
-    if (item.get("title") or "").startswith("[공식 상품]") and not item.get("release_until"):
+    # 예전에 수집한 공식 상품: 요약 글에만 있는 발매일을 필드로 옮기고 가격을 한국어로
+    if (item.get("title") or "").startswith("[공식 상품]"):
         head, sep, price = (item.get("snippet") or "").partition(" · ")
-        release = parse_release(head)
+        release = None if item.get("release_until") else parse_release(head)
         if release:
-            item["snippet"] = release["text"] + sep + price
+            head = release["text"]
             item.update(release_fields(release))
+        item["snippet"] = head + sep + ko_price(price)
 
     # 카테고리 최신 규칙에 따라 재분류 — 출처 접두사를 뗀 원래 제목으로, 수집 때 고정한 카테고리는 유지
     if not category_is_fixed(item):

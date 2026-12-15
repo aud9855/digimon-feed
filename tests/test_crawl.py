@@ -130,6 +130,23 @@ class ReleaseTest(unittest.TestCase):
         for raw in ("", None, "未定", "2026年13月発売", "2026年02月30日発売", "300円(税込)"):
             self.assertIsNone(crawl.parse_release(raw), raw)
 
+    def test_ko_price(self):
+        cases = {
+            "4,378円(税込)": "4,378엔(세금 포함)",
+            "990円（税込）": "990엔(세금 포함)",
+            "9,680円(税込": "9,680엔(세금 포함)",
+            "4,500円（税込み）": "4,500엔(세금 포함)",
+            "6,270円（税込）～": "6,270엔(세금 포함)부터",
+            "各1,045円(税込)": "각 1,045엔(세금 포함)",
+            "8800": "8,800엔",
+            "パック：￥220(税込)／自販機：￥200(税込)": "팩:220엔(세금 포함)/자판기:200엔(세금 포함)",
+            "パッケージ通常版 7,200円（税抜き）他各種アリ": "패키지 일반판 7,200엔(세금 별도) 외 여러 종",
+            "": "",
+        }
+        for raw, ko in cases.items():
+            self.assertEqual(crawl.ko_price(raw), ko)
+            self.assertEqual(crawl.ko_price(ko), ko, "두 번 바꿔도 같아야 함")
+
     def test_products_after_eighth_only_when_upcoming(self):
         past = [self._card(f"지난 상품{n}", "2026年11月01日発売", f"detail.php?jan_cd={n}") for n in range(8)]
         late = [self._card("어제", "2026年12月14日発売", "detail.php?jan_cd=20"),
@@ -161,8 +178,10 @@ class ReleaseTest(unittest.TestCase):
             old("디지몬 공식 사이트 상품 정보"), old("2026年12月発送予定", title="[공식] 소식")], [], now_ts=self.NOW)
         self.assertEqual((a["release_date"], a["release_until"]), ("2026-12-19", "2026-12-19"))
         self.assertEqual((b["release_date"], b["release_until"]), ("2026-12-01", "2026-12-31"))
-        self.assertTrue(b["snippet"].startswith("발송 2026년 12월 · "))
+        self.assertEqual(a["snippet"], "발매 2026-12-19 · 4,378엔(세금 포함)")
+        self.assertEqual(b["snippet"], "발송 2026년 12월 · 7,150엔")
         self.assertNotIn("release_until", c)
+        self.assertEqual(c["snippet"], "디지몬 공식 사이트 상품 정보")
         self.assertNotIn("release_until", d)
         # 다음 실행에서 다시 읽어도 그대로
         again = crawl.merge_feeds([dict(a), dict(b)], [], now_ts=self.NOW)
