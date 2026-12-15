@@ -454,9 +454,9 @@
     // Title Cleaner: 수집기가 붙인 말머리 제거 (같은 말이 배지에 있음). 목록은 crawl.py 의 SOURCE_PREFIXES 와 맞출 것
     function cleanTitle(rawTitle) {
       if (!rawTitle) return '';
+      // 제목 앞의 【한정 판매】·【디지몬 UP】 같은 말은 배지에 없는 정보라 남김
       return rawTitle
         .replace(/^\[(r\/digimon|r\/디지카|트윗|인스타|영상|해외공식|국내공식|뉴스|공식|공식 상품|해외뉴스|일본뉴스|하비뉴스|애니뉴스|디지카|위키몬 신규|루리웹|아카라이브|네이버)\]\s*/i, '')
-        .replace(/^【[^】]+】\s*/, '')
         .trim();
     }
 
@@ -490,7 +490,7 @@
     // 카드에 필요한 필드를 복사해 저장 → 피드에서 지워진 뒤(90일 경과)에도 스크랩이 남음
     // 저장 형식: [{ id, title, ... }]. 예전 형식(id 문자열 배열)도 읽고, 피드를 받은 뒤 내용을 채움
     const BOOKMARK_KEY = 'digi_bookmarks';
-    const BOOKMARK_FIELDS = ['id', 'title', 'snippet', 'source', 'source_badge', 'category', 'category_name', 'link', 'image', 'timestamp', 'created_at'];
+    const BOOKMARK_FIELDS = ['id', 'title', 'title_orig', 'snippet', 'source', 'source_badge', 'category', 'category_name', 'link', 'image', 'timestamp', 'created_at'];
     let bookmarksMem = null; // 저장소가 막혀 있거나 저장에 실패해도 이번 세션 동안은 유지
 
     function snapshotItem(item) {
@@ -622,12 +622,13 @@
     function upcomingReleases(items, today) {
       const seen = new Set();
       return items
-        .filter(f => f.release_date && f.release_until && f.release_until >= today)
+        .filter(f => f.release_date && f.release_until)
         .filter(f => {
-          // 같은 상품이 공식 목록 두 곳(goods·others)에 올라 따로 저장된 경우
-          const key = `${f.title_orig || f.title}|${f.release_until}`;
+          // 같은 상품이 id 두 개로 저장돼 있기도 함. 발매가 연기되면 나중 것만 갱신되므로 최신(앞쪽) 하나만 남김
+          const key = f.title_orig || cleanTitle(f.title);
           return !seen.has(key) && seen.add(key);
         })
+        .filter(f => f.release_until >= today)
         .sort((a, b) => a.release_until.localeCompare(b.release_until) || a.release_date.localeCompare(b.release_date));
     }
 

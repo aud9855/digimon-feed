@@ -1,0 +1,99 @@
+"""웹 화면(public/index.html) 테스트. 화면 함수는 node 로 실행 (node 가 없으면 그 시험만 건너뜀)
+
+실행: python -m unittest discover -s tests
+"""
+import filecmp
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import unittest
+
+ROOT = os.path.join(os.path.dirname(__file__), "..")
+sys.path.insert(0, os.path.join(ROOT, "scraper"))
+import crawl  # noqa: E402
+
+with open(os.path.join(ROOT, "public", "index.html"), encoding="utf-8") as f:
+    HTML = f.read()
+
+
+def _between(start, end):
+    return HTML[HTML.index(start):HTML.index(end)]
+
+
+def run_js(expression):
+    """index.html 의 화면 함수만 떼어 node 로 실행하고 결과를 돌려줌"""
+    script = "\n".join([
+        _between("    function escapeHtml(", "    // Theme Management").replace("location.href", "'https://feed.test/'"),
+        _between("    // Title Cleaner", "    // Bookmarks (스크랩)"),
+        _between("    function upcomingReleases(", "    function toggleReleases("),
+        f"console.log(JSON.stringify({expression}));",
+    ])
+    out = subprocess.run(["node", "-"], input=script, capture_output=True, text=True, encoding="utf-8", check=True)
+    return json.loads(out.stdout)
+
+
+class FilesTest(unittest.TestCase):
+    def test_docs_is_copy_of_public(self):
+        for name in ("index.html", "sw.js"):
+            self.assertTrue(filecmp.cmp(os.path.join(ROOT, "public", name), os.path.join(ROOT, "docs", name), shallow=False), name)
+
+    def test_title_prefixes_match_crawler(self):
+        listed = re.search(r"replace\(/\^\\\[\((.*?)\)\\\]", HTML).group(1).split("|")
+        self.assertEqual(set(crawl.SOURCE_PREFIXES) - set(listed), set())
+
+
+@unittest.skipUnless(shutil.which("node"), "node 가 없음")
+class ScreenTest(unittest.TestCase):
+    def test_clean_title(self):
+        cases = {
+            "[일본뉴스] 디지몬 소식": "디지몬 소식",
+            "[하비뉴스] 【한정 판매】 오메가몬": "【한정 판매】 오메가몬",
+            "[일본뉴스] 【디지몬 카드 개봉 #01】": "【디지몬 카드 개봉 #01】",
+            "[현장] 홍대에 떴다": "[현장] 홍대에 떴다",
+        }
+        self.assertEqual(run_js(f"{json.dumps(list(cases))}.map(cleanTitle)"), list(cases.values()))
+
+    def test_clean_snippet(self):
+        news = "https://news.google.com/rss/articles/x"
+        item = lambda title, snippet, link="https://a.test/", **kw: dict(title=title, snippet=snippet, link=link, **kw)
+        cases = [
+            # 숨김: 제목 + 언론사, 원제 + 언론사, 고정 문구, 내용 없는 글
+            (item("[뉴스] 디지몬 신작", "디지몬 신작 게임메카", news), ""),
+            (item("[일본뉴스] 번역", "デジモン新作 4Gamer.net", news, title_orig="デジモン新作"), ""),
+            (item("[인스타] 글", "인스타그램 디지몬 관련 공개 게시물입니다."), ""),
+            (item("[위키몬 신규] 유카", "Wikimon에 새로 등록된 공식 신규 문서 (Yuka)입니다."), ""),
+            (item("[해외공식] 글", "\u200b \u200b ... Read more"), ""),
+            (item("글", None), ""),
+            # 보임: 발매일·가격, 본문, 제목으로 시작하지만 내용이 더 있는 글
+            (item("[공식 상품] 디지바이스", "발매 2026-12-19 · 4,378엔"), "발매 2026-12-19 · 4,378엔"),
+            (item("[해외공식] 글", "\u200b A new figure... Read more"), "A new figure…"),
+            (item("디지몬", "디지몬 새 소식을 전합니다"), "디지몬 새 소식을 전합니다"),
+        ]
+        self.assertEqual(run_js(f"{json.dumps([c[0] for c in cases])}.map(cleanSnippet)"), [c[1] for c in cases])
+
+    def test_missing_image_has_no_url(self):
+        self.assertEqual(run_js("[null, '', 'javascript:alert(1)', 'https://a.test/x.png'].map(safeUrl)"),
+                         ["", "", "", "https://a.test/x.png"])
+
+    def test_upcoming_releases(self):
+        item = lambda title, first, last=None, **kw: dict(title=title, release_date=first, release_until=last or first, **kw)
+        feeds = [  # 화면의 feeds 처럼 최신순
+            item("[공식 상품] 연기됨", "2027-03-01", "2027-03-31"),
+            item("연기됨", "2026-12-01", "2026-12-31"),   # 같은 상품의 옛 기록
+            item("[공식 상품] 앞당겨짐", "2026-12-10"),
+            item("앞당겨짐", "2026-12-25"),
+            item("12월", "2026-12-01", "2026-12-31"),
+            item("내일", "2026-12-16"),
+            item("오늘", "2026-12-15"),
+            item("어제", "2026-12-14"),
+            {"title": "발매일 없는 옛 데이터"},
+        ]
+        got = run_js(f"upcomingReleases({json.dumps(feeds)}, '2026-12-15').map(x => [cleanTitle(x.title), releaseBadge(x, '2026-12-15')])")
+        self.assertEqual(got, [["오늘", "오늘"], ["내일", "D-1"], ["12월", "12월"], ["연기됨", "27년 3월"]])
+
+
+if __name__ == "__main__":
+    unittest.main()

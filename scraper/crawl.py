@@ -913,7 +913,7 @@ def _official_date(text: str) -> str:
 
 # 초순(上旬)·중순(中旬)·하순(下旬) → (한국어, 첫날, 마지막 날). None 은 그달의 마지막 날
 _MONTH_PARTS = {"上旬": ("초순", 1, 10), "中旬": ("중순", 11, 20), "下旬": ("하순", 21, None)}
-_RELEASE_RE = re.compile(r"(\d{4})年\s*(\d{1,2})月\s*(?:(\d{1,2})日|(上旬|中旬|下旬))?")
+_RELEASE_RE = re.compile(r"(\d{4})[年/.-]\s*(\d{1,2})(?:[月/.-]\s*(?:(\d{1,2})(?!\d|月)|(上旬|中旬|下旬))?)")
 
 
 def parse_release(text: str):
@@ -921,7 +921,7 @@ def parse_release(text: str):
     '2026年12月19日発売' 은 하루, '12月中旬発売' 은 11~20일, '12月発送予定' 은 그달 전체.
     '발매 2026-12-19' 는 예전 수집분의 요약에 남아 있는 형식"""
     text = clean_text(text)
-    m = re.fullmatch(r"발매 (\d{4})-(\d{1,2})-(\d{1,2})()", text) or _RELEASE_RE.match(text)
+    m = _RELEASE_RE.search(text)
     if not m:
         return None
     year, month, day, part = int(m.group(1)), int(m.group(2)), m.group(3), m.group(4)
@@ -944,7 +944,7 @@ def parse_release(text: str):
 # 공식 상품 가격에 쓰이는 일본어 → 한국어 (긴 말 먼저)
 _PRICE_WORDS = [("パッケージ通常版", "패키지 일반판"), ("パッケージ版", "패키지판"), ("ダウンロード版", "다운로드판"),
                 ("他各種アリ", " 외 여러 종"), ("自販機", "자판기"), ("パック", "팩"), ("税込み", "세금 포함"), ("税込", "세금 포함"),
-                ("税抜き", "세금 별도"), ("税抜", "세금 별도"), ("各", "각 "), ("円", "엔"), ("~", "부터")]
+                ("税抜き", "세금 별도"), ("税抜", "세금 별도"), ("税別", "세금 별도"), ("オープン価格", "오픈 가격"), ("各", "각 "), ("円", "엔")]
 
 
 def ko_price(text: str) -> str:
@@ -955,6 +955,7 @@ def ko_price(text: str) -> str:
     text = re.sub(r"¥\s*([\d,]+)", r"\1엔", text)
     for ja, ko in _PRICE_WORDS:
         text = text.replace(ja, ko)
+    text = re.sub(r"[~〜](?!\s*\d)", "부터", text)  # '1,000円~2,000円' 같은 범위는 그대로
     if text.count("(") == text.count(")") + 1:  # 공식 사이트 원문에 닫는 괄호가 빠진 상품이 있음
         text += ")"
     return text
