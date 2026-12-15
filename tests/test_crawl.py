@@ -6,6 +6,7 @@ import os
 import sys
 import unittest
 from datetime import datetime
+from unittest import mock
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scraper"))
 import crawl  # noqa: E402
@@ -95,6 +96,77 @@ class SourcesTest(unittest.TestCase):
         self.assertEqual((by["err"]["count"], by["err"]["errors"]), (0, 1))
         self.assertIn("403", by["err"]["last_error"])
         self.assertEqual(by["crash"]["errors"], 1)
+
+
+class ReleaseTest(unittest.TestCase):
+    """공식 상품의 발매일 → 다가오는 발매"""
+    NOW = int(datetime(2026, 12, 15, 18, tzinfo=crawl.KST).timestamp())
+
+    def _card(self, title, release, link="detail.php?item_type=0&jan_cd=1", price="300円(税込)"):
+        return (f'<li class="c-cardList c-card"><a href="{link}"><p class="c-card__tit">{title}</p>'
+                f'<dl><dt>発売日 : </dt><dd>{release}</dd><dt>価 格 : </dt><dd>{price}</dd></dl></a></li>')
+
+    def _crawl(self, pages):
+        """네트워크와 시각을 바꿔치기해 crawl_official_products 실행. pages = {"goods": html}"""
+        def fake_get(url, **_kw):
+            path = url.rstrip("/").rsplit("/", 1)[1]
+            return mock.Mock(text=pages.get(path, ""), raise_for_status=lambda: None)
+        with mock.patch.object(crawl, "http_get", fake_get), mock.patch.object(crawl.time, "time", lambda: self.NOW):
+            return crawl.crawl_official_products()
+
+    def test_parse_release(self):
+        cases = {
+            "2026年12月19日発売": ("발매 2026-12-19", "2026-12-19", "2026-12-19"),
+            "2017年12月14日～": ("발매 2017-12-14", "2017-12-14", "2017-12-14"),
+            "2026年12月上旬発売予定": ("발매 2026년 12월 초순", "2026-12-01", "2026-12-10"),
+            "2026年12月中旬発売": ("발매 2026년 12월 중순", "2026-12-11", "2026-12-20"),
+            "2028年02月下旬発売予定": ("발매 2028년 2월 하순", "2028-02-21", "2028-02-29"),
+            "2026年12月発送予定": ("발송 2026년 12월", "2026-12-01", "2026-12-31"),
+            "발매 2026-12-19": ("발매 2026-12-19", "2026-12-19", "2026-12-19"),
+        }
+        for raw, expected in cases.items():
+            r = crawl.parse_release(raw)
+            self.assertEqual((r["text"], r["release_date"], r["release_until"]), expected, raw)
+        for raw in ("", None, "未定", "2026年13月発売", "2026年02月30日発売", "300円(税込)"):
+            self.assertIsNone(crawl.parse_release(raw), raw)
+
+    def test_products_after_eighth_only_when_upcoming(self):
+        past = [self._card(f"지난 상품{n}", "2026年11月01日発売", f"detail.php?jan_cd={n}") for n in range(8)]
+        late = [self._card("어제", "2026年12月14日発売", "detail.php?jan_cd=20"),
+                self._card("오늘", "2026年12月15日発売", "detail.php?jan_cd=21"),
+                self._card("지난 초순", "2026年12月上旬発売", "detail.php?jan_cd=22"),
+                self._card("이번 중순", "2026年12月中旬発売", "detail.php?jan_cd=23"),
+                self._card("미정", "未定", "detail.php?jan_cd=24")]
+        items = self._crawl({"goods": "".join(past + late)})
+        self.assertEqual([x["title"] for x in items[8:]], ["[공식 상품] 오늘", "[공식 상품] 이번 중순"])
+        self.assertEqual((items[9]["release_date"], items[9]["release_until"]), ("2026-12-11", "2026-12-20"))
+
+    def test_product_id_and_timestamp(self):
+        items = self._crawl({"goods": self._card("상품", "2026年12月19日発売") + self._card("옛 상품", "2026年03月中旬発売")
+                             + self._card("미정", "未定")})
+        # id 가 바뀌면 사용자의 스크랩이 끊김
+        self.assertEqual(items[0]["id"], crawl.get_hash_id(
+            "https://digimon.net/product/goods/detail.php?item_type=0&jan_cd=1_상품"))
+        self.assertEqual(items[0]["timestamp"], self.NOW)
+        self.assertEqual(items[1]["created_at"], "2026-03-20 00:00")  # 지난 상품이 새 글로 올라오지 않음
+        self.assertNotIn("release_until", items[2])
+
+    def test_old_items_get_release_fields(self):
+        def old(snippet, title="[공식 상품] 디지바이스"):
+            return {"id": snippet, "title": title, "source": "digimon.net", "source_badge": "디지몬웹",
+                    "link": "https://digimon.net/product/goods/", "category": "figure", "timestamp": self.NOW,
+                    "snippet": snippet}
+        a, b, c, d = crawl.merge_feeds([
+            old("발매 2026-12-19 · 4,378円(税込)"), old("2026年12月発送予定 · 7150"),
+            old("디지몬 공식 사이트 상품 정보"), old("2026年12月発送予定", title="[공식] 소식")], [], now_ts=self.NOW)
+        self.assertEqual((a["release_date"], a["release_until"]), ("2026-12-19", "2026-12-19"))
+        self.assertEqual((b["release_date"], b["release_until"]), ("2026-12-01", "2026-12-31"))
+        self.assertTrue(b["snippet"].startswith("발송 2026년 12월 · "))
+        self.assertNotIn("release_until", c)
+        self.assertNotIn("release_until", d)
+        # 다음 실행에서 다시 읽어도 그대로
+        again = crawl.merge_feeds([dict(a), dict(b)], [], now_ts=self.NOW)
+        self.assertEqual(again, [a, b])
 
 
 class MergeTest(unittest.TestCase):

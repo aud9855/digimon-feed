@@ -1,3 +1,4 @@
+import calendar
 import os
 import sys
 import json
@@ -909,6 +910,46 @@ def _official_date(text: str) -> str:
     return f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}" if m else ""
 
 
+# 초순(上旬)·중순(中旬)·하순(下旬) → (한국어, 첫날, 마지막 날). None 은 그달의 마지막 날
+_MONTH_PARTS = {"上旬": ("초순", 1, 10), "中旬": ("중순", 11, 20), "下旬": ("하순", 21, None)}
+_RELEASE_RE = re.compile(r"(\d{4})年\s*(\d{1,2})月\s*(?:(\d{1,2})日|(上旬|中旬|下旬))?")
+
+
+def parse_release(text: str):
+    """공식 상품의 발매일 → {"text": 화면 글, "release_date": 첫날, "release_until": 마지막 날}. 읽을 수 없으면 None
+    '2026年12月19日発売' 은 하루, '12月中旬発売' 은 11~20일, '12月発送予定' 은 그달 전체.
+    '발매 2026-12-19' 는 예전 수집분의 요약에 남아 있는 형식"""
+    text = clean_text(text)
+    m = re.fullmatch(r"발매 (\d{4})-(\d{1,2})-(\d{1,2})()", text) or _RELEASE_RE.match(text)
+    if not m:
+        return None
+    year, month, day, part = int(m.group(1)), int(m.group(2)), m.group(3), m.group(4)
+    part_name, first_day, last_day = _MONTH_PARTS.get(part, ("", 1, None))
+    if day:
+        first_day = last_day = int(day)
+    try:
+        first = datetime(year, month, first_day)
+        last = datetime(year, month, last_day or calendar.monthrange(year, month)[1])
+    except ValueError:
+        return None
+    when = f"{first:%Y-%m-%d}" if day else f"{year}년 {month}월 {part_name}".strip()
+    return {
+        "text": f"{'발송' if '発送' in text else '발매'} {when}",
+        "release_date": f"{first:%Y-%m-%d}",
+        "release_until": f"{last:%Y-%m-%d}",
+    }
+
+
+def release_fields(release) -> dict:
+    """피드 항목에 저장하는 발매 기간 (웹 화면의 '다가오는 발매'가 사용). 발매일을 모르면 {}"""
+    return {k: release[k] for k in ("release_date", "release_until")} if release else {}
+
+
+def _is_upcoming(release, now_ts: int) -> bool:
+    """발매 기간의 마지막 날이 오늘(KST)이거나 그 뒤인지"""
+    return bool(release) and release["release_until"] >= datetime.fromtimestamp(now_ts, KST).strftime("%Y-%m-%d")
+
+
 def _official_cards(html_text: str):
     """digimon.net 목록 카드(<li class="c-cardList ...">)에서 링크·제목·태그·날짜 추출"""
     for block in re.findall(r'<li class="c-cardList c-card">(.*?)</a></li>', html_text, re.S):
@@ -966,19 +1007,19 @@ def crawl_official_products():
         try:
             res = http_get(url, headers=OFFICIAL_HEADERS, timeout=20)
             res.raise_for_status()
-            for c in list(_official_cards(res.text))[:8]:
+            for i, c in enumerate(_official_cards(res.text)):
                 title = clean_text(c["title"])
-                if not title:
+                release = parse_release(c["release"])
+                # 앞 8건은 늘 수집하고, 그 뒤는 아직 안 나온 상품만 (발매일순이 아니라 곧 나올 상품이 뒤에 있기도 함)
+                if not title or (i >= 8 and not _is_upcoming(release, now_ts)):
                     continue
                 raw_link = requests.compat.urljoin(url, c["link"])
                 # item_type=1 은 p-bandai.jp 로 302 강제 리다이렉트되어 해외 접속 시 차단됨
                 # 차단당하지 않는 디지몬웹 해당 카테고리 공식 목록 페이지로 안전 연결 (방안 A)
                 safe_link = url if "item_type=1" in raw_link else raw_link
-                release = _official_date(c["release"])
-                release_ts = parse_date(release) if release else None
                 # 발매 예정 상품은 미래 날짜라 지금 시각으로 맞춤 (발매일은 요약에 표시)
-                ts = min(release_ts, now_ts) if release_ts is not None else now_ts
-                info = " · ".join(clean_text(x) for x in [f"발매 {release}" if release else c["release"], c["price"]] if x)
+                ts = min(parse_date(release["release_until"]), now_ts) if release else now_ts
+                info = " · ".join(clean_text(x) for x in [release["text"] if release else c["release"], c["price"]] if x)
                 items.append(make_item(
                     title=f"[공식 상품] {title}", link=safe_link,
                     id_key=f"{raw_link}_{c['title']}",  # 기존 id 유지를 위해 원래 추출값 사용
@@ -986,6 +1027,7 @@ def crawl_official_products():
                     snippet=info or "디지몬 공식 사이트 상품 정보",
                     # 날짜는 위에서 계산한 값, 병합 때 처음 본 시각 유지
                     timestamp=ts, created_at=format_display_date(ts), keep_first_seen=True,
+                    **release_fields(release),
                 ))
         except Exception as e:
             log_error(f"Official products crawling failed ({path}): {e}")
@@ -1250,6 +1292,14 @@ def normalize_existing(item: dict):
     # category가 리스트나 튜플 형태인 경우 문자열로 복구
     if isinstance(item.get("category"), (list, tuple)):
         item["category"] = item["category"][0] if item["category"] else "general"
+
+    # 예전에 수집한 공식 상품: 요약 글에만 있는 발매일을 필드로 옮김
+    if (item.get("title") or "").startswith("[공식 상품]") and not item.get("release_until"):
+        head, sep, price = (item.get("snippet") or "").partition(" · ")
+        release = parse_release(head)
+        if release:
+            item["snippet"] = release["text"] + sep + price
+            item.update(release_fields(release))
 
     # 카테고리 최신 규칙에 따라 재분류 — 출처 접두사를 뗀 원래 제목으로, 수집 때 고정한 카테고리는 유지
     if not category_is_fixed(item):
