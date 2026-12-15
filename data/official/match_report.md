@@ -232,7 +232,7 @@
 | 1121 | 오메가몬 즈왈트 DEFEAT | OMEGAMONZWART_D | Omegamon Zwart Defeat |
 | 1160 | 벰몬 | VEMMON | BEMmon |
 
-## 연결 안 됨 (공식 전용): 80건
+## 연결 안 됨 (공식 전용): 83건
 
 | 번호 | 공식 이름 | 공식 영문 | Digi-API |
 |---|---|---|---|
@@ -316,6 +316,9 @@
 | 1327 | 천호몬 | TENKOMON | - |
 | 1328 | 설화몬 | SEKKAMON | - |
 | 1329 | 유키나몬 | YUKINAMON | - |
+| 1330 | 리스크몬 | LISKMON | - |
+| 1331 | 렙틸리몬 | REPTILIMON | - |
+| 1332 | 루비우스드라몬 | RUBEUSDRAMON | - |
 
 ## 영문명 일치: 1034건
 
