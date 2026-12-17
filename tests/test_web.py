@@ -94,6 +94,15 @@ class ScreenTest(unittest.TestCase):
         got = run_js(f"upcomingReleases({json.dumps(feeds)}, '2026-12-15').map(x => [cleanTitle(x.title), releaseBadge(x, '2026-12-15')])")
         self.assertEqual(got, [["오늘", "오늘"], ["내일", "D-1"], ["12월", "12월"], ["연기됨", "27년 3월"]])
 
+    def test_group_cards(self):
+        item = lambda id_, ts, group=None: dict(id=id_, timestamp=ts, **({"group": group} if group else {}))
+        shape = "groupCards(%s).map(g => [g.lead.id, g.others.map(x => x.id)])"
+        feeds = [item("d", 50), item("c", 40, "a"), item("b", 30, "a"), item("x", 25), item("a", 20, "a"), item("y", 10)]
+        self.assertEqual(run_js(shape % json.dumps(feeds)), [["d", []], ["x", []], ["a", ["c", "b"]], ["y", []]])
+        # 대표가 기간·검색에서 빠지면 먼저 올라온 글이 대신하고, 한 건만 남으면 보통 카드
+        self.assertEqual(run_js(shape % json.dumps(feeds[:3])), [["d", []], ["b", ["c"]]])
+        self.assertEqual(run_js(shape % json.dumps(feeds[:2])), [["d", []], ["c", []]])
+
 
 if __name__ == "__main__":
     unittest.main()

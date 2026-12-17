@@ -6,6 +6,7 @@ import time
 import hashlib
 import re
 import html
+import difflib
 import tempfile
 import email.utils
 import threading
@@ -1401,6 +1402,150 @@ def merge_feeds(existing_items, new_items, now_ts=None):
     ]
 
 
+# ---------------------------------------------------------------------------
+# 같은 소식 묶기
+# ---------------------------------------------------------------------------
+
+GROUP_WINDOW = 3 * 86400    # 묶음의 첫 글에서 이 시간 안에 올라온 글만
+GROUP_MIN_RATIO = 0.75
+GROUP_SHORT_LEN = 20        # 짧은 제목은 몇 글자만 달라도 다른 소식이라('개요 트레일러'·'진화 트레일러') 더 엄격하게
+GROUP_SHORT_RATIO = 0.88
+# 글쓴이가 여럿인 곳. 틀이 같은 글(입고 소식, 오늘의 카드)이 많아 글이 똑같을 때만 묶음
+SNS_BADGES = {"X(트위터)", "인스타그램", "유튜브"}
+# 다른 매체의 기사를 옮겨 싣는 곳 → 같은 출처라도 다른 글로 봄
+REPOST_SOURCES = {"Yahoo!ニュース", "Infoseek", "ニコニコニュース", "ｄメニューニュース"}
+# 기사에 딸린 사진 페이지: '이미지·사진 | 제목 2번째 장', '【사진·이미지 2/11장】 제목', '제목 - 이미지 목록'
+PHOTO_PAGE_RE = re.compile(
+    r"^(?:이미지·사진|사진·이미지|관련 사진)\s*\|\s*|^【사진·이미지[^】]*】\s*"
+    r"|\s*\d+(?:번째 (?:장|사진·이미지|사진|이미지)|장째)$|\s*-\s*이미지 목록$")
+TITLE_TAIL_RE = re.compile(r"\s+-\s+X$|\s*\(PR TIMES\)$|\s+-\s+PR TIMES(?:[|｜].*)?$|\s*\|\s*(?:Infoseek 뉴스|보도자료|.{1,30}의 보도자료)$")
+YAHOO_TAIL_RE = re.compile(r"\s*[(（][^()（）]{1,15}[)）]$")   # Yahoo!ニュース 제목 끝의 원래 매체 이름
+CARD_CODE_RE = re.compile(r"(?<![a-z0-9])([a-z]{2})-?(\d{1,2})(?!\d)")
+# 하나씩 나눠 올리는 글. 본 소식(트레일러 공개 등)과 제목이 비슷해도 따로 둠
+INTRO_RE = re.compile(r"(?:캐릭터|디지몬|카드)\s?소개")
+MON_NAME_RE = re.compile(r"[가-힣]+몬|[ァ-ヶー]+モン|[a-z]{2,}mon(?![a-z])")
+NOT_MON_RE = re.compile(r"(?:디지|포켓)몬$|(?:デジ|ポケ)モン$|^(?:digimon|pokemon|common|uncommon|summon|salmon|lemon)$")
+# 한쪽에만 있어도 다른 소식: '개최'와 '개최 취소', '예약'과 '2차 예약'
+TURN_RE = re.compile(r"취소|연기|종료|중단|마감|품절|\d+\s?(?:탄|차(?!원)|화(?!면)|부(?!터))")
+# 양쪽이 서로 다르면 다른 소식: '스토리 트레일러'와 '전투 트레일러', 서울 행사와 부산 행사
+KIND_RE = re.compile(r"스토리 트레일러|전투|개요|진화 트레일러|서울|홍대|부산|대구|대전|광주|인천|도쿄|오사카|나고야|후쿠오카|삿포로")
+WIKI_CARD_RE = re.compile(r"^[A-Z]{1,3}\d{0,2}-\d{2,3} \(DCG\)$")
+
+
+def _plain(text) -> str:
+    return re.sub(r"[\W_]+", "", (text or "").lower())
+
+
+def _group_info(item: dict) -> dict:
+    """묶을 때 견줄 값: 글자만 남긴 제목, 번호·카드 세트, 디지몬 이름, 출처"""
+    title = split_prefix(item.get("title", ""))[1]
+    source = "루리웹" if item.get("source_badge") == "루리웹" else item.get("source", "")
+    body = PHOTO_PAGE_RE.sub("", title)
+    is_photo = body != title
+    body = TITLE_TAIL_RE.sub("", body)
+    if source == "Yahoo!ニュース":
+        body = YAHOO_TAIL_RE.sub("", body)
+    low = body.lower()
+    return {
+        "item": item, "ts": item.get("timestamp", 0), "source": source, "photo": is_photo,
+        "intro": bool(INTRO_RE.search(body)),
+        "sns": item.get("source_badge") in SNS_BADGES,
+        "texts": (_plain(body), _plain(item.get("title_orig"))),
+        "numbers": {int(n) for n in re.findall(r"\d+", re.sub(r"(?<=\d),(?=\d{3})", "", low))}
+                   | {a + str(int(n)) for a, n in CARD_CODE_RE.findall(low)},
+        "mons": {m for m in MON_NAME_RE.findall(low) if not NOT_MON_RE.search(m)},
+        "turns": {t.replace(" ", "") for t in TURN_RE.findall(low)},
+        "kinds": set(KIND_RE.findall(low)),
+        "cut": item.get("source_badge") in SNS_BADGES or body.rstrip().endswith(("...", "…")),
+    }
+
+
+def _is_series(a: dict, b: dict) -> bool:
+    """같은 곳에서 나온 글인지. 비슷한 제목이 대개 연재라서('캐릭터 소개 ○○') 똑같은 글만 묶어야 함"""
+    if a["sns"] and b["sns"]:
+        return True
+    return a["source"] == b["source"] and a["source"] not in REPOST_SOURCES and not (a["photo"] or b["photo"])
+
+
+def _same_text(a: dict, b: dict) -> bool:
+    """제목이나 원제가 똑같은지. 뒤가 잘린 제목(SNS, '…')은 앞부분이 같으면 됨"""
+    for t, u in zip(a["texts"], b["texts"]):
+        if t and t == u:
+            return True
+    (x, short), (y, _) = sorted(((i["texts"][0], i) for i in (a, b)), key=lambda p: len(p[0]))
+    return bool(x) and short["cut"] and y.startswith(x) and len(x) >= len(y) * 0.8
+
+
+def _other_story(a: dict, b: dict) -> bool:
+    """글자가 비슷해도 한 묶음에 들어가면 안 되는 사이. 놓치는 것보다 잘못 묶는 것이 나쁨"""
+    if a["turns"] != b["turns"]:
+        return True
+    # 양쪽에 서로 없는 번호·이름이 있음 (BT27과 EX13, 파트 21과 22, 오늘의 카드)
+    if any(a[k] - b[k] and b[k] - a[k] for k in ("numbers", "mons", "kinds")):
+        return True
+    return (a["intro"] or b["intro"] or _is_series(a, b)) and not _same_text(a, b)
+
+
+def _title_len(text: str) -> float:
+    """한글 글자 수로 친 길이 (영문은 같은 뜻에 글자가 두 배쯤 듦)"""
+    return sum(0.5 if c.isascii() else 1 for c in text)
+
+
+def _similarity(a: dict, b: dict) -> float:
+    """같은 소식이면 0보다 큰 유사도, 아니면 0"""
+    if _is_series(a, b):
+        return 1 if _same_text(a, b) else 0
+    best = 0
+    for t, u in zip(a["texts"], b["texts"]):  # 같은 원문도 번역이 조금씩 달라 원제끼리도 견줌
+        if not t or not u:
+            continue
+        need = GROUP_SHORT_RATIO if min(_title_len(t), _title_len(u)) < GROUP_SHORT_LEN else GROUP_MIN_RATIO
+        m = difflib.SequenceMatcher(None, t, u, autojunk=False)
+        if m.real_quick_ratio() >= need and m.quick_ratio() >= need and m.ratio() >= need:
+            best = max(best, m.ratio())
+    return best
+
+
+def _lead_order(info: dict):
+    """묶음의 대표 순서: 공식 → 한국어 원문 → 나머지, 같으면 먼저 올라온 글. 사진 페이지는 맨 뒤"""
+    badge = info["item"].get("source_badge")
+    rank = 0 if badge in ("디지몬웹", "공식/글로벌") else 1 if badge in ("뉴스", "루리웹", "네이버") else 2
+    return info["photo"], rank, info["ts"], info["item"]["id"]
+
+
+def group_feeds(items):
+    """같은 소식인 글에 group(대표 글의 id)을 붙임. 글은 지우지 않고, 혼자인 글에는 붙이지 않음.
+    실행할 때마다 처음부터 다시 계산 (보존 기간이 지난 글이 빠져도 대표가 남도록)"""
+    groups = []
+    wiki_days = {}
+    for item in sorted(items, key=lambda x: (x.get("timestamp", 0), x["id"])):
+        item.pop("group", None)
+        info = _group_info(item)
+        if str(item.get("source_badge") or "").startswith("위키몬"):
+            # 위키몬은 카드 번호 문서만 날짜별로. 나머지 문서는 제목이 이름뿐이라 견주지 않음
+            if WIKI_CARD_RE.match(split_prefix(item.get("title", ""))[1]):
+                wiki_days.setdefault(format_display_date(info["ts"])[:10], []).append(info)
+            continue
+        best, best_group = 0, None
+        for group in groups:
+            if info["ts"] - group[0]["ts"] > GROUP_WINDOW or any(_other_story(info, other) for other in group):
+                continue
+            ratio = max(_similarity(info, other) for other in group)
+            if ratio > best:
+                best, best_group = ratio, group
+        if best_group is None:
+            groups.append([info])
+        else:
+            best_group.append(info)
+
+    for group in [*groups, *wiki_days.values()]:
+        if len(group) > 1:
+            lead = min(group, key=_lead_order)["item"]["id"]
+            for info in group:
+                info["item"]["group"] = lead
+    return items
+
+
 def main():
     print(f"[{datetime.now(KST).strftime('%Y-%m-%d %H:%M:%S')} KST] Starting Digimon feeds crawl...")
 
@@ -1416,6 +1561,10 @@ def main():
     filtered_feeds = merge_feeds(existing_items, all_new_items)
 
     translate_feed_titles(filtered_feeds)
+    try:
+        group_feeds(filtered_feeds)  # 번역된 제목끼리 견주므로 번역 뒤에
+    except Exception as e:  # 묶기는 보기 좋게 하는 일이라, 실패해도 수집한 글은 저장
+        print(f"[Warn] 같은 소식 묶기 실패: {e}")
 
     # [핵심 2] 최신순 내림차순 정렬 (가장 최신글이 index 0)
     filtered_feeds.sort(key=lambda x: x.get("timestamp", 0), reverse=True)

@@ -1,5 +1,5 @@
-// DIGI-FEED v22 (network-first with timeout, no unused precache, ETag revalidation instead of ?t= cache-busting)
-const CACHE_NAME = 'digi-feed-v22';
+// DIGI-FEED v23 (network-first with timeout, no unused precache, ETag revalidation instead of ?t= cache-busting)
+const CACHE_NAME = 'digi-feed-v23';
 const ASSETS = [
   './',
   './index.html',

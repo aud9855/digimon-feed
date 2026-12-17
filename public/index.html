@@ -486,6 +486,21 @@
       return repeatsTitle ? '' : text;
     }
 
+    // 같은 소식 묶기: 수집기(crawl.py 의 group_feeds)가 group 에 대표 글의 id 를 넣음. 없는 옛 데이터에서는 한 장씩 그대로.
+    // 대표가 기간·검색에서 빠졌으면 남은 글 중 가장 먼저 올라온 글이 대신함. 결과는 대표 글의 최신순
+    function groupCards(items) {
+      const groups = new Map();
+      items.forEach(item => {
+        const key = item.group || item.id;
+        if (groups.has(key)) groups.get(key).push(item);
+        else groups.set(key, [item]);
+      });
+      return [...groups].map(([key, list]) => {
+        const lead = list.find(x => x.id === key) || list.reduce((a, b) => ((b.timestamp || 0) < (a.timestamp || 0) ? b : a));
+        return { key, lead, others: list.filter(x => x !== lead) };
+      }).sort((a, b) => (b.lead.timestamp || 0) - (a.lead.timestamp || 0));
+    }
+
     // Bookmarks (스크랩)
     // 카드에 필요한 필드를 복사해 저장 → 피드에서 지워진 뒤(90일 경과)에도 스크랩이 남음
     // 저장 형식: [{ id, title, ... }]. 예전 형식(id 문자열 배열)도 읽고, 피드를 받은 뒤 내용을 채움
@@ -677,6 +692,46 @@
       }).join('');
     }
 
+    // 묶음 펼치기. 다시 그려도(스크랩 등) 펼친 상태가 남도록 묶음의 id 를 기억
+    const openGroups = new Set();
+
+    function toggleGroup(key, btn) {
+      const open = !openGroups.has(key);
+      if (open) openGroups.add(key);
+      else openGroups.delete(key);
+      btn.setAttribute('aria-expanded', String(open));
+      btn.querySelector('[data-arrow]').textContent = open ? '▲' : '▼';
+      btn.nextElementSibling.classList.toggle('hidden', !open);
+    }
+
+    function renderGroup(key, lead, others, bkIds) {
+      if (!others.length) return '';
+      const open = openGroups.has(key);
+      const label = lead.source_badge === '위키몬' ? '같은 날 등록된 카드 문서' : '같은 소식';
+      // relative z-10: 카드 전체를 덮는 제목 링크보다 위에 있어야 눌림
+      return `
+        <div class="relative z-10 mt-2.5">
+          <button onclick="toggleGroup(${jsArg(key)}, this)" aria-expanded="${open}" class="w-full min-h-[40px] flex items-center justify-between px-3 rounded-xl bg-blue-50 dark:bg-blue-950/50 border border-blue-200 dark:border-blue-900/60 text-xs font-bold text-blue-700 dark:text-blue-300 hover:border-blue-400">
+            <span>${label} ${others.length}건 더</span>
+            <span data-arrow class="text-[10px]" aria-hidden="true">${open ? '▲' : '▼'}</span>
+          </button>
+          <ul class="${open ? '' : 'hidden'} mt-1 divide-y divide-blue-100 dark:divide-blue-900/40">${others.map(item => {
+            const link = safeUrl(item.link);
+            const isBked = bkIds.has(item.id);
+            const body = `
+              <span class="text-[13px] font-bold leading-snug line-clamp-2 text-slate-800 dark:text-slate-200">${escapeHtml(cleanTitle(item.title))}</span>
+              <span class="block truncate text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">${escapeHtml(item.source || item.source_badge || '')} · ${escapeHtml(formatRelativeTime(item.timestamp, item.created_at))}</span>`;
+            return `
+              <li class="flex items-center gap-1">
+                ${link
+                  ? `<a href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer" class="flex-1 min-w-0 px-1 py-2">${body}</a>`
+                  : `<div class="flex-1 min-w-0 px-1 py-2">${body}</div>`}
+                <button onclick="toggleBookmark(${jsArg(item.id)}, event)" title="${isBked ? '스크랩 해제' : '스크랩 저장'}" aria-label="${isBked ? '스크랩 해제' : '스크랩 저장'}: ${escapeHtml(cleanTitle(item.title))}" aria-pressed="${isBked}" class="shrink-0 w-10 h-10 text-lg text-slate-300 dark:text-slate-600 hover:text-amber-400">${isBked ? '<span class="text-amber-400">★</span>' : '☆'}</button>
+              </li>`;
+          }).join('')}</ul>
+        </div>`;
+    }
+
     // Render Cards: 'Real Blue Card' Form Factor
     function renderCards() {
       renderReleases();
@@ -753,7 +808,9 @@
         return matchesCat && matchesSearch;
       });
 
-      document.getElementById('item-count-text').textContent = `${filtered.length} ENTRIES`;
+      // 스크랩 보기에서는 묶지 않음 (저장한 글이 접힌 채 숨지 않도록)
+      const cards = showOnlyBookmarks ? filtered.map(lead => ({ key: lead.id, lead, others: [] })) : groupCards(filtered);
+      document.getElementById('item-count-text').textContent = `${cards.length} ENTRIES`;
 
       if (filtered.length === 0) {
         container.innerHTML = `
@@ -766,7 +823,7 @@
         return;
       }
 
-      container.innerHTML = filtered.map(item => {
+      container.innerHTML = cards.map(({ key, lead: item, others }) => {
         const isBked = bkIds.has(item.id);
         const relativeTime = formatRelativeTime(item.timestamp, item.created_at);
         const displayTitle = escapeHtml(cleanTitle(item.title));
@@ -858,6 +915,8 @@
                   ${escapeHtml(snippet)}
                 </p>
               ` : ''}
+
+              ${renderGroup(key, item, others, bkIds)}
 
               <!-- Card Footer: Category & Slash Link -->
               <div class="mt-3.5 pt-2.5 border-t border-blue-100 dark:border-blue-900/40 flex items-center justify-between text-xs text-slate-400 font-mono">
@@ -966,7 +1025,7 @@
       // 이미 SW가 있던 상태에서 새 버전으로 바뀔 때만 한 번 새로고침.
       const hadController = !!navigator.serviceWorker.controller;
       window.addEventListener('load', () => {
-        navigator.serviceWorker.register('sw.js?v=22').then((reg) => {
+        navigator.serviceWorker.register('sw.js?v=23').then((reg) => {
           reg.update();
         }).catch(console.error);
 

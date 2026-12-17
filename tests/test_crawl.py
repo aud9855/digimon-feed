@@ -192,6 +192,105 @@ class ReleaseTest(unittest.TestCase):
         self.assertEqual(again, [a, b])
 
 
+class GroupTest(unittest.TestCase):
+    """같은 소식 묶기"""
+    NOW = int(datetime(2026, 12, 15, 12, tzinfo=crawl.KST).timestamp())
+
+    def _groups(self, *rows):
+        """rows = (id, 배지, 출처, 제목[, 몇 시간 뒤, 원제]) → 묶음별 id 목록(대표 먼저), 혼자인 글은 빠짐"""
+        items = []
+        for id_, badge, source, title, *rest in rows:
+            item = {"id": id_, "source_badge": badge, "source": source, "title": title,
+                    "timestamp": self.NOW + (rest[0] if rest else 0) * 3600}
+            if len(rest) > 1:
+                item["title_orig"] = rest[1]
+            items.append(item)
+        before = [x["id"] for x in items]
+        self.assertIs(crawl.group_feeds(items), items)
+        self.assertEqual([x["id"] for x in items], before, "글을 지우거나 순서를 바꾸면 안 됨")
+        groups = {}
+        for x in items:
+            if "group" in x:
+                groups.setdefault(x["group"], []).append(x["id"])
+        return [[lead, *(i for i in ids if i != lead)] for lead, ids in groups.items()]
+
+    def test_same_news_from_other_media(self):
+        self.assertEqual(self._groups(
+            ("a", "일본뉴스", "PR TIMES", "[일본뉴스] 『디지몬 테이머즈』 25주년 & 『디지몬 세이버즈』 20주년 기념 POPUP SHOP이 그랑엔타스 아키하바라에서 개최 결정!"),
+            ("b", "일본뉴스", "Infoseek", "[일본뉴스] 『디지몬 테이머즈』 25주년 & 『디지몬 세이버즈』 20주년 기념 POPUP SHOP이 그랑엔타스 아키하바라에서 개최 결정!", 1),
+            ("c", "뉴스", "아무매체", "디지몬 테이머즈 25주년 & 디지몬 세이버즈 20주년 기념 팝업 스토어, 그란엔타스 아키하바라에서 개최", 30),
+            ("d", "뉴스", "다른매체", "디지몬 슈퍼럼블, 19일 4주년 업데이트 진행", 2)), [["c", "a", "b"]])  # 한국어 원문이 대표
+
+    def test_different_numbers_or_names(self):
+        pairs = [
+            ("디지몬 카드 게임 부스터 세트 특집 공식 트레일러 공개 [BT-27]", "디지몬 카드 게임 부스터 세트 특집 공식 트레일러 공개 [EX-13]"),
+            ("디지몬 카드 게임 부스터 세트 특집 공식 트레일러 공개 [BT-13]", "디지몬 카드 게임 부스터 세트 특집 공식 트레일러 공개 [EX-13]"),
+            ("디지몬 월드 리:디지타이즈 디코드 타이가 편 플레이 영상 파트 21", "디지몬 월드 리:디지타이즈 디코드 타이가 편 플레이 영상 파트 22"),
+            ("11월 20일 발매 예정인 최신 카드를 소개합니다. 오늘 공개할 카드는 「쉬라몬」", "11월 20일 발매 예정인 최신 카드를 소개합니다. 오늘 공개할 카드는 「파닥몬」"),
+            ("디지몬 스토리 타임 스트레인저 - 영웅의 유지. 캐릭터 공개 트레일러", "디지몬 스토리 타임 스트레인저 - 영웅의 유지. 캐릭터 소개 유우타"),
+            ("디지몬 알리시온 - 공식 개요 트레일러", "디지몬 알리시온 - 공식 신규 진화 트레일러"),
+            ("디지몬 스토리 타임 스트레인저 - 영웅의 유지 캐릭터 소개 유카", "디지몬 스토리 타임 스트레인저 - 영웅의 유지 캐릭터 소개 유우타"),
+            ("디지몬 스토리 타임 스트레인저 영웅의 유지 확장팩 스토리 트레일러 공개", "디지몬 스토리 타임 스트레인저 영웅의 유지 확장팩 전투 트레일러 공개"),
+            ("디지몬 시리즈 30주년 기념 스페셜 콘서트 서울 공연 개최", "디지몬 시리즈 30주년 기념 스페셜 콘서트 서울 공연 개최 취소"),
+            ("디지몬 시리즈 30주년 기념 팝업 스토어 서울 개최 결정", "디지몬 시리즈 30주년 기념 팝업 스토어 부산 개최 결정"),
+            ("디지몬 다마고치 30주년 기념 세트 예약 실시 안내", "디지몬 다마고치 30주년 기념 세트 2차 예약 실시 안내"),
+            ("「디지몬 어드벤처」 메지루시 액세서리가 최고로 뜨겁다! 유년기 디지몬", "「디지몬 어드벤처」 메지루시 액세서리 제3탄이 최고로 뜨겁다! 유년기 디지몬"),
+            ("Digimon Card Game Alternate Art Card revealed for Agumon", "Digimon Card Game Alternate Art Card revealed for Gabumon"),
+        ]
+        for x, y in pairs:
+            self.assertEqual(self._groups(("x", "해외뉴스", "A", x), ("y", "해외뉴스", "B", y)), [], (x, y))
+
+    def test_same_source_needs_same_text(self):
+        self.assertEqual(self._groups(
+            ("a", "루리웹", "루리웹 콘솔뉴스", "[루리웹] 디지몬 스토리 타임 스트레인저 - 영웅의 유지. 캐릭터 소개 유카"),
+            ("b", "루리웹", "루리웹 PC뉴스", "[루리웹] 디지몬 스토리 타임 스트레인저 - 영웅의 유지. 캐릭터 소개 유우타")), [])
+        self.assertEqual(self._groups(
+            ("a", "X(트위터)", "X(트위터)", "[트윗] 새로운 CD가 입고되었습니다 #디지몬어드벤처 #홍대 #애니메이트 에서 만나요 - X"),
+            ("b", "인스타그램", "Instagram", "[인스타] 새로운 CD가 입고되었습니다 #디지몬어드벤처 #홍대 #애니메이트 에서 만나", 1),
+            ("c", "X(트위터)", "X(트위터)", "[트윗] 새로운 CD가 입고되었습니다 #디지몬어드벤처 #부산 #애니메이트 에서 만나요 - X")), [["a", "b"]])
+        self.assertEqual(self._groups(
+            ("a", "디지몬웹", "digimon.net", "[공식 상품] 디지몬 케이스 이레몬 펜들럼 COLOR"),
+            ("b", "디지몬웹", "digimon.net", "[공식 상품] 디지몬 케이스 이레몬 펜들럼 COLOR 2"),
+            ("c", "디지몬웹", "digimon.net", "[공식 상품] 디지몬 케이스 이레몬 펜들럼 COLOR 2", 1)), [["b", "c"]])
+        # 다른 매체 글을 사이에 두고도 섞이지 않음
+        self.assertEqual(self._groups(
+            ("a", "해외뉴스", "IGN", "디지몬 스토리 타임 스트레인저 영웅의 유지 확장팩 스토리 트레일러"),
+            ("b", "해외뉴스", "Gematsu", "디지몬 스토리 타임 스트레인저 영웅의 유지 확장팩 스토리 트레일러 공개", 1),
+            ("c", "해외뉴스", "IGN", "디지몬 스토리 타임 스트레인저 영웅의 유지 확장팩 전투 트레일러 공개", 2)), [["a", "b"]])
+
+    def test_photo_page_and_repost(self):
+        self.assertEqual(self._groups(
+            ("p", "일본뉴스", "オリコンニュース", "[일본뉴스] 이미지·사진 | 디지몬 신 프로젝트 시동! 의문의 일러스트 공개 2번째 장"),
+            ("q", "일본뉴스", "オリコンニュース", "[일본뉴스] 이미지·사진 | 디지몬 신 프로젝트 시동! 의문의 일러스트 공개 5번째 장"),
+            ("a", "일본뉴스", "Yahoo!ニュース", "[일본뉴스] 디지몬 신 프로젝트 시동! 의문의 일러스트 공개 (오리콘)", 3)), [["a", "p", "q"]])
+
+    def test_translation_differs_but_original_is_same(self):
+        ja = "デジモン30周年記念の完全新作アニメが発表、シリーズ初の学園もの"
+        self.assertEqual(self._groups(
+            ("a", "일본뉴스", "A", "[일본뉴스] 디지몬 서른 돌 새 애니 공개, 첫 학교 이야기", 0, ja),
+            ("b", "일본뉴스", "B", "[일본뉴스] 완전 신작 애니메이션이 발표된 디지몬 시리즈", 1, ja)), [["a", "b"]])
+
+    def test_window_and_official_lead(self):
+        title = "Precious G.E.M. 시리즈 디지몬 어드벤처 우리들의 워 게임 오메가몬 재판"
+        self.assertEqual(self._groups(
+            ("a", "하비뉴스", "하비워치", "[하비뉴스] " + title),
+            ("b", "디지몬웹", "digimon.net", "[공식 상품] " + title, 71),
+            ("c", "일본뉴스", "Gamer", "[일본뉴스] " + title, 73)), [["b", "a"]])
+
+    def test_wikimon_cards_by_day(self):
+        self.assertEqual(self._groups(
+            ("a", "위키몬", "Wikimon", "[위키몬 신규] BT27-057 (DCG)"),
+            ("b", "위키몬", "Wikimon", "[위키몬 신규] SD01-04 (DCG)", 2),
+            ("c", "위키몬", "Wikimon", "[위키몬 신규] BT27-061 (DCG)", 13),   # 다음 날(한국 시각)
+            ("d", "위키몬", "Wikimon", "[위키몬 신규] 감마몬"),
+            ("e", "위키몬", "Wikimon", "[위키몬 신규] 감마몬"),
+            ("f", "위키몬", "Wikimon", "[위키몬 신규] EX-14")), [["a", "b"]])
+
+    def test_group_is_recomputed(self):
+        items = [{"id": "a", "title": "디지몬", "source": "A", "source_badge": "뉴스", "timestamp": self.NOW, "group": "gone"}]
+        self.assertNotIn("group", crawl.group_feeds(items)[0])
+
+
 class MergeTest(unittest.TestCase):
     NOW = int(datetime(2026, 11, 13, tzinfo=crawl.KST).timestamp())
 
