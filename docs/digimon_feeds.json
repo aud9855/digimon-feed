@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-12-17 17:04:38",
-  "total_count": 1064,
+  "last_updated": "2026-12-18 00:30:55",
+  "total_count": 1069,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.7
+      "seconds": 2.0
     },
     {
       "name": "Google News (EN)",
       "count": 32,
       "errors": 0,
-      "seconds": 1.6
+      "seconds": 1.5
     },
     {
       "name": "Google News (JA)",
-      "count": 35,
+      "count": 33,
       "errors": 0,
       "seconds": 1.6
     },
@@ -25,27 +25,27 @@
       "name": "루리웹 모형정보",
       "count": 32,
       "errors": 0,
-      "seconds": 2.0
+      "seconds": 2.7
     },
     {
       "name": "디시 디지몬",
       "count": 0,
       "errors": 1,
-      "seconds": 1.3,
+      "seconds": 1.0,
       "last_error": "DC digimon HTTP 403"
     },
     {
       "name": "디시 디지카",
       "count": 0,
       "errors": 1,
-      "seconds": 1.3,
+      "seconds": 1.0,
       "last_error": "DC tcg_digimon HTTP 404"
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.1
     },
     {
       "name": "WithTheWill",
@@ -58,7 +58,7 @@
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 0.3
+      "seconds": 0.2
     },
     {
       "name": "YouTube",
@@ -76,31 +76,31 @@
       "name": "Instagram",
       "count": 62,
       "errors": 0,
-      "seconds": 3.0
+      "seconds": 2.9
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9
+      "seconds": 1.0
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 1.0
+      "seconds": 0.9
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.1
+      "seconds": 1.7
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 32,
       "errors": 0,
-      "seconds": 1.9
+      "seconds": 2.3
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
@@ -116,9 +116,9 @@
     },
     {
       "name": "루리웹 게임·애니",
-      "count": 24,
+      "count": 25,
       "errors": 0,
-      "seconds": 1.0
+      "seconds": 6.4
     },
     {
       "name": "아카라이브",
@@ -130,7 +130,7 @@
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.5
+      "seconds": 0.4
     }
   ],
   "feeds": [
@@ -191,6 +191,60 @@
       "timestamp": 1797434866,
       "created_at": "2026-12-17 00:27",
       "title_orig": "Digimon's 30th Anniversary Anime Sparks Debate Over Its New Look: \"Are They Becoming Idols?\" Overseas Fans Miss Digital World Adventures"
+    },
+    {
+      "id": "768f53fa1e3e60d473c38cbda4358180",
+      "title": "[공식] 디지몬 디자이너 와타나베 켄지 씨 일러스트의 빈티지 가공 T셔츠가 등장!!",
+      "snippet": "디지몬 공식 사이트 ニュース",
+      "source": "digimon.net",
+      "source_badge": "디지몬웹",
+      "category": "game",
+      "category_name": "일반/뉴스",
+      "link": "https://digimon.net/topic/detail.php?id=2128",
+      "image": null,
+      "timestamp": 1797433200,
+      "created_at": "2026-12-17 00:00",
+      "title_orig": "デジモンデザイナー渡辺けんじ氏イラストのヴィンテージ加工のTシャツが登場！！",
+      "title_ja": "デジモンデザイナー渡辺けんじ氏イラストのヴィンテージ加工のTシャツが登場！！"
+    },
+    {
+      "id": "1aeee79c4271c9b4bd32cce75b9b8692",
+      "title": "[루리웹] 디지몬 스토리 타임 스트레인저 - 영웅의 유지 디지몬 소개. 레오르몬",
+      "snippet": "루리웹 콘솔뉴스 디지몬 최신 소식입니다.",
+      "source": "루리웹 콘솔뉴스",
+      "source_badge": "루리웹",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://bbs.ruliweb.com/news/board/1001/read/2368685",
+      "image": null,
+      "timestamp": 1797433200,
+      "created_at": "2026-12-17 00:00"
+    },
+    {
+      "id": "63565ea4a3e0adedd1fc6f5466e56079",
+      "title": "[루리웹] 디지몬 스토리 타임 스트레인저 대형 DLC \"영웅의 유지\" 키 비주얼 공...",
+      "snippet": "루리웹 콘솔뉴스 디지몬 최신 소식입니다.",
+      "source": "루리웹 콘솔뉴스",
+      "source_badge": "루리웹",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://bbs.ruliweb.com/news/board/1001/read/2368660",
+      "image": null,
+      "timestamp": 1797433200,
+      "created_at": "2026-12-17 00:00"
+    },
+    {
+      "id": "35347c069fd80b543f904bb57adb9ac8",
+      "title": "[디지카] Yellow WarGreymon - Master Rank S1 by 폭주외동렛츠엔이삼공",
+      "snippet": "Yellow WarGreymon - Master Rank S1 by 폭주외동렛츠엔이삼공 digimoncard.io",
+      "source": "DigimonCard.io",
+      "source_badge": "디지카",
+      "category": "card",
+      "category_name": "카드게임(TCG)",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFaWs2d1I1QUhnSHZuQ0RKVExSSTc2OVNWNVdRaUNxQlZYQ3Jwd3V2aGVhbWNlVFV0SUx6b3c3M0VlLXZXcmRBam96N21PX2Z3WVIwWVhZdVpSRjZMQ0h2eXJyTjVBd1oyc3BHVjktU1BfbmJqOXdmQTh3?oc=5",
+      "image": null,
+      "timestamp": 1797432237,
+      "created_at": "2026-12-16 23:43"
     },
     {
       "id": "09a7a2780356f759cd624fc5597ab533",
@@ -808,8 +862,8 @@
       "category_name": "신작/공식속보",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdGVOSXNuY0ZHQVRKT2FJbGwxbEpoZGc0WmxhX3BmWEk0ZGdreEJLMVdqbjBReTR4clNpSkIxTVVpRFRUVmQ2R04wSWxQN0dDekdIcTM0UUlFTk1pdm93U2xJUTJseGNHVUtMd0I3UE8tUXJ4by10a3ZURGdYUm5DUllGei15Y05IWVR4c1VJLVo1SHpEcnRncEpZd3dibFdwU3M0?oc=5",
       "image": null,
-      "timestamp": 1797329747,
-      "created_at": "2026-12-15 19:15",
+      "timestamp": 1797330538,
+      "created_at": "2026-12-15 19:28",
       "title_orig": "Toei Animation Unveils New Digimon Crest Azul Anime, Premieres April 2027"
     },
     {
@@ -898,6 +952,21 @@
       "created_at": "2026-12-15 18:00",
       "title_orig": "【デジモン30周年記念作品】TVアニメシリーズ第11作目がついに始動！TVアニメ『デジモンアオノアカシ』2027年4月4日（日）より放送開始！ | プレスリリース",
       "title_ja": "【デジモン30周年記念作品】TVアニメシリーズ第11作目がついに始動！TVアニメ『デジモンアオノアカシ』2027年4月4日（日）より放送開始！ | プレスリリース"
+    },
+    {
+      "id": "0ac7d3bd462a6e74b360100e687f054a",
+      "title": "[일본뉴스] 「디지몬」 신작 애니메이션은 첫 “학원물”! 「디지몬 아오노 아카시」 4월 4일부터 방송 개시 캐스트에 카와시마 레이지, 이노우에 마리나, 와카야마 시온, 하야미 사오리 등",
+      "snippet": "「デジモン」新作アニメは初の“学園もの”！「デジモンアオノアカシ」4月4日より放送開始 キャストに川島零士、井上麻里奈、若山詩音、早見沙織ら アニメ！アニメ！",
+      "source": "アニメ！アニメ！",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85UVptZHJYUTQwNFhPakc3Q256R2dZNi1zNXUta2NhblBwQzlERW5kNUh3ZW5xaDFMdTJ4NUFXX1lBZjJqNFZsUFY4dXExVlBaaGxmaVg4emt3TzY2Z19wTTlB?oc=5",
+      "image": null,
+      "timestamp": 1797325211,
+      "created_at": "2026-12-15 18:00",
+      "title_orig": "「デジモン」新作アニメは初の“学園もの”！「デジモンアオノアカシ」4月4日より放送開始 キャストに川島零士、井上麻里奈、若山詩音、早見沙織ら",
+      "title_ja": "「デジモン」新作アニメは初の“学園もの”！「デジモンアオノアカシ」4月4日より放送開始 キャストに川島零士、井上麻里奈、若山詩音、早見沙織ら"
     },
     {
       "id": "93f1afd2445b27b76d0c138011bf1ec2",
@@ -1047,6 +1116,19 @@
       "timestamp": 1797319439,
       "created_at": "2026-12-15 16:23",
       "title_orig": "Hobby Shop] | DIGIMON BEATBREAK T-shirt Makoto & Chiropmon (Marine Look ver) M(Released)"
+    },
+    {
+      "id": "b033da7a1b1bb864730073665671314d",
+      "title": "[네이버] 네이버 게임",
+      "snippet": "네이버 게임 네이버 게임",
+      "source": "네이버 게임",
+      "source_badge": "네이버",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPWnFWOWgtZ2xKVmZsYnRReVBQOHBHbkRyX0NQUTc0ZzMwOXlydVFjNS1wTmYxb1FpX1hHamVTQmhrN2FKZGh5YXhoZEV2aU5icFF5LU9uQ3hyeGtqMTVSZzBNMFlYOFZObkRCQ2ZNWDZCQUU2ckhyN3NZb0NhUVJSZTloLUR0UWRVSXQwUk8yOVluQ0R5WWthTjM4UVVldF9HUWU0RHBwOVRxcE5fTUpVSEhRU3F6S0dKbTBjSTUyU0NmcWM2VFFaLWVIcHJMZmVub25XYVM3ZkxybU0waG1lZk9jeUlvUFJhSHJpT3N6d1d5d19za3hqZ0JVSEZFQTIteUV3Ny1WTFpTNWJYMTdtQzdkNWlleFpxaXZVdnJTU1RqMVl5S2F5blFaS0p5c1JBSHJzeGhzX25rTDJwdVR0TmdZcTBJU0E?oc=5",
+      "image": null,
+      "timestamp": 1797318704,
+      "created_at": "2026-12-15 16:11"
     },
     {
       "id": "9f2e3be7c3ac1d3ad9ea38335938d12a",
@@ -2908,6 +2990,19 @@
       "title_orig": "Oujamon (Appli Monsters 3DS)"
     },
     {
+      "id": "127d5aa70fe60b765680a7f88848a6ac",
+      "title": "[인스타] #광고 그래 그리 쉽지는 않겠지, 우리 디지몬을 잊기란… 🥹 어린 시절 우리의 디지털 파트너였던 디지몬이 무신사에서 새로운 모습으로 돌아왔습니다 ✨ 초대 ’디지털 몬스터‘의 감성을 트렌디하게 재해석한 디지몬 오리지널 NEW WAVE 시리즈의 세 번째 물결, NEW W",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "sns",
+      "category_name": "SNS/해외",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DZ0JjZ2VYbWZxckhBWk8zd29JTldtMEN0N0h3OGZtZjQtVk5fVzVLWmNQS3c0emxhRTRRd1ppaWQyOThNanU3Y29keG5adW5JalE?oc=5",
+      "image": null,
+      "timestamp": 1796716800,
+      "created_at": "2026-12-08 17:00"
+    },
+    {
       "id": "72039e5115946e0c6b53ea2af76f2bcb",
       "title": "[인스타] #광고 이거 달면 저도 아구몬 키울 수 있어요?👾 무신사(@musinsa.official) 드롭이 반다이남코코리아(@bandainamcokoreamall)의 ‘디지몬 뉴웨이브 3’를 선발매합니다. 초대 ‘디지털 몬스터’의 감성에 파피몬과 디지타마 등 감각적인 그래픽을 더한 네 가지 디자인으로",
       "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
@@ -2919,19 +3014,6 @@
       "image": null,
       "timestamp": 1796716501,
       "created_at": "2026-12-08 16:55"
-    },
-    {
-      "id": "127d5aa70fe60b765680a7f88848a6ac",
-      "title": "[인스타] #광고 그래 그리 쉽지는 않겠지, 우리 디지몬을 잊기란… 🥹 어린 시절 우리의 디지털 파트너였던 디지몬이 무신사에서 새로운 모습으로 돌아왔습니다 ✨ 초대 ’디지털 몬스터‘의 감성을 트렌디하게 재해석한 디지몬 오리지널 NEW WAVE 시리즈의 세 번째 물결, NEW W",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "sns",
-      "category_name": "SNS/해외",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DZ0JjZ2VYbWZxckhBWk8zd29JTldtMEN0N0h3OGZtZjQtVk5fVzVLWmNQS3c0emxhRTRRd1ppaWQyOThNanU3Y29keG5adW5JalE?oc=5",
-      "image": null,
-      "timestamp": 1796709628,
-      "created_at": "2026-12-08 15:00"
     },
     {
       "id": "73b32b91db94081b068094734feacb4f",
@@ -3904,19 +3986,6 @@
       "image": null,
       "timestamp": 1795997352,
       "created_at": "2026-11-30 09:09"
-    },
-    {
-      "id": "35347c069fd80b543f904bb57adb9ac8",
-      "title": "[디지카] Yellow WarGreymon - Master Rank S1 by 폭주외동렛츠엔이삼공",
-      "snippet": "Yellow WarGreymon - Master Rank S1 by 폭주외동렛츠엔이삼공 digimoncard.io",
-      "source": "DigimonCard.io",
-      "source_badge": "디지카",
-      "category": "card",
-      "category_name": "카드게임(TCG)",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFaWs2d1I1QUhnSHZuQ0RKVExSSTc2OVNWNVdRaUNxQlZYQ3Jwd3V2aGVhbWNlVFV0SUx6b3c3M0VlLXZXcmRBam96N21PX2Z3WVIwWVhZdVpSRjZMQ0h2eXJyTjVBd1oyc3BHVjktU1BfbmJqOXdmQTh3?oc=5",
-      "image": null,
-      "timestamp": 1795982906,
-      "created_at": "2026-11-30 05:08"
     },
     {
       "id": "ac74793bb84036e1c0fdcd82e5b0af52",
