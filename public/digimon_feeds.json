@@ -1,51 +1,51 @@
 {
-  "last_updated": "2026-12-18 05:12:05",
-  "total_count": 1073,
+  "last_updated": "2026-12-18 09:01:37",
+  "total_count": 1078,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.7
+      "seconds": 1.6
     },
     {
       "name": "Google News (EN)",
       "count": 31,
       "errors": 0,
-      "seconds": 1.5
+      "seconds": 2.3
     },
     {
       "name": "Google News (JA)",
       "count": 34,
       "errors": 0,
-      "seconds": 1.6
+      "seconds": 1.5
     },
     {
       "name": "루리웹 모형정보",
       "count": 32,
       "errors": 0,
-      "seconds": 4.3
+      "seconds": 4.4
     },
     {
       "name": "디시 디지몬",
       "count": 0,
       "errors": 1,
-      "seconds": 1.6,
+      "seconds": 1.0,
       "last_error": "DC digimon HTTP 403"
     },
     {
       "name": "디시 디지카",
       "count": 0,
       "errors": 1,
-      "seconds": 1.6,
+      "seconds": 1.0,
       "last_error": "DC tcg_digimon HTTP 404"
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 0.9
+      "seconds": 1.2
     },
     {
       "name": "WithTheWill",
@@ -74,9 +74,9 @@
     },
     {
       "name": "Instagram",
-      "count": 63,
+      "count": 61,
       "errors": 0,
-      "seconds": 3.1
+      "seconds": 2.9
     },
     {
       "name": "하비 매체",
@@ -88,37 +88,37 @@
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9
+      "seconds": 1.0
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.5
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 32,
       "errors": 0,
-      "seconds": 2.1
+      "seconds": 2.3
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 24,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.4
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.2
+      "seconds": 1.8
     },
     {
       "name": "루리웹 게임·애니",
       "count": 26,
       "errors": 0,
-      "seconds": 1.7
+      "seconds": 2.4
     },
     {
       "name": "아카라이브",
@@ -134,6 +134,48 @@
     }
   ],
   "feeds": [
+    {
+      "id": "2ce4ee858ec1dc0b1c5507c8bdeb67eb",
+      "title": "[일본뉴스] TV 애니메이션 「디지몬 아오노아카시」·예고편·동영상·영상 (1/1) - 피아 영화",
+      "snippet": "TVアニメ「デジモンアオノアカシ」・予告編・動画・映像（1/1） - ぴあ映画 ぴあエンタメ情報",
+      "source": "ぴあエンタメ情報",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pM0RHYWMtSFRJYl8xY3p2dUFtX3lkWmdURTZEN1Q4U2RPcXZ3QXhyNGpvcHlPdXlqZUk5eC1xTVM4Q2JzQUdVb0xSeFh2ZDNuM2lhMnlXSVZkNnRSRkhFWWFXT2xFc2gzNWFyQkdUbXI?oc=5",
+      "image": null,
+      "timestamp": 1797550708,
+      "created_at": "2026-12-18 08:38",
+      "title_orig": "TVアニメ「デジモンアオノアカシ」・予告編・動画・映像（1/1） - ぴあ映画",
+      "title_ja": "TVアニメ「デジモンアオノアカシ」・予告編・動画・映像（1/1） - ぴあ映画"
+    },
+    {
+      "id": "1d3ff8d2c34797fea1c139408e8fbb86",
+      "title": "[루리웹] 디지몬:월드 베스트 픽스 오프닝 공개",
+      "snippet": "루리웹 애니정보 디지몬 최신 소식입니다.",
+      "source": "루리웹 애니정보",
+      "source_badge": "루리웹",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://bbs.ruliweb.com/family/211/board/300015/read/2446593",
+      "image": null,
+      "timestamp": 1797547260,
+      "created_at": "2026-12-18 07:41"
+    },
+    {
+      "id": "7774f76622a0fb9b2e1c80eceb166ff0",
+      "title": "[해외뉴스] 디지몬 크레스트 아줄 성우진: 이노우에 마리나가 디지몬 역을 맡는다",
+      "snippet": "Digimon Crest Azul Voice Cast: Marina Inoue Plays a Digimon Voice Over Herald",
+      "source": "Voice Over Herald",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY19zLWIyMFpzWHp4V1cyNTVVckU0RmtnZDVUZVM3NGY0RHNXUmNCZ2QzS25fcnpKeklKQ0xab2xMOW1pSF9xYWg2M1hOaV9VdzJoS1NQUG9MTFVjN0NuYkk3LVlTQ3FFM25zdERJclJfdHIxamdMMi1hcUJxRDkwdXh2TXNtS1dVVC16c2d4S0VKcW16cGR2Nm8wanNMMGM?oc=5",
+      "image": null,
+      "timestamp": 1797541200,
+      "created_at": "2026-12-18 06:00",
+      "title_orig": "Digimon Crest Azul Voice Cast: Marina Inoue Plays a Digimon"
+    },
     {
       "id": "b6c4b854fedd1d1924f8e45222684bb2",
       "title": "[공식 상품] 디지털 몬스터 와타나베 켄지 씨 디자인 빈티지 가공 티셔츠 (전 2종)",
@@ -176,20 +218,6 @@
       "image": null,
       "timestamp": 1797469403,
       "created_at": "2026-12-17 10:03"
-    },
-    {
-      "id": "7774f76622a0fb9b2e1c80eceb166ff0",
-      "title": "[해외뉴스] 디지몬 크레스트 아줄 성우진: 이노우에 마리나가 디지몬 역을 맡는다",
-      "snippet": "Digimon Crest Azul Voice Cast: Marina Inoue Plays a Digimon Voice Over Herald",
-      "source": "Voice Over Herald",
-      "source_badge": "해외뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY19zLWIyMFpzWHp4V1cyNTVVckU0RmtnZDVUZVM3NGY0RHNXUmNCZ2QzS25fcnpKeklKQ0xab2xMOW1pSF9xYWg2M1hOaV9VdzJoS1NQUG9MTFVjN0NuYkk3LVlTQ3FFM25zdERJclJfdHIxamdMMi1hcUJxRDkwdXh2TXNtS1dVVC16c2d4S0VKcW16cGR2Nm8wanNMMGM?oc=5",
-      "image": null,
-      "timestamp": 1797465600,
-      "created_at": "2026-12-17 09:00",
-      "title_orig": "Digimon Crest Azul Voice Cast: Marina Inoue Plays a Digimon"
     },
     {
       "id": "4239d405a86fb63c99003f95ca80d613",
@@ -315,6 +343,20 @@
       "created_at": "2026-12-16 20:34",
       "title_orig": "30周年の『デジモン』が初の学園ものへ 『デジモンアオノアカシ』に見る長寿シリーズの入口づくり",
       "title_ja": "30周年の『デジモン』が初の学園ものへ 『デジモンアオノアカシ』に見る長寿シリーズの入口づくり"
+    },
+    {
+      "id": "149aeb288fe2a9395bc8d4201dabeea3",
+      "title": "[해외뉴스] 디지몬 월드: 리로디드 | 발표 트레일러",
+      "snippet": "Digimon World: Reloaded | Announcement Trailer Howl.Link",
+      "source": "Howl.Link",
+      "source_badge": "해외뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9SWEo1TWw3MUFlaXVKazVKMGxxN3R1UzctNElnLXNBNUNwNFdhUHBFeG93VmxPeEJmUk13?oc=5",
+      "image": null,
+      "timestamp": 1797419256,
+      "created_at": "2026-12-16 20:07",
+      "title_orig": "Digimon World: Reloaded | Announcement Trailer"
     },
     {
       "id": "16ae49da709d047fd4fbe240dafa9aca",
@@ -1144,6 +1186,21 @@
       "title_ja": "【写真・画像 9/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送"
     },
     {
+      "id": "e3db3bdc578cde088d4be2828bd7e78a",
+      "title": "[일본뉴스] 디지몬 최신작 「디지몬 아오노아카시」 내년 4월 방송, 무대는 시리즈 최초의 학원 (영상 있음 / 코멘트 있음)",
+      "snippet": "デジモン最新作「デジモンアオノアカシ」来年4月放送、舞台はシリーズ初の学園（動画あり / コメントあり） ナタリー",
+      "source": "ナタリー",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1OcUM0V3NnNnEwU3lhUmlTbWdERmxzUGVzT0lfNmxzQS1lR21rNXdkMFdSRGZNQjdYbGdtRzhZSnhpcXdPVk53QW5oTno?oc=5",
+      "image": null,
+      "timestamp": 1797325200,
+      "created_at": "2026-12-15 18:00",
+      "title_orig": "デジモン最新作「デジモンアオノアカシ」来年4月放送、舞台はシリーズ初の学園（動画あり / コメントあり）",
+      "title_ja": "デジモン最新作「デジモンアオノアカシ」来年4月放送、舞台はシリーズ初の学園（動画あり / コメントあり）"
+    },
+    {
       "id": "21a88d73028c14b5b3b407228019843a",
       "title": "[하비뉴스] 하비 샵] | 디지몬 비트브레이크 T셔츠 마코토 & 카이롭몬 (마린 룩 ver) M (발매완료)",
       "snippet": "Hobby Shop] | DIGIMON BEATBREAK T-shirt Makoto & Chiropmon (Marine Look ver) M(Released) AmiAmi",
@@ -1692,8 +1749,8 @@
     {
       "id": "fad3ec109a87d631732db03f38b85f12",
       "title": "[일본뉴스] 애니메이션 『디지몬 세이버즈』 전 48화 기간 한정 무료 배포. 20주년을 기념한 신규 일러스트, 메인 스태프 인터뷰 공개",
-      "snippet": "アニメ『デジモンセイバーズ』全48話が期間限定で無料配信。20周年を記念した描き下ろしイラスト、メインスタッフインタビュー解禁 ファミ通",
-      "source": "ファミ通",
+      "snippet": "アニメ『デジモンセイバーズ』全48話が期間限定で無料配信。20周年を記念した描き下ろしイラスト、メインスタッフインタビュー解禁 ファミ通.com",
+      "source": "ファミ通.com",
       "source_badge": "일본뉴스",
       "category": "game",
       "category_name": "신작/공식속보",
@@ -3030,6 +3087,19 @@
       "title_orig": "Oujamon (Appli Monsters 3DS)"
     },
     {
+      "id": "127d5aa70fe60b765680a7f88848a6ac",
+      "title": "[인스타] #광고 그래 그리 쉽지는 않겠지, 우리 디지몬을 잊기란… 🥹 어린 시절 우리의 디지털 파트너였던 디지몬이 무신사에서 새로운 모습으로 돌아왔습니다 ✨ 초대 ’디지털 몬스터‘의 감성을 트렌디하게 재해석한 디지몬 오리지널 NEW WAVE 시리즈의 세 번째 물결, NEW W",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "sns",
+      "category_name": "SNS/해외",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DZ0JjZ2VYbWZxckhBWk8zd29JTldtMEN0N0h3OGZtZjQtVk5fVzVLWmNQS3c0emxhRTRRd1ppaWQyOThNanU3Y29keG5adW5JalE?oc=5",
+      "image": null,
+      "timestamp": 1796716800,
+      "created_at": "2026-12-08 17:00"
+    },
+    {
       "id": "72039e5115946e0c6b53ea2af76f2bcb",
       "title": "[인스타] #광고 이거 달면 저도 아구몬 키울 수 있어요?👾 무신사(@musinsa.official) 드롭이 반다이남코코리아(@bandainamcokoreamall)의 ‘디지몬 뉴웨이브 3’를 선발매합니다. 초대 ‘디지털 몬스터’의 감성에 파피몬과 디지타마 등 감각적인 그래픽을 더한 네 가지 디자인으로",
       "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
@@ -3041,19 +3111,6 @@
       "image": null,
       "timestamp": 1796716501,
       "created_at": "2026-12-08 16:55"
-    },
-    {
-      "id": "127d5aa70fe60b765680a7f88848a6ac",
-      "title": "[인스타] #광고 그래 그리 쉽지는 않겠지, 우리 디지몬을 잊기란… 🥹 어린 시절 우리의 디지털 파트너였던 디지몬이 무신사에서 새로운 모습으로 돌아왔습니다 ✨ 초대 ’디지털 몬스터‘의 감성을 트렌디하게 재해석한 디지몬 오리지널 NEW WAVE 시리즈의 세 번째 물결, NEW W",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "sns",
-      "category_name": "SNS/해외",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DZ0JjZ2VYbWZxckhBWk8zd29JTldtMEN0N0h3OGZtZjQtVk5fVzVLWmNQS3c0emxhRTRRd1ppaWQyOThNanU3Y29keG5adW5JalE?oc=5",
-      "image": null,
-      "timestamp": 1796709628,
-      "created_at": "2026-12-08 15:00"
     },
     {
       "id": "73b32b91db94081b068094734feacb4f",
@@ -5510,8 +5567,8 @@
     {
       "id": "a096a0a89669488e489bc21bb3faf438",
       "title": "[일본뉴스] 『다마고치』에서 디지몬을, 『디지몬』에서 다마고치를 육성. 각각 뒤바뀐 30주년 기념 하비 예약 개시",
-      "snippet": "『たまごっち』でデジモンを、『デジモン』でたまごっちを育成。それぞれ入れ替わった30周年記念ホビーが予約開始 ファミ通",
-      "source": "ファミ通",
+      "snippet": "『たまごっち』でデジモンを、『デジモン』でたまごっちを育成。それぞれ入れ替わった30周年記念ホビーが予約開始 ファミ通.com",
+      "source": "ファミ通.com",
       "source_badge": "일본뉴스",
       "category": "general",
       "category_name": "일반/뉴스",
@@ -9209,6 +9266,19 @@
       "created_at": "2026-11-05 17:00",
       "title_orig": "『デジモン』より、究極体オメガモンの2023Ver.が、Precious G.E.M.シリーズで再販！シリーズ最大級の大きさと大迫力のポージングで展開！",
       "title_ja": "『デジモン』より、究極体オメガモンの2023Ver.が、Precious G.E.M.シリーズで再販！シリーズ最大級の大きさと大迫力のポージングで展開！"
+    },
+    {
+      "id": "822024ba755aab9317c1bde74c4a39a4",
+      "title": "[트윗] 【재판】 룩업《디지몬 어드벤처》 완성품 피규어 2종 쉬라몬 https://t.co/C1JPZo1NwN 피요몬 https://t.co/gSV7ROosEM 제작 : 메가하우스 2027년 6월 발매 예정💫 #디지몬어드벤처 #디지몬 #Digimon #쉬라몬 #피요몬 - X",
+      "snippet": "X(트위터) 디지몬 공식/굿즈 속보 트윗입니다.",
+      "source": "X(트위터)",
+      "source_badge": "X(트위터)",
+      "category": "figure",
+      "category_name": "피규어/굿즈",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wb3V0Yy1KSTBGSHhLQ1A0djVSaU9sU1lZSHFUYVEwSVRhNWNodFg0bFh4Rjd6TG1sVUQzMWNFNHFaeTd5em41djBVTy00aDVpMWlNa1dLazhzOFplY0hTRGp6OHYtNy1qbUVTalZkWQ?oc=5",
+      "image": null,
+      "timestamp": 1793865600,
+      "created_at": "2026-11-05 17:00"
     },
     {
       "id": "068f06c70131784142e2cd8254abc625",
