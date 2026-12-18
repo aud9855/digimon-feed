@@ -1,19 +1,19 @@
 {
-  "last_updated": "2026-12-18 15:01:48",
-  "total_count": 1081,
+  "last_updated": "2026-12-18 22:34:27",
+  "total_count": 1085,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.8
+      "seconds": 1.4
     },
     {
       "name": "Google News (EN)",
       "count": 30,
       "errors": 0,
-      "seconds": 1.8
+      "seconds": 1.3
     },
     {
       "name": "Google News (JA)",
@@ -23,29 +23,30 @@
     },
     {
       "name": "루리웹 모형정보",
-      "count": 32,
-      "errors": 0,
-      "seconds": 3.1
+      "count": 0,
+      "errors": 4,
+      "seconds": 128.1,
+      "last_error": "Ruliweb (디지바이스) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017?search_type=subject&search_key=%EB%94%94%EC%A7%80%EB%B0%94%EC%9D%B4%EC%8A%A4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=44"
     },
     {
       "name": "디시 디지몬",
       "count": 0,
       "errors": 1,
-      "seconds": 0.9,
+      "seconds": 0.7,
       "last_error": "DC digimon HTTP 403"
     },
     {
       "name": "디시 디지카",
       "count": 0,
       "errors": 1,
-      "seconds": 0.9,
+      "seconds": 0.7,
       "last_error": "DC tcg_digimon HTTP 404"
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 1.6
+      "seconds": 0.9
     },
     {
       "name": "WithTheWill",
@@ -58,25 +59,25 @@
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 0.3
+      "seconds": 6.7
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.6
+      "seconds": 0.4
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.4
+      "seconds": 0.5
     },
     {
       "name": "Instagram",
-      "count": 64,
+      "count": 66,
       "errors": 0,
-      "seconds": 5.9
+      "seconds": 2.7
     },
     {
       "name": "하비 매체",
@@ -88,54 +89,127 @@
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.8
+      "seconds": 0.7
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 0.9
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 32,
       "errors": 0,
-      "seconds": 2.1
+      "seconds": 1.4
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
-      "count": 16,
-      "errors": 1,
-      "seconds": 3.7,
-      "last_error": "TCG meta (site:digimonmeta.com) crawling failed: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adigimonmeta.com&hl=en-US&gl=US&ceid=US:en"
+      "count": 23,
+      "errors": 0,
+      "seconds": 1.1
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.6
+      "seconds": 1.3
     },
     {
       "name": "루리웹 게임·애니",
-      "count": 25,
-      "errors": 0,
-      "seconds": 10.6
+      "count": 0,
+      "errors": 3,
+      "seconds": 96.1,
+      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015?search_type=subject&search_key=디지몬) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015?search_type=subject&search_key=%EB%94%94%EC%A7%80%EB%AA%AC (Caused by Con"
     },
     {
       "name": "아카라이브",
       "count": 0,
       "errors": 0,
-      "seconds": 0.5
+      "seconds": 0.1
     },
     {
       "name": "네이버 게임",
-      "count": 0,
-      "errors": 1,
-      "seconds": 3.2,
-      "last_error": "Naver Game (site:game.naver.com \"디지몬\") crawling failed: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Agame.naver.com%20%22%EB%94%94%EC%A7%80%EB%AA%AC%22&hl=ko&gl=KR&ceid=KR:ko"
+      "count": 8,
+      "errors": 0,
+      "seconds": 0.5
     }
   ],
   "feeds": [
+    {
+      "id": "96540616d583d23bd0040082e2af576c",
+      "title": "[일본뉴스] 2026년 12월 26일(토)부터 『디지몬 어드벤처 POP-UP SHOP ~DARK COLLECTION~』이 키디랜드 하라주쿠점·오사카 우메다점에서 개최 결정!!",
+      "snippet": "2026年12月26日(土)より『デジモンアドベンチャー POP-UP SHOP ～DARK COLLECTION～』がキデイランド原宿店・大阪梅田店で開催決定！！ AERA DIGITAL",
+      "source": "AERA DIGITAL",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KbHJoWE9OQ1ZkR2ltdXQtRUU3ZGdYbVhaTkt0UlA3dlluVFM0WUtOOFJsS3dzZEVnemRLV1RDZW5VeUg0ZE1SVDk4MEhJYzIz?oc=5",
+      "image": null,
+      "timestamp": 1797596252,
+      "created_at": "2026-12-18 21:17",
+      "title_orig": "2026年12月26日(土)より『デジモンアドベンチャー POP-UP SHOP ～DARK COLLECTION～』がキデイランド原宿店・大阪梅田店で開催決定！！",
+      "title_ja": "2026年12月26日(土)より『デジモンアドベンチャー POP-UP SHOP ～DARK COLLECTION～』がキデイランド原宿店・大阪梅田店で開催決定！！"
+    },
+    {
+      "id": "f39be4d764b94ecb59a850a5f2d60f3a",
+      "title": "[일본뉴스] 디지몬 어드벤처 POP-UP SHOP ~DARK COLLECTION~ | 데블몬과 에테몬이 총출동한 다크한 신규 굿즈",
+      "snippet": "デジモンアドベンチャー POP-UP SHOP 〜DARK COLLECTION〜｜デビモンやエテモンが勢揃いするダークな新グッズ Dtimes",
+      "source": "Dtimes",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5TT091WXR3d3RHMlNKeklyQXB1TnIxWVQ3WW1kQ3JTYnVrRGxWUDc4SjRJS0VwZDh5U2dtWlNfNk9FQXdITlE?oc=5",
+      "image": null,
+      "timestamp": 1797591643,
+      "created_at": "2026-12-18 20:00",
+      "title_orig": "デジモンアドベンチャー POP-UP SHOP 〜DARK COLLECTION〜｜デビモンやエテモンが勢揃いするダークな新グッズ",
+      "title_ja": "デジモンアドベンチャー POP-UP SHOP 〜DARK COLLECTION〜｜デビモンやエテモンが勢揃いするダークな新グッズ"
+    },
+    {
+      "id": "cd805cbd1ad966c5f28eaf0e96b26bff",
+      "title": "[일본뉴스] 익숙한 골목길에 거대하고 낯선 그림자 【디지몬 스토리 타임 스트레인저】 #25",
+      "snippet": "見慣れた路地裏に巨大な見慣れぬ影【デジモンストーリータイムストレンジャー】#25 YouTube",
+      "source": "YouTube",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9sTmFZMjhvVm0tRnhEalgtRVdVcW16MkdGeHRlQlVqWmdTa05XZEVSMFhQZThYTlh4aW14aHVPY2pEQQ?oc=5",
+      "image": null,
+      "timestamp": 1797591633,
+      "created_at": "2026-12-18 20:00",
+      "title_orig": "見慣れた路地裏に巨大な見慣れぬ影【デジモンストーリータイムストレンジャー】#25",
+      "title_ja": "見慣れた路地裏に巨大な見慣れぬ影【デジモンストーリータイムストレンジャー】#25"
+    },
+    {
+      "id": "a4443b52c9c035e8f413145d91b79338",
+      "title": "[일본뉴스] 디지몬 어드벤처 POP-UP SHOP ~DARK COLLECTION~ | 데블몬과 에테몬이 총출동한 다크한 신규 굿즈",
+      "snippet": "デジモンアドベンチャー POP-UP SHOP 〜DARK COLLECTION〜｜デビモンやエテモンが勢揃いするダークな新グッズ ライブドアニュース",
+      "source": "ライブドアニュース",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45eFRtTlFXUVRPd2ozU28xOWJoVDhIRTdBQXdEMGQyYWxRMzJMQTFrUE1hb3lSeUEycGY2N3VJT3ctSkxqN2p5dFRVelZOQ3VoMHBFa3hzLXJZMTU5M0E?oc=5",
+      "image": null,
+      "timestamp": 1797591359,
+      "created_at": "2026-12-18 19:55",
+      "title_orig": "デジモンアドベンチャー POP-UP SHOP 〜DARK COLLECTION〜｜デビモンやエテモンが勢揃いするダークな新グッズ",
+      "title_ja": "デジモンアドベンチャー POP-UP SHOP 〜DARK COLLECTION〜｜デビモンやエテモンが勢揃いするダークな新グッズ"
+    },
+    {
+      "id": "b8afe6da9b9fab7a94efe4298873b527",
+      "title": "[인스타] 또 코믹콘 요청 캐릭터! 루체몬 폴다운 모드 #lucemon #digimon",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "sns",
+      "category_name": "SNS/해외",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5teW4wZldiQ2VJbWxrTEFDWF92ZkdoUEw4SGNDMlI3SVNuaWZyTXhheTB0V0U0eEFSWnUwR2xoS2lNTzNKOW9neTExZ3U1U2VTdmc?oc=5",
+      "image": null,
+      "timestamp": 1797565104,
+      "created_at": "2026-12-18 12:38",
+      "title_orig": "Again a comic con requested character! Chaos Mode Lucemon #lucemon #digimon"
+    },
     {
       "id": "7774f76622a0fb9b2e1c80eceb166ff0",
       "title": "[해외뉴스] 디지몬 크레스트 아줄 성우진: 이노우에 마리나가 디지몬 역을 맡는다",
@@ -223,6 +297,21 @@
       "title_ja": "デジモン図鑑に、新たにスネークモン、ヴァイプモン、アンブロモンを追加！"
     },
     {
+      "id": "c5aa4f4a4fee4acb5522e87ec310c9ea",
+      "title": "[공식] 디지몬 POP-UP 나가노·군마 행사장 개최 결정!",
+      "snippet": "디지몬 공식 사이트 ニュース",
+      "source": "digimon.net",
+      "source_badge": "디지몬웹",
+      "category": "game",
+      "category_name": "일반/뉴스",
+      "link": "https://digimon.net/topic/detail.php?id=2125",
+      "image": null,
+      "timestamp": 1797519600,
+      "created_at": "2026-12-18 00:00",
+      "title_orig": "デジモンPOP-UP長野・群馬会場開催決定！",
+      "title_ja": "デジモンPOP-UP長野・群馬会場開催決定！"
+    },
+    {
       "id": "35347c069fd80b543f904bb57adb9ac8",
       "title": "[디지카] Yellow WarGreymon - Master Rank S1 by 폭주외동렛츠엔이삼공",
       "snippet": "Yellow WarGreymon - Master Rank S1 by 폭주외동렛츠엔이삼공 digimoncard.io",
@@ -234,6 +323,19 @@
       "image": null,
       "timestamp": 1797515915,
       "created_at": "2026-12-17 22:58"
+    },
+    {
+      "id": "4f1cd95d23a3bd90de8dec8834f50e04",
+      "title": "[트윗] 대형 DLC '디지몬 스토리 타임 스트레인저 영웅의 유지' 키 비주얼 공개! 장대한 이야기가 펼쳐질 예감이 드는 비주얼 아트를 공개합니다✨ ◆Illust: Suzuhito Yasuda 대형 DLC '디지몬 스토리 타임 스트레인저 영웅의 유지' 2027년 발매 예정!🎮 다음 소식을 기대해 주세 - X",
+      "snippet": "X(트위터) 디지몬 공식/굿즈 속보 트윗입니다.",
+      "source": "X(트위터)",
+      "source_badge": "X(트위터)",
+      "category": "figure",
+      "category_name": "피규어/굿즈",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lYlpiQXd0cnJheTE3NFMxUFVRNGl1MmtqUWxFbEcxeExNOFhTeVMwdVllLVFFbTExWlFXbFlmaFdEcTd0Yjk3ajdvQTRCMEMtcmQ2ZEpCc1hLdlZaZmJpeWw2QVE?oc=5",
+      "image": null,
+      "timestamp": 1797494970,
+      "created_at": "2026-12-17 17:09"
     },
     {
       "id": "b6c4b854fedd1d1924f8e45222684bb2",
@@ -3006,19 +3108,6 @@
       "title_ja": "グレイモンやピヨモンなどをドットデザインで立体化！『デジモン』のドットフィギュアチャームシリーズ第2弾がガシャポンに登場！"
     },
     {
-      "id": "3b713e6c1fcff26712bed90726f7e7d3",
-      "title": "[인스타] 반다이의 휴대용 육성 게임기 ‘디지몬 오리지널 NEW WAVE’ 시리즈 세 번째 제품이 출시됩니다. 앞서 나온 1·2탄이 대부분 품절된 시리즈로, 이번에는 본체 앞면 전체에 아트워크를 입힌 네 가지 디자인으로 선보이며, 디지볼루션 가부몬과 그래피티 가부몬, 픽셀 디지에",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mUXJ3WlBvNVZoMUVJa3ZJdzZ3dTNScUlaazNid1FhUDJjdUJJV3NFMmxVekRMV0lZbHpnYUtzWW9ST1JWZ1J5X1NsUmp6ZDRmaFE?oc=5",
-      "image": null,
-      "timestamp": 1796806603,
-      "created_at": "2026-12-09 17:56"
-    },
-    {
       "id": "9bf6955073c4e35d0c6b94dbae488599",
       "title": "[일본뉴스] 「디지몬 테이머즈」 레나몬＆마키노 루키의 늠름한 자태가 피규어로! 카드 슬래시 장면도 재현할 수 있는 2체 세트가 재판(인사이드)",
       "snippet": "「デジモンテイマーズ」レナモン＆牧野留姫の凛々しい立ち姿がフィギュアに！カードスラッシュのシーンも再現できる2体セットが再販（インサイド） Yahoo!ニュース",
@@ -3032,6 +3121,19 @@
       "created_at": "2026-12-09 17:50",
       "title_orig": "「デジモンテイマーズ」レナモン＆牧野留姫の凛々しい立ち姿がフィギュアに！カードスラッシュのシーンも再現できる2体セットが再販（インサイド）",
       "title_ja": "「デジモンテイマーズ」レナモン＆牧野留姫の凛々しい立ち姿がフィギュアに！カードスラッシュのシーンも再現できる2体セットが再販（インサイド）"
+    },
+    {
+      "id": "3b713e6c1fcff26712bed90726f7e7d3",
+      "title": "[인스타] 반다이의 휴대용 육성 게임기 ‘디지몬 오리지널 NEW WAVE’ 시리즈 세 번째 제품이 출시됩니다. 앞서 나온 1·2탄이 대부분 품절된 시리즈로, 이번에는 본체 앞면 전체에 아트워크를 입힌 네 가지 디자인으로 선보이며, 디지볼루션 가부몬과 그래피티 가부몬, 픽셀 디지에",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "figure",
+      "category_name": "피규어/굿즈",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mUXJ3WlBvNVZoMUVJa3ZJdzZ3dTNScUlaazNid1FhUDJjdUJJV3NFMmxVekRMV0lZbHpnYUtzWW9ST1JWZ1J5X1NsUmp6ZDRmaFE?oc=5",
+      "image": null,
+      "timestamp": 1796803200,
+      "created_at": "2026-12-09 17:00"
     },
     {
       "id": "18cb8fda96ba222a488da21139c7d2ac",
@@ -5613,8 +5715,8 @@
     {
       "id": "a096a0a89669488e489bc21bb3faf438",
       "title": "[일본뉴스] 『다마고치』에서 디지몬을, 『디지몬』에서 다마고치를 육성. 각각 뒤바뀐 30주년 기념 하비 예약 개시",
-      "snippet": "『たまごっち』でデジモンを、『デジモン』でたまごっちを育成。それぞれ入れ替わった30周年記念ホビーが予約開始 ファミ通.com",
-      "source": "ファミ通.com",
+      "snippet": "『たまごっち』でデジモンを、『デジモン』でたまごっちを育成。それぞれ入れ替わった30周年記念ホビーが予約開始 ファミ通",
+      "source": "ファミ通",
       "source_badge": "일본뉴스",
       "category": "general",
       "category_name": "일반/뉴스",
@@ -15307,51 +15409,6 @@
       "created_at": "2026-09-20 00:00",
       "title_orig": "デジモン図鑑に、新たにノスフェラモン、アルティオモン を追加！",
       "title_ja": "デジモン図鑑に、新たにノスフェラモン、アルティオモン を追加！"
-    },
-    {
-      "id": "d4a2cc78cf4687414bdd64becd84482a",
-      "title": "[하비뉴스] 프라모델 키트 「디지몬 개더링」 제1탄! 『디지몬 어드벤처』와 『디지몬 비트브레이크』에서 블라인드 박스 사양으로 총 7종 라인업!!",
-      "snippet": "プラキット「デジモンギャザリング」第1弾！『デジモンアドベンチャー』と『デジモンビートブレイク』からクローズドボックス仕様で全7種がラインナップ!! 電撃ホビーウェブ",
-      "source": "전격하비",
-      "source_badge": "하비뉴스",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpdks2WGhaRGt1Qkw3cEFyYzdHcUhfcGNPUS1KYkFNd3pWRWgzMEt3bTJHeDBWVnRBR0k4NWsySmRianJJSHpCSVZOQ1BybVdS?oc=5",
-      "image": null,
-      "timestamp": 1789801200,
-      "created_at": "2026-09-19 16:00",
-      "title_orig": "プラキット「デジモンギャザリング」第1弾！『デジモンアドベンチャー』と『デジモンビートブレイク』からクローズドボックス仕様で全7種がラインナップ!!",
-      "title_ja": "プラキット「デジモンギャザリング」第1弾！『デジモンアドベンチャー』と『デジモンビートブレイク』からクローズドボックス仕様で全7種がラインナップ!!"
-    },
-    {
-      "id": "d8412af5fc64640f73729cedc08444d6",
-      "title": "[하비뉴스] 『디지몬 프론티어』에서 매력이 증폭된 “Amplified” 프라모델 시리즈에 「매그너가루몬」 등장! 별매인 「카이젤그레이몬」과 합체하여 「스사노오몬」 강림!!",
-      "snippet": "『デジモンフロンティア』より、魅力が増幅された“Amplified”プラモデルシリーズに「マグナガルルモン」が登場！別売りの「カイゼルグレイモン」と合体して「スサノオモン」降臨!! 電撃ホビーウェブ",
-      "source": "전격하비",
-      "source_badge": "하비뉴스",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkbnJxUnRISF9LRHhEXzBvYzA3eU9zaHJyU2NwWHJ5eC1ZT2dvbVdTME5VcDY2SENJbFFla0pUUkFkdThfc2dfUXBKaUxQQkdl?oc=5",
-      "image": null,
-      "timestamp": 1789801200,
-      "created_at": "2026-09-19 16:00",
-      "title_orig": "『デジモンフロンティア』より、魅力が増幅された“Amplified”プラモデルシリーズに「マグナガルルモン」が登場！別売りの「カイゼルグレイモン」と合体して「スサノオモン」降臨!!",
-      "title_ja": "『デジモンフロンティア』より、魅力が増幅された“Amplified”プラモデルシリーズに「マグナガルルモン」が登場！別売りの「カイゼルグレイモン」と合体して「スサノオモン」降臨!!"
-    },
-    {
-      "id": "9a3fcb2b2a304762337e930718bb7fe7",
-      "title": "[하비뉴스] TV 애니메이션 『디지몬 프론티어』의 프라모델 「Figure-rise Standard Amplified 매그너가루몬」 오늘 발매!",
-      "snippet": "TVアニメ『デジモンフロンティア』よりプラモデル「Figure-rise Standard Amplified マグナガルルモン」本日発売！ hobby Watch",
-      "source": "하비워치",
-      "source_badge": "하비뉴스",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XNGJPWVhZQk93b29YRnhibkhkb240WXFtZml0QS1yRnV2cXY3YWxNWTlPbVdobWloRlZUTXJnU1E5S2ZNdzh3N0t1WWxuUDFBU2pRaUxnQVAtMnB0b1ZXdVFEbzJHUGc?oc=5",
-      "image": null,
-      "timestamp": 1789801200,
-      "created_at": "2026-09-19 16:00",
-      "title_orig": "TVアニメ『デジモンフロンティア』よりプラモデル「Figure-rise Standard Amplified マグナガルルモン」本日発売！",
-      "title_ja": "TVアニメ『デジモンフロンティア』よりプラモデル「Figure-rise Standard Amplified マグナガルルモン」本日発売！"
     },
     {
       "id": "93cfb36216af4fc9dd9fc863dc0b10d3",
