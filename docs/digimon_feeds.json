@@ -1,77 +1,77 @@
 {
-  "last_updated": "2026-12-18 22:34:27",
-  "total_count": 1085,
+  "last_updated": "2026-12-19 03:30:51",
+  "total_count": 1086,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 1.8
     },
     {
       "name": "Google News (EN)",
       "count": 30,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.4
     },
     {
       "name": "Google News (JA)",
       "count": 34,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 1.5
     },
     {
       "name": "루리웹 모형정보",
-      "count": 0,
-      "errors": 4,
-      "seconds": 128.1,
-      "last_error": "Ruliweb (디지바이스) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017?search_type=subject&search_key=%EB%94%94%EC%A7%80%EB%B0%94%EC%9D%B4%EC%8A%A4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=44"
+      "count": 32,
+      "errors": 0,
+      "seconds": 1.9
     },
     {
       "name": "디시 디지몬",
       "count": 0,
       "errors": 1,
-      "seconds": 0.7,
+      "seconds": 0.8,
       "last_error": "DC digimon HTTP 403"
     },
     {
       "name": "디시 디지카",
       "count": 0,
       "errors": 1,
-      "seconds": 0.7,
+      "seconds": 0.8,
       "last_error": "DC tcg_digimon HTTP 404"
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 0.9
+      "seconds": 1.1
     },
     {
       "name": "WithTheWill",
       "count": 0,
       "errors": 1,
-      "seconds": 0.1,
+      "seconds": 0.2,
       "last_error": "WithTheWill crawling failed: 403 Client Error: Forbidden for url: https://withthewill.net/forums/announcements-and-news.10/index.rss"
     },
     {
       "name": "Wikimon 신규 문서",
-      "count": 15,
-      "errors": 0,
-      "seconds": 6.7
+      "count": 0,
+      "errors": 1,
+      "seconds": 20.1,
+      "last_error": "Wikimon API crawling failed: HTTPSConnectionPool(host='wikimon.net', port=443): Max retries exceeded with url: /api.php?action=query&list=recentchanges&rctype=new&rcnamespace=0&rclimit=15&format=json (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='wikimon.net', port=443): Read timed out. (rea"
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.4
+      "seconds": 0.5
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.5
+      "seconds": 0.4
     },
     {
       "name": "Instagram",
@@ -89,25 +89,25 @@
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.7
+      "seconds": 0.8
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9
+      "seconds": 1.3
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 32,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 2.4
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
-      "count": 23,
+      "count": 22,
       "errors": 0,
-      "seconds": 1.1
+      "seconds": 1.2
     },
     {
       "name": "피규어 샵",
@@ -117,16 +117,15 @@
     },
     {
       "name": "루리웹 게임·애니",
-      "count": 0,
-      "errors": 3,
-      "seconds": 96.1,
-      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015?search_type=subject&search_key=디지몬) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015?search_type=subject&search_key=%EB%94%94%EC%A7%80%EB%AA%AC (Caused by Con"
+      "count": 26,
+      "errors": 0,
+      "seconds": 1.4
     },
     {
       "name": "아카라이브",
       "count": 0,
       "errors": 0,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "네이버 게임",
@@ -136,21 +135,6 @@
     }
   ],
   "feeds": [
-    {
-      "id": "96540616d583d23bd0040082e2af576c",
-      "title": "[일본뉴스] 2026년 12월 26일(토)부터 『디지몬 어드벤처 POP-UP SHOP ~DARK COLLECTION~』이 키디랜드 하라주쿠점·오사카 우메다점에서 개최 결정!!",
-      "snippet": "2026年12月26日(土)より『デジモンアドベンチャー POP-UP SHOP ～DARK COLLECTION～』がキデイランド原宿店・大阪梅田店で開催決定！！ AERA DIGITAL",
-      "source": "AERA DIGITAL",
-      "source_badge": "일본뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KbHJoWE9OQ1ZkR2ltdXQtRUU3ZGdYbVhaTkt0UlA3dlluVFM0WUtOOFJsS3dzZEVnemRLV1RDZW5VeUg0ZE1SVDk4MEhJYzIz?oc=5",
-      "image": null,
-      "timestamp": 1797596252,
-      "created_at": "2026-12-18 21:17",
-      "title_orig": "2026年12月26日(土)より『デジモンアドベンチャー POP-UP SHOP ～DARK COLLECTION～』がキデイランド原宿店・大阪梅田店で開催決定！！",
-      "title_ja": "2026年12月26日(土)より『デジモンアドベンチャー POP-UP SHOP ～DARK COLLECTION～』がキデイランド原宿店・大阪梅田店で開催決定！！"
-    },
     {
       "id": "f39be4d764b94ecb59a850a5f2d60f3a",
       "title": "[일본뉴스] 디지몬 어드벤처 POP-UP SHOP ~DARK COLLECTION~ | 데블몬과 에테몬이 총출동한 다크한 신규 굿즈",
@@ -195,6 +179,21 @@
       "created_at": "2026-12-18 19:55",
       "title_orig": "デジモンアドベンチャー POP-UP SHOP 〜DARK COLLECTION〜｜デビモンやエテモンが勢揃いするダークな新グッズ",
       "title_ja": "デジモンアドベンチャー POP-UP SHOP 〜DARK COLLECTION〜｜デビモンやエテモンが勢揃いするダークな新グッズ"
+    },
+    {
+      "id": "ccd009f84fd8a743d26fc58de064e252",
+      "title": "[일본뉴스] 2026년 12월 26일(토)부터 『디지몬 어드벤처 POP-UP SHOP ~DARK COLLECTION~』이 키디랜드 하라주쿠점·오사카 우메다점에서 개최 결정!!",
+      "snippet": "2026年12月26日(土)より『デジモンアドベンチャー POP-UP SHOP ～DARK COLLECTION～』がキデイランド原宿店・大阪梅田店で開催決定！！ AERA DIGITAL",
+      "source": "AERA DIGITAL",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03M0ZuZ2ZwdU5ieUh5ZmlqTkx6bktGZ1JmOWVuS2hQQ2I1SlFidjA3NHl0ZUYzYzZfUXVOeDlaYXlQbzFrR2lxa1hHZEJjeVdmeEQwY1VDLURLUQ?oc=5",
+      "image": null,
+      "timestamp": 1797580860,
+      "created_at": "2026-12-18 17:01",
+      "title_orig": "2026年12月26日(土)より『デジモンアドベンチャー POP-UP SHOP ～DARK COLLECTION～』がキデイランド原宿店・大阪梅田店で開催決定！！",
+      "title_ja": "2026年12月26日(土)より『デジモンアドベンチャー POP-UP SHOP ～DARK COLLECTION～』がキデイランド原宿店・大阪梅田店で開催決定！！"
     },
     {
       "id": "b8afe6da9b9fab7a94efe4298873b527",
@@ -278,8 +277,8 @@
       "category_name": "게임/공식애니",
       "link": "https://bbs.ruliweb.com/family/211/board/300015/read/2446593",
       "image": null,
-      "timestamp": 1797547260,
-      "created_at": "2026-12-18 07:41"
+      "timestamp": 1797519600,
+      "created_at": "2026-12-18 00:00"
     },
     {
       "id": "0c2c91a75adf85b43a637c402f3d5c22",
@@ -310,6 +309,19 @@
       "created_at": "2026-12-18 00:00",
       "title_orig": "デジモンPOP-UP長野・群馬会場開催決定！",
       "title_ja": "デジモンPOP-UP長野・群馬会場開催決定！"
+    },
+    {
+      "id": "594eeff30661c37fe116221ff4d3f475",
+      "title": "[루리웹] 디지몬 스토리 타임 스트레인저 - 영웅의 유지 디지몬 소개. 라라몬",
+      "snippet": "루리웹 콘솔뉴스 디지몬 최신 소식입니다.",
+      "source": "루리웹 콘솔뉴스",
+      "source_badge": "루리웹",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://bbs.ruliweb.com/news/board/1001/read/2368778",
+      "image": null,
+      "timestamp": 1797519600,
+      "created_at": "2026-12-18 00:00"
     },
     {
       "id": "35347c069fd80b543f904bb57adb9ac8",
@@ -5343,6 +5355,19 @@
       "timestamp": 1795507200,
       "created_at": "2026-11-24 17:00",
       "title_orig": "Digimon and Tamagotchi Swap Worlds for a Special 30th Anniversary Celebration Set"
+    },
+    {
+      "id": "06a2983b8b7774ed153558ace85eb323",
+      "title": "[Ent+] 디지몬 시리즈 한자리에, '디지몬 어드벤처: 함께하는 운명展' 개최된다",
+      "snippet": "[Ent+] 디지몬 시리즈 한자리에, '디지몬 어드벤처: 함께하는 운명展' 개최된다 인벤",
+      "source": "인벤",
+      "source_badge": "뉴스",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Ic1BTd0czNHlvdjF2WXZrcTAxajJHWnItSEo3eW9RbThJcG5OQ3VMUGlVMm9KV1dWVkNPcVZKOElsQ01JUnVnX1E0ODJQVXZmZWFiQlhqaTl6VGJmaXc?oc=5",
+      "image": null,
+      "timestamp": 1795507200,
+      "created_at": "2026-11-24 17:00"
     },
     {
       "id": "d1c101273db39db57b04635e951854ed",
@@ -15394,21 +15419,6 @@
       "image": null,
       "timestamp": 1789966440,
       "created_at": "2026-09-21 13:54"
-    },
-    {
-      "id": "a091b3c89af8cc9175d5e72eb98c2a09",
-      "title": "[공식] 디지몬 도감에 새로 노스페라몬, 아르티오몬 추가!",
-      "snippet": "디지몬 공식 사이트 ニュース",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "game",
-      "category_name": "일반/뉴스",
-      "link": "https://digimon.net/topic/detail.php?id=2069",
-      "image": null,
-      "timestamp": 1789830000,
-      "created_at": "2026-09-20 00:00",
-      "title_orig": "デジモン図鑑に、新たにノスフェラモン、アルティオモン を追加！",
-      "title_ja": "デジモン図鑑に、新たにノスフェラモン、アルティオモン を追加！"
     },
     {
       "id": "93cfb36216af4fc9dd9fc863dc0b10d3",
