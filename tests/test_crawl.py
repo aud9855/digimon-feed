@@ -40,6 +40,58 @@ class ClassifyTest(unittest.TestCase):
     def test_new_project_trigger(self):
         self.assertEqual(crawl.classify_category("디지몬 신작 애니 제작 결정"), ("game", "신작/공식속보"))
 
+    def test_keywords(self):
+        # (제목, 출처 뱃지, 기대 분류) — 해외 뉴스는 번역된 한국어 제목으로도 분류
+        cases = [
+            ("「디지몬 어드벤처」 메지루시 액세서리 제3탄", "일본뉴스", "figure"),
+            ("디지몬 도트 피규어 참 제2탄", "일본뉴스", "figure"),
+            ("デジモン ぬいぐるみ 登場", "일본뉴스", "figure"),
+            ("디지몬과 다마고치 30주년 기념 세트 2차 예약", "일본뉴스", "figure"),
+            ("디지몬 교통카드 출시", "인스타그램", "figure"),
+            ("디지몬 알리시온 사전 등록 개시", "해외뉴스", "card"),
+            ("그레이프 메모리 부스트!! [LM-038](스타트 덱)", "해외뉴스", "card"),
+            ("디지몬 스토리 타임 스트레인저 DLC 트레일러 공개", "해외뉴스", "game"),
+            ("TV 애니메이션 디지몬 아오노아카시 방송 시작", "일본뉴스", "game"),
+            ("【デジモンUP】ヴァンデモンの評価と性能", "일본뉴스", "game"),
+            ("디지바이스 사용법 공략", "뉴스", "game"),
+            ("디지몬 슈퍼럼블 신규 지역 추가", "뉴스", "game"),
+            ("Digimon anime episode 12 review", "해외뉴스", "game"),
+            ("디지몬 스토리 발매일 확정", "뉴스", "game"),   # '발매'만으로 굿즈가 되지 않음
+            ("디지몬 카드 게임 신규 부스터 예약", "디지카", "card"),
+            ("Snow Man 사쿠마 다이스케 캐리커처", "일본뉴스", "general"),
+            # 검토에서 찾은 것
+            ("디지몬 어드벤처 아구몬 소프비 예약 개시", "일본뉴스", "figure"),       # 작품 이름보다 예약이 먼저
+            ("「デジモン」新作一番くじ登場", "일본뉴스", "figure"),                # 신작 + 굿즈
+            ("デジモンアドベンチャー POP UP SHOP in 東京", "일본뉴스", "figure"),
+            ("포켓몬: 와일드 카드 열기 속 2027년 디지몬 애니메이션", "해외뉴스", "game"),
+            ("덱스도르가몬 등장", "뉴스", "general"),
+            ("디지몬 알리시온 라이브 방송 일정", "해외뉴스", "card"),
+            ("디지몬 프론티어 에피소드 재방송", "일본뉴스", "game"),
+            ("デジモンアドベンチャー Blu-ray BOX 発売", "일본뉴스", "game"),
+        ]
+        for title, badge, want in cases:
+            self.assertEqual(crawl.classify_category(title, "general", badge)[0], want, title)
+
+    def test_reclassify_uses_translated_title(self):
+        item = {"title": "[일본뉴스] TV 애니메이션 「디지몬 세이버즈」 방영 20주년",
+                "title_orig": "TVアニメ「デジモンセイバーズ」放送20周年", "source": "x", "source_badge": "일본뉴스",
+                "category": "general"}
+        crawl.reclassify(item)
+        self.assertEqual(item["category"], "game")
+        # 낱말이 없으면 뉴스는 지난 분류가 아니라 '일반'으로 (옛 규칙의 오분류가 남지 않게)
+        item = {"title": "[일본뉴스] 사쿠마 캐리커처", "source_badge": "일본뉴스", "category": "figure"}
+        crawl.reclassify(item)
+        self.assertEqual(item["category"], "general")
+
+    def test_reclassify_keeps_fixed_and_official_default(self):
+        fixed = {"title": "디지몬 게임 소식", "source": "AmiAmi", "source_badge": "하비뉴스", "category": "figure"}
+        crawl.reclassify(fixed)
+        self.assertEqual(fixed["category"], "figure")
+        official = {"title": "[공식] 디지몬 도감에 새로 추가", "source": "digimon.net", "source_badge": "디지몬웹",
+                    "category": "general"}
+        crawl.reclassify(official)
+        self.assertEqual(official["category"], "game")   # 공식 글의 기본 분류는 '게임'
+
 
 class SpamTest(unittest.TestCase):
     def test_gambling(self):

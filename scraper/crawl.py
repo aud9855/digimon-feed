@@ -385,6 +385,9 @@ def has_kw(text: str, kws) -> bool:
 
 # 카드 세트 코드 (BT18, EX-07 …) — 'bt'/'ex' 를 부분 문자열로 찾으면 'next'·'debt' 등이 걸림
 SET_CODE_RE = re.compile(r"(?<![a-z0-9])(bt|ex)-?\d{1,2}(?!\d)")
+# '카드'가 다른 낱말 안에 든 것: 와일드 카드, 교통카드·이즐카드(굿즈), '덱'으로 시작하는 디지몬 이름
+CARD_WORD_RE = re.compile(r"(?<!와일드 )(?<!와일드)(?<!교통)(?<!이즐)카드")
+DECK_RE = re.compile(r"덱(?![스시])")
 
 # 신작/속보 무누락 휴리스틱 트리거 (New Project Zero-Miss Triggers)
 NEW_PROJECT_TRIGGERS = kw_list(
@@ -397,29 +400,58 @@ NEW_PROJECT_TRIGGERS = kw_list(
     # 일본어
     "新作", "新プロジェクト", "新シリーズ", "制作決定", "発表", "解禁", "アニメ化", "ゲーム化", "25周年"
 )
-NEW_CARD_KWS = kw_list("카드", "tcg", "digimontcg", "디지카", "부스터", "덱")
-NEW_GOODS_KWS = kw_list("피규어", "프라모델", "쿠지", "완구", "디지바이스", "굿즈")
+NEW_CARD_KWS = kw_list(CARD_WORD_RE, "tcg", "digimontcg", "디지카", "부스터", DECK_RE, "알리시온", "alysion", "리버레이터", "liberator")
+NEW_GOODS_KWS = kw_list("피규어", "프라모델", "쿠지", "완구", "디지바이스", "굿즈", "팝업", "다마고치",
+                        "フィギュア", "グッズ", "一番くじ", "たまごっち", "ポップアップ", "pop-up", "pop up",
+                        "figure", "tamagotchi", "merch")
 SNS_KWS = kw_list(
     "butter-fly", "butterfly", "brave heart", "커버", "cover", "tula",
-    "노래", "ost", "음악", "라이브", "불러보았다", "mr", "target", "an endless tale"
+    "노래", "ost", "음악", re.compile(r"(?<!드)라이브(?! 방송)"), "불러보았다",   # '앱드라이브'·'라이브 방송'은 빼고 "mr", "target", "an endless tale"
 )
 YOUTUBE_OFFICIAL_KWS = kw_list("공식", "pv", "트레일러", "발매", "신작")
-FIGURE_KWS = kw_list(
-    "피규어", "프라모델", "굿즈", "쿠지", "이치방쿠지", "반다이", "figurerise",
-    "shf", "스탠다드", "예약", "발매", "디지바이스", "완구", "아크릴", "인형",
-    "가챠", "캡슐", "스피릿", "프론티어", "아머체", "d-arts", "g.e.m", "gem",
-    "프레임", "스탠드", "펜들럼", "바이탈 브레스", "vital bracelet", "バイタルブレス", "컬러", "디지몬 컬러"
+# 게임 공략·평가 글. '디지바이스 사용법'·'캠프 워즈 코인 획득 방법' 같은 글이 굿즈·카드로 가지 않게 먼저 봄
+GUIDE_KWS = kw_list(
+    "공략", "사용법", "획득 방법", "올리는 법", "디지몬 up", "デジモンup", "평가와 성능", "뽑아야", "리세마라", "티어표", "실황",
+    "攻略", "評価と性能", "引くべき", "walkthrough", "tier list", "beginner's guide", "start guide",
 )
+FIGURE_KWS = kw_list(
+    "피규어", "프라모델", "굿즈", "쿠지", "이치방쿠지", "제일복권", "figurerise", "팝업", "pop-up", "pop up", "ポップアップ",
+    "소프비", "ソフビ", "룩업", "게임기", "모자", "메가하우스", "メガハウス",
+    "shf", "스탠다드", "디지바이스", "완구", "아크릴", "인형", "봉제",
+    "가챠", "가샤폰", "캡슐", "아머체", "d-arts", "g.e.m", "gem",
+    "프레임", "스탠드", "펜들럼", "바이탈 브레스", "vital bracelet", "バイタルブレス", "디지몬 컬러", "몬스터 color", "monster color", "モンスターcolor",
+    "액세서리", "키홀더", "키링", "교통카드", "티셔츠", "셔츠", "シャツ", "t-shirt", "의류", "다마고치", "기념 상품", "콜라보 상품",
+    "フィギュア", "グッズ", "プラモ", "ガシャポン", "ガチャ", "一番くじ", "ぬいぐるみ", "デジヴァイス", "たまごっち",
+    "figure", "figuarts", "plush", "merch", "statue", "digivice", "tamagotchi", "apparel",
+)
+# 예약은 대부분 굿즈 → 카드가 아니면 작품 이름(어드벤처·테이머즈)보다 먼저 굿즈로
+FIGURE_PREORDER_KWS = kw_list("예약", "予約", "pre-order", "preorder")
+# 굿즈 말고도 쓰는 말(게임 '발매') → 카드·게임이 아닐 때만 굿즈로
+FIGURE_WEAK_KWS = kw_list("반다이", "발매", "発売")
 CARD_KWS = kw_list(
-    "디지카", "tcg", "digimontcg", "카드", "부스터", "패러렐", "시크릿", "덱리", "덱 리스트",
+    "디지카", "tcg", "digimontcg", CARD_WORD_RE, "부스터", "패러렐", "시크릿", "덱리", "덱 리스트",
     "스타터", "챔피언십", "에이스", "디지몬카드", "시크릿 크라이시스", SET_CODE_RE,
-    "리베레이터", "liberator"
+    "리베레이터", "liberator", "알리시온", "alysion", DECK_RE, "start deck",
+    "デジカ", "カードゲーム", "アリシオン", "card game",
 )
 GAME_KWS = kw_list(
     "사이버 슬루스", "서바이브", "신작 게임", "스팀", "극장판", "애니메이션",
     "더빙", "방영", "닌텐도", "플레이스테이션", "공식 pv", "티저 pv", "시커즈", "seekers",
-    "고스트 게임", "어드벤처", "테이머즈", "세이버즈", "크로스워즈", "어플몬", "비트브레이크"
+    "고스트 게임", "어드벤처", "테이머즈", "세이버즈", "크로스워즈", "어플몬", "비트브레이크",
+    # 게임
+    "게임", "타임 스트레인저", "디지몬 스토리", "디지몬 월드", "마스터즈", "dlc", "트레일러",
+    "사전 등록", "스위치", "업데이트", "이벤트 퀘스트", "슈퍼럼블", "앱몬", "어플리몬", "어플리 몬스터즈", "앱 몬스터즈",
+    "blu-ray", "프론티어",
+    # 애니·방송
+    "애니", "방송", "tv", "에피소드", "성우", "声優", "voice cast", "크레스트 아줄", "crest azul", "아오노아카", "베스트 어드벤처", "라스트 에볼루션", "극장",
+    # 일본어·영어 (번역이 아직 없을 때)
+    "ゲーム", "タイムストレンジャー", "デジモンストーリー", "アニメ", "放送", "配信", "劇場",
+    "アドベンチャー", "テイマーズ", "アプリモンスターズ", "フロンティア", "appmon",
+    "game", "anime", "episode", "trailer", "time stranger", "steam", "switch",
 )
+# 분류할 때 기본값으로 쓸 출처별 분류. 여기 없고 뉴스도 아니면 지금 분류를 그대로 둠
+BADGE_DEFAULT_CATEGORY = {"뉴스": "general", "해외뉴스": "general", "일본뉴스": "general",
+                          "디지몬웹": "game", "공식/글로벌": "game"}
 
 
 def classify_category(title: str, default_cat: str = "general", source_badge: str = "") -> tuple:
@@ -437,19 +469,31 @@ def classify_category(title: str, default_cat: str = "general", source_badge: st
     if has_kw(title_lower, SNS_KWS) or (source_badge == "유튜브" and not has_kw(title_lower, YOUTUBE_OFFICIAL_KWS)):
         return "sns", "SNS/영상"
 
-    # [2순위] 피규어 / 굿즈 / 쿠지(이치방쿠지) / 완구(디지바이스, 펜들럼) / 프론티어 25주년
+    # [2순위] 게임 공략·평가 (굿즈·카드 낱말이 섞여 있어도)
+    if has_kw(title_lower, GUIDE_KWS):
+        return "game", "게임/공식애니"
+
+    # [3순위] 피규어 / 굿즈 / 쿠지(이치방쿠지) / 완구(디지바이스, 펜들럼) / 프론티어 25주년
     if has_kw(title_lower, FIGURE_KWS):
         return "figure", "피규어/굿즈"
 
-    # [3순위] 카드게임 (TCG / 디지카 / 리베레이터 연계)
+    # [4순위] 카드게임 (TCG / 디지카 / 리베레이터 연계)
     if has_kw(title_lower, CARD_KWS):
         return "card", "카드게임(TCG)"
 
-    # [4순위] 정식 게임 / 공식 극장판/애니 / 웹코믹/소설
+    # [5순위] 예약 개시 소식은 작품 이름이 들어 있어도 굿즈
+    if has_kw(title_lower, FIGURE_PREORDER_KWS):
+        return "figure", "피규어/굿즈"
+
+    # [6순위] 정식 게임 / 공식 극장판/애니 / 웹코믹/소설
     if has_kw(title_lower, GAME_KWS):
         return "game", "게임/공식애니"
 
-    # [5순위] 소스 기반 매핑
+    # [7순위] 발매·반다이만 있는 글은 굿즈 (게임·카드 발매는 위에서 걸림)
+    if has_kw(title_lower, FIGURE_WEAK_KWS):
+        return "figure", "피규어/굿즈"
+
+    # [8순위] 소스 기반 매핑
     if source_badge in ["X(트위터)", "유튜브", "인스타그램"]:
         return "sns", "SNS/해외"
     if source_badge in ["디시", "아카라이브"]:
@@ -493,6 +537,25 @@ FIXED_CATEGORY_SOURCES = {
 
 def category_is_fixed(item: dict) -> bool:
     return item.get("source") in FIXED_CATEGORY_SOURCES or (item.get("title") or "").startswith("[공식 상품]")
+
+
+def reclassify(item: dict) -> None:
+    """원래 제목과 번역된 한국어 제목을 함께 보고 분류를 다시 정함 (수집 때 고정한 분류는 그대로).
+    낱말 목록이 대부분 한국어라 일본어·영어 원제만 보면 해외 뉴스 대부분이 '일반'이 됨"""
+    if category_is_fixed(item):
+        return
+    shown = split_prefix(item.get("title", ""))[1]
+    orig = item.get("title_orig") or ""
+    text = shown if not orig or orig == shown else f"{orig} {shown}"
+    badge = item.get("source_badge", "")
+    default = BADGE_DEFAULT_CATEGORY.get(badge) or item.get("category") or "general"
+    item["category"], item["category_name"] = classify_category(text, default, badge)
+
+
+def reclassify_feeds(items) -> None:
+    """번역 뒤에 한 번 더 — 새 글은 번역 전에 원제로만 분류됐으므로"""
+    for item in items:
+        reclassify(item)
 
 
 # ---------------------------------------------------------------------------
@@ -1324,11 +1387,8 @@ def normalize_existing(item: dict):
             item.update(release_fields(release))
         item["snippet"] = head + sep + ko_price(price)
 
-    # 카테고리 최신 규칙에 따라 재분류 — 출처 접두사를 뗀 원래 제목으로, 수집 때 고정한 카테고리는 유지
-    if not category_is_fixed(item):
-        orig_title = item.get("title_orig") or split_prefix(item.get("title", ""))[1]
-        item["category"], item["category_name"] = classify_category(
-            orig_title, item.get("category") or "general", item.get("source_badge", ""))
+    # 카테고리 최신 규칙에 따라 재분류 — 원제와 번역 제목을 함께, 수집 때 고정한 카테고리는 유지
+    reclassify(item)
 
     item.pop("keep_first_seen", None)
     return item
@@ -1561,6 +1621,7 @@ def main():
     filtered_feeds = merge_feeds(existing_items, all_new_items)
 
     translate_feed_titles(filtered_feeds)
+    reclassify_feeds(filtered_feeds)  # 새 글은 번역 전에 원제로만 분류됐으므로 번역 뒤에 한 번 더
     try:
         group_feeds(filtered_feeds)  # 번역된 제목끼리 견주므로 번역 뒤에
     except Exception as e:  # 묶기는 보기 좋게 하는 일이라, 실패해도 수집한 글은 저장

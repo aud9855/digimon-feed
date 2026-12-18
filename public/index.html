@@ -193,17 +193,17 @@
 
       <!-- Filter Bar: Site/Platform Chips (Intuitive Site Filters) -->
       <div class="flex items-center gap-1.5 overflow-x-auto pb-1 no-scrollbar text-xs font-bold">
-        <button onclick="setCategory('all')" class="cat-chip touch-press px-3.5 py-2 rounded-xl transition bg-[#004ce8] text-white shrink-0 shadow-md shadow-blue-600/30 border border-blue-400/40" data-cat="all">전체</button>
-        <button onclick="setCategory('site_dweb')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_dweb">🌐 공식 (디지몬웹)</button>
-        <button onclick="setCategory('site_card')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_card">🃏 디지카 (TCG)</button>
-        <button onclick="setCategory('site_wiki')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_wiki">📖 위키몬</button>
-        <button onclick="setCategory('site_hobby')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_hobby">🧸 루리웹/하비</button>
-        <button onclick="setCategory('site_game')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_game">🎮 게임/애니</button>
-        <button onclick="setCategory('site_community')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_community">💬 커뮤니티 (디시/아카)</button>
-        <button onclick="setCategory('site_x')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_x">🐦 X (트위터)</button>
-        <button onclick="setCategory('site_insta')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_insta">📸 인스타</button>
-        <button onclick="setCategory('site_youtube')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_youtube">▶️ 유튜브</button>
-        <button onclick="setCategory('site_news')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_news">📰 뉴스/웹진</button>
+        <button onclick="setCategory('all')" class="cat-chip touch-press px-3.5 py-2 rounded-xl transition bg-[#004ce8] text-white shrink-0 shadow-md shadow-blue-600/30 border border-blue-400/40" data-cat="all">전체<span class="cat-count ml-1 font-semibold opacity-70"></span></button>
+        <button onclick="setCategory('site_dweb')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_dweb">🌐 공식 (디지몬웹)<span class="cat-count ml-1 font-semibold opacity-70"></span></button>
+        <button onclick="setCategory('site_card')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_card">🃏 디지카 (TCG)<span class="cat-count ml-1 font-semibold opacity-70"></span></button>
+        <button onclick="setCategory('site_wiki')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_wiki">📖 위키몬<span class="cat-count ml-1 font-semibold opacity-70"></span></button>
+        <button onclick="setCategory('site_figure')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_figure">🧸 피규어/굿즈<span class="cat-count ml-1 font-semibold opacity-70"></span></button>
+        <button onclick="setCategory('site_game')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_game">🎮 게임/애니<span class="cat-count ml-1 font-semibold opacity-70"></span></button>
+        <button onclick="setCategory('site_community')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_community">💬 커뮤니티 (디시/아카)<span class="cat-count ml-1 font-semibold opacity-70"></span></button>
+        <button onclick="setCategory('site_x')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_x">🐦 X (트위터)<span class="cat-count ml-1 font-semibold opacity-70"></span></button>
+        <button onclick="setCategory('site_insta')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_insta">📸 인스타<span class="cat-count ml-1 font-semibold opacity-70"></span></button>
+        <button onclick="setCategory('site_youtube')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_youtube">▶️ 유튜브<span class="cat-count ml-1 font-semibold opacity-70"></span></button>
+        <button onclick="setCategory('site_news')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_news">📰 뉴스/웹진<span class="cat-count ml-1 font-semibold opacity-70"></span></button>
         <button onclick="toggleBookmarkFilter()" id="bookmark-filter-btn" class="cat-chip touch-press px-3.5 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 shrink-0 flex items-center gap-1 ml-auto shadow-xs">
           <span class="text-amber-400">★</span>
           <span>스크랩</span>
@@ -486,6 +486,37 @@
       return repeatsTitle ? '' : text;
     }
 
+    // 탭(위쪽 칩)마다 어떤 글을 보여 줄지. 분류(category)는 수집기가 원제와 번역 제목을 함께 보고 정함
+    const NEWS_BADGES = ['뉴스', '해외뉴스', '일본뉴스', '애니뉴스', '글로벌뉴스', '공식/글로벌'];
+    function matchesTab(item, tab) {
+      const sbadge = item.source_badge || '';
+      const cat = item.category || '';
+      switch (tab) {
+        case 'all': return true;
+        case 'site_dweb': return sbadge === '디지몬웹';
+        case 'site_card': return sbadge === '디지카' || cat === 'card';
+        case 'site_wiki': return sbadge === '위키몬' || sbadge === '위키몬 신규';
+        case 'site_figure': return cat === 'figure';   // 출처와 상관없이 피규어·굿즈 글 모두
+        case 'site_game': return cat === 'game';
+        case 'site_community': return ['디시', '아카라이브'].includes(sbadge);
+        case 'site_x': return sbadge === 'X(트위터)';
+        case 'site_insta': return sbadge === '인스타그램';
+        case 'site_youtube': return sbadge === '유튜브';
+        case 'site_news': return NEWS_BADGES.includes(sbadge);
+        default: return cat === tab;
+      }
+    }
+
+    // 탭마다 보일 카드 수 (기간 안, 묶음은 한 장으로 — 스크랩 보기는 묶지 않으므로 grouped=false). 검색어는 세지 않음
+    function tabCounts(items, tabs, grouped = true) {
+      const counts = {};
+      tabs.forEach(tab => {
+        const list = items.filter(item => matchesTab(item, tab));
+        counts[tab] = grouped ? groupCards(list).length : list.length;
+      });
+      return counts;
+    }
+
     // 같은 소식 묶기: 수집기(crawl.py 의 group_feeds)가 group 에 대표 글의 id 를 넣음. 없는 옛 데이터에서는 한 장씩 그대로.
     // 대표가 기간·검색에서 빠졌으면 남은 글 중 가장 먼저 올라온 글이 대신함. 결과는 대표 글의 최신순
     function groupCards(items) {
@@ -765,47 +796,16 @@
       }
       const q = searchQuery.toLowerCase();
 
-      const filtered = source.filter(item => {
-        // 스크랩 보기에서는 보관 기간 제한을 적용하지 않음
-        if (!showOnlyBookmarks && item.timestamp && (nowTs - item.timestamp > periodSeconds)) {
-          return false;
-        }
+      // 스크랩 보기에서는 보관 기간 제한을 적용하지 않음
+      const inPeriod = showOnlyBookmarks ? source
+        : source.filter(item => !(item.timestamp && (nowTs - item.timestamp > periodSeconds)));
+      updateTabCounts(inPeriod);
 
-        let matchesCat = false;
-        const sbadge = item.source_badge || '';
-        const cat = item.category || '';
-
-        if (currentCategory === 'all') {
-          matchesCat = true;
-        } else if (currentCategory === 'site_dweb') {
-          matchesCat = sbadge === '디지몬웹';
-        } else if (currentCategory === 'site_card') {
-          matchesCat = sbadge === '디지카' || cat === 'card';
-        } else if (currentCategory === 'site_wiki') {
-          matchesCat = sbadge === '위키몬' || sbadge === '위키몬 신규';
-        } else if (currentCategory === 'site_hobby') {
-          matchesCat = ['루리웹', '하비뉴스', '프반/하비'].includes(sbadge) && cat === 'figure';
-        } else if (currentCategory === 'site_game') {
-          matchesCat = (['루리웹', '네이버'].includes(sbadge) && cat === 'game') || cat === 'game';
-        } else if (currentCategory === 'site_community') {
-          matchesCat = ['디시', '아카라이브'].includes(sbadge);
-        } else if (currentCategory === 'site_x') {
-          matchesCat = sbadge === 'X(트위터)';
-        } else if (currentCategory === 'site_insta') {
-          matchesCat = sbadge === '인스타그램';
-        } else if (currentCategory === 'site_youtube') {
-          matchesCat = sbadge === '유튜브';
-        } else if (currentCategory === 'site_news') {
-          matchesCat = ['뉴스', '해외뉴스', '일본뉴스', '애니뉴스', '글로벌뉴스', '공식/글로벌'].includes(sbadge);
-        } else {
-          matchesCat = cat === currentCategory;
-        }
-
+      const filtered = inPeriod.filter(item => {
         const matchesSearch = !q ||
                               String(item.title || '').toLowerCase().includes(q) ||
                               (item.snippet && String(item.snippet).toLowerCase().includes(q));
-
-        return matchesCat && matchesSearch;
+        return matchesTab(item, currentCategory) && matchesSearch;
       });
 
       // 스크랩 보기에서는 묶지 않음 (저장한 글이 접힌 채 숨지 않도록)
@@ -932,6 +932,18 @@
       }).join('');
     }
 
+    // 탭 칩에 글 수를 붙이고, 0건인 탭은 숨김 (전체와 지금 고른 탭은 남김)
+    function updateTabCounts(items) {
+      const chips = [...document.querySelectorAll('.cat-chip[data-cat]')];
+      const counts = tabCounts(items, chips.map(btn => btn.getAttribute('data-cat')), !showOnlyBookmarks);
+      chips.forEach(btn => {
+        const tab = btn.getAttribute('data-cat');
+        const label = btn.querySelector('.cat-count');
+        if (label) label.textContent = counts[tab].toLocaleString();
+        btn.hidden = counts[tab] === 0 && tab !== 'all' && tab !== currentCategory;
+      });
+    }
+
     function setCategory(cat) {
       currentCategory = cat;
       document.querySelectorAll('.cat-chip').forEach(btn => {
@@ -1025,7 +1037,7 @@
       // 이미 SW가 있던 상태에서 새 버전으로 바뀔 때만 한 번 새로고침.
       const hadController = !!navigator.serviceWorker.controller;
       window.addEventListener('load', () => {
-        navigator.serviceWorker.register('sw.js?v=23').then((reg) => {
+        navigator.serviceWorker.register('sw.js?v=24').then((reg) => {
           reg.update();
         }).catch(console.error);
 

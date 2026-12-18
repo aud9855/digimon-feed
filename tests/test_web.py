@@ -74,6 +74,28 @@ class ScreenTest(unittest.TestCase):
         ]
         self.assertEqual(run_js(f"{json.dumps([c[0] for c in cases])}.map(cleanSnippet)"), [c[1] for c in cases])
 
+    def test_tabs(self):
+        items = [
+            dict(id="a", source_badge="루리웹", category="figure"),
+            dict(id="b", source_badge="일본뉴스", category="figure"),           # 뉴스에서 온 굿즈 글도 굿즈 탭에
+            dict(id="c", source_badge="일본뉴스", category="figure", group="b"),  # 같은 소식 → 한 장
+            dict(id="d", source_badge="디지카", category="card"),
+            dict(id="e", source_badge="해외뉴스", category="game"),
+        ]
+        tabs = ["all", "site_figure", "site_card", "site_game", "site_news", "site_community"]
+        self.assertEqual(run_js(f"tabCounts({json.dumps(items)}, {json.dumps(tabs)})"),
+                         {"all": 4, "site_figure": 2, "site_card": 1, "site_game": 1, "site_news": 2, "site_community": 0})
+        # 스크랩 보기는 묶지 않으므로 숫자도 글 수 그대로
+        self.assertEqual(run_js(f"tabCounts({json.dumps(items)}, ['all', 'site_figure'], false)"),
+                         {"all": 5, "site_figure": 3})
+
+    def test_every_chip_has_a_tab_rule(self):
+        chips = re.findall(r"data-cat=\"([a-z_]+)\"", HTML)
+        self.assertIn("site_figure", chips)
+        self.assertNotIn("site_hobby", chips)
+        for tab in chips:
+            self.assertIn(f"case '{tab}':", HTML, tab)
+
     def test_missing_image_has_no_url(self):
         self.assertEqual(run_js("[null, '', 'javascript:alert(1)', 'https://a.test/x.png'].map(safeUrl)"),
                          ["", "", "", "https://a.test/x.png"])
