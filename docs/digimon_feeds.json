@@ -1,51 +1,51 @@
 {
-  "last_updated": "2026-12-18 09:01:37",
-  "total_count": 1078,
+  "last_updated": "2026-12-18 15:01:48",
+  "total_count": 1081,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.6
+      "seconds": 1.8
     },
     {
       "name": "Google News (EN)",
-      "count": 31,
+      "count": 30,
       "errors": 0,
-      "seconds": 2.3
+      "seconds": 1.8
     },
     {
       "name": "Google News (JA)",
       "count": 34,
       "errors": 0,
-      "seconds": 1.5
+      "seconds": 1.4
     },
     {
       "name": "루리웹 모형정보",
       "count": 32,
       "errors": 0,
-      "seconds": 4.4
+      "seconds": 3.1
     },
     {
       "name": "디시 디지몬",
       "count": 0,
       "errors": 1,
-      "seconds": 1.0,
+      "seconds": 0.9,
       "last_error": "DC digimon HTTP 403"
     },
     {
       "name": "디시 디지카",
       "count": 0,
       "errors": 1,
-      "seconds": 1.0,
+      "seconds": 0.9,
       "last_error": "DC tcg_digimon HTTP 404"
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 1.2
+      "seconds": 1.6
     },
     {
       "name": "WithTheWill",
@@ -58,7 +58,7 @@
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 0.2
+      "seconds": 0.3
     },
     {
       "name": "YouTube",
@@ -70,70 +70,115 @@
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.6
+      "seconds": 0.4
     },
     {
       "name": "Instagram",
-      "count": 61,
+      "count": 64,
       "errors": 0,
-      "seconds": 2.9
+      "seconds": 5.9
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9
+      "seconds": 0.8
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 1.0
+      "seconds": 0.8
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.5
+      "seconds": 1.4
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 32,
       "errors": 0,
-      "seconds": 2.3
+      "seconds": 2.1
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
-      "count": 24,
-      "errors": 0,
-      "seconds": 1.4
+      "count": 16,
+      "errors": 1,
+      "seconds": 3.7,
+      "last_error": "TCG meta (site:digimonmeta.com) crawling failed: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adigimonmeta.com&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.8
+      "seconds": 1.6
     },
     {
       "name": "루리웹 게임·애니",
-      "count": 26,
+      "count": 25,
       "errors": 0,
-      "seconds": 2.4
+      "seconds": 10.6
     },
     {
       "name": "아카라이브",
       "count": 0,
       "errors": 0,
-      "seconds": 0.2
+      "seconds": 0.5
     },
     {
       "name": "네이버 게임",
-      "count": 8,
-      "errors": 0,
-      "seconds": 0.5
+      "count": 0,
+      "errors": 1,
+      "seconds": 3.2,
+      "last_error": "Naver Game (site:game.naver.com \"디지몬\") crawling failed: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Agame.naver.com%20%22%EB%94%94%EC%A7%80%EB%AA%AC%22&hl=ko&gl=KR&ceid=KR:ko"
     }
   ],
   "feeds": [
+    {
+      "id": "7774f76622a0fb9b2e1c80eceb166ff0",
+      "title": "[해외뉴스] 디지몬 크레스트 아줄 성우진: 이노우에 마리나가 디지몬 역을 맡는다",
+      "snippet": "Digimon Crest Azul Voice Cast: Marina Inoue Plays a Digimon Voice Over Herald",
+      "source": "Voice Over Herald",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY19zLWIyMFpzWHp4V1cyNTVVckU0RmtnZDVUZVM3NGY0RHNXUmNCZ2QzS25fcnpKeklKQ0xab2xMOW1pSF9xYWg2M1hOaV9VdzJoS1NQUG9MTFVjN0NuYkk3LVlTQ3FFM25zdERJclJfdHIxamdMMi1hcUJxRDkwdXh2TXNtS1dVVC16c2d4S0VKcW16cGR2Nm8wanNMMGM?oc=5",
+      "image": null,
+      "timestamp": 1797552000,
+      "created_at": "2026-12-18 09:00",
+      "title_orig": "Digimon Crest Azul Voice Cast: Marina Inoue Plays a Digimon"
+    },
+    {
+      "id": "b385f55f434581b1ebb7e5bbefbc654f",
+      "title": "[해외뉴스] 반다이, 와타나베 켄지의 신규 일러스트를 담은 「디지몬 테이머즈」 듀크몬 및 베르제브몬 빈티지 워싱 T셔츠 공개",
+      "snippet": "BANDAI Unveils Vintage-Wash \"Digimon Tamers\" Gallantmon and Beelzemon T-Shirts Featuring New Kenji Watanabe Art 玩具人 TOY",
+      "source": "玩具人 TOY PEOPLE",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SVGN2cjVZYjlMclBpSDl6TU1MUFkwRmw0OXhBaEhDbTI3TkFzU2gxMUlubTJieW1saVFOMTRHN3RVZkRIT1k2NFV6emlLLWsz?oc=5",
+      "image": null,
+      "timestamp": 1797550854,
+      "created_at": "2026-12-18 08:40",
+      "title_orig": "BANDAI Unveils Vintage-Wash \"Digimon Tamers\" Gallantmon and Beelzemon T-Shirts Featuring New Kenji Watanabe Art"
+    },
+    {
+      "id": "c94e4d3aaec9184cb66cba2d3d7305c6",
+      "title": "[일본뉴스] 반다이 『디지몬 테이머즈』 듀크몬&베르제브몬의 빈티지 가공 T셔츠 등장! 와타나베 켄지 씨의 신규 일러스트를 사용",
+      "snippet": "BANDAI『デジモンテイマーズ』デュークモン＆ベルゼブモンのヴィンテージ加工Tシャツ登場！ 渡辺けんじ氏の描き下ろしイラストを使用 玩具人 TOY PEOPLE",
+      "source": "玩具人 TOY PEOPLE",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96b3FPbGZhVDBBX0JrTlZ5S3dxM2E4eERpdURwSXVqVmgxYVVyUk04dlBRc0lJREI0aGJ3dWt0WEZDN09LeUpzM3RrR0wyTjkz?oc=5",
+      "image": null,
+      "timestamp": 1797550854,
+      "created_at": "2026-12-18 08:40",
+      "title_orig": "BANDAI『デジモンテイマーズ』デュークモン＆ベルゼブモンのヴィンテージ加工Tシャツ登場！ 渡辺けんじ氏の描き下ろしイラストを使用",
+      "title_ja": "BANDAI『デジモンテイマーズ』デュークモン＆ベルゼブモンのヴィンテージ加工Tシャツ登場！ 渡辺けんじ氏の描き下ろしイラストを使用"
+    },
     {
       "id": "2ce4ee858ec1dc0b1c5507c8bdeb67eb",
       "title": "[일본뉴스] TV 애니메이션 「디지몬 아오노아카시」·예고편·동영상·영상 (1/1) - 피아 영화",
@@ -163,18 +208,32 @@
       "created_at": "2026-12-18 07:41"
     },
     {
-      "id": "7774f76622a0fb9b2e1c80eceb166ff0",
-      "title": "[해외뉴스] 디지몬 크레스트 아줄 성우진: 이노우에 마리나가 디지몬 역을 맡는다",
-      "snippet": "Digimon Crest Azul Voice Cast: Marina Inoue Plays a Digimon Voice Over Herald",
-      "source": "Voice Over Herald",
-      "source_badge": "해외뉴스",
-      "category": "general",
+      "id": "0c2c91a75adf85b43a637c402f3d5c22",
+      "title": "[공식] 디지몬 도감에 새롭게 스네이크몬, 바이프몬, 암브로몬을 추가!",
+      "snippet": "디지몬 공식 사이트 ニュース",
+      "source": "digimon.net",
+      "source_badge": "디지몬웹",
+      "category": "game",
       "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY19zLWIyMFpzWHp4V1cyNTVVckU0RmtnZDVUZVM3NGY0RHNXUmNCZ2QzS25fcnpKeklKQ0xab2xMOW1pSF9xYWg2M1hOaV9VdzJoS1NQUG9MTFVjN0NuYkk3LVlTQ3FFM25zdERJclJfdHIxamdMMi1hcUJxRDkwdXh2TXNtS1dVVC16c2d4S0VKcW16cGR2Nm8wanNMMGM?oc=5",
+      "link": "https://digimon.net/topic/detail.php?id=2136",
       "image": null,
-      "timestamp": 1797541200,
-      "created_at": "2026-12-18 06:00",
-      "title_orig": "Digimon Crest Azul Voice Cast: Marina Inoue Plays a Digimon"
+      "timestamp": 1797519600,
+      "created_at": "2026-12-18 00:00",
+      "title_orig": "デジモン図鑑に、新たにスネークモン、ヴァイプモン、アンブロモンを追加！",
+      "title_ja": "デジモン図鑑に、新たにスネークモン、ヴァイプモン、アンブロモンを追加！"
+    },
+    {
+      "id": "35347c069fd80b543f904bb57adb9ac8",
+      "title": "[디지카] Yellow WarGreymon - Master Rank S1 by 폭주외동렛츠엔이삼공",
+      "snippet": "Yellow WarGreymon - Master Rank S1 by 폭주외동렛츠엔이삼공 digimoncard.io",
+      "source": "DigimonCard.io",
+      "source_badge": "디지카",
+      "category": "card",
+      "category_name": "카드게임(TCG)",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFaWs2d1I1QUhnSHZuQ0RKVExSSTc2OVNWNVdRaUNxQlZYQ3Jwd3V2aGVhbWNlVFV0SUx6b3c3M0VlLXZXcmRBam96N21PX2Z3WVIwWVhZdVpSRjZMQ0h2eXJyTjVBd1oyc3BHVjktU1BfbmJqOXdmQTh3?oc=5",
+      "image": null,
+      "timestamp": 1797515915,
+      "created_at": "2026-12-17 22:58"
     },
     {
       "id": "b6c4b854fedd1d1924f8e45222684bb2",
@@ -300,19 +359,6 @@
       "image": null,
       "timestamp": 1797433200,
       "created_at": "2026-12-17 00:00"
-    },
-    {
-      "id": "35347c069fd80b543f904bb57adb9ac8",
-      "title": "[디지카] Yellow WarGreymon - Master Rank S1 by 폭주외동렛츠엔이삼공",
-      "snippet": "Yellow WarGreymon - Master Rank S1 by 폭주외동렛츠엔이삼공 digimoncard.io",
-      "source": "DigimonCard.io",
-      "source_badge": "디지카",
-      "category": "card",
-      "category_name": "카드게임(TCG)",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFaWs2d1I1QUhnSHZuQ0RKVExSSTc2OVNWNVdRaUNxQlZYQ3Jwd3V2aGVhbWNlVFV0SUx6b3c3M0VlLXZXcmRBam96N21PX2Z3WVIwWVhZdVpSRjZMQ0h2eXJyTjVBd1oyc3BHVjktU1BfbmJqOXdmQTh3?oc=5",
-      "image": null,
-      "timestamp": 1797432237,
-      "created_at": "2026-12-16 23:43"
     },
     {
       "id": "09a7a2780356f759cd624fc5597ab533",
@@ -1749,8 +1795,8 @@
     {
       "id": "fad3ec109a87d631732db03f38b85f12",
       "title": "[일본뉴스] 애니메이션 『디지몬 세이버즈』 전 48화 기간 한정 무료 배포. 20주년을 기념한 신규 일러스트, 메인 스태프 인터뷰 공개",
-      "snippet": "アニメ『デジモンセイバーズ』全48話が期間限定で無料配信。20周年を記念した描き下ろしイラスト、メインスタッフインタビュー解禁 ファミ通.com",
-      "source": "ファミ通.com",
+      "snippet": "アニメ『デジモンセイバーズ』全48話が期間限定で無料配信。20周年を記念した描き下ろしイラスト、メインスタッフインタビュー解禁 ファミ通",
+      "source": "ファミ通",
       "source_badge": "일본뉴스",
       "category": "game",
       "category_name": "신작/공식속보",
