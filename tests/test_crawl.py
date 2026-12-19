@@ -360,6 +360,32 @@ class MergeTest(unittest.TestCase):
         self.assertEqual(out[0]["timestamp"], self.NOW - 86400)
         self.assertNotIn("keep_first_seen", out[0])
 
+    def test_first_seen(self):
+        # 이 필드가 생기기 전부터 있던 글: 다시 수집돼도 붙이지 않음
+        legacy = self._item("legacy", self.NOW - 86400)
+        # 이미 처음 본 시각이 있는 글: 그대로
+        known = self._item("known", self.NOW - 7200, first_seen=self.NOW - 3600)
+        # 처음 받는 글: 날짜가 열흘 전이어도(늦게 수집) 지금 시각
+        late = self._item("late", self.NOW - 10 * 86400)
+        out = crawl.merge_feeds([legacy, known], [self._item("legacy", self.NOW - 86400),
+                                                  self._item("known", self.NOW - 7200, first_seen=1), late], now_ts=self.NOW)
+        got = {x["id"]: x.get("first_seen") for x in out}
+        self.assertEqual(got, {"legacy": None, "known": self.NOW - 3600, "late": self.NOW})
+        # 다음 실행에도 바뀌지 않음, 이상한 값은 버림
+        out2 = crawl.merge_feeds(out + [self._item("bad", self.NOW, first_seen="x")], [], now_ts=self.NOW + 3600)
+        self.assertEqual({x["id"]: x.get("first_seen") for x in out2}, {**got, "bad": None})
+
+    def test_first_seen_survives_dedupe(self):
+        # 구글 뉴스의 같은 제목 재배포 기사가 새로 들어와 대표가 바뀌어도 새 글로 보이지 않음
+        news = lambda id_, ts, **kw: self._item(id_, ts, link=f"https://news.google.com/rss/articles/{id_}",
+                                                 source="게임메카", source_badge="뉴스", title="[뉴스] 디지몬 신작", **kw)
+        old = news("old", self.NOW - 3600)
+        out = crawl.merge_feeds([old], [news("repost", self.NOW - 7200)], now_ts=self.NOW)
+        self.assertEqual([(x["id"], x.get("first_seen")) for x in out], [("repost", None)])
+        old2 = news("old", self.NOW - 3600, first_seen=self.NOW - 3000)
+        out = crawl.merge_feeds([old2], [news("repost", self.NOW - 7200)], now_ts=self.NOW)
+        self.assertEqual([(x["id"], x.get("first_seen")) for x in out], [("repost", self.NOW - 3000)])
+
     def test_retention(self):
         old = self._item("old", self.NOW - (crawl.RETENTION_DAYS + 1) * 86400)
         fresh = self._item("fresh", self.NOW - 3600)

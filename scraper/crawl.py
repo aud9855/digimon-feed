@@ -1373,6 +1373,11 @@ def normalize_existing(item: dict):
         ts = parse_to_timestamp(item.get("created_at", ""))
     item["timestamp"] = int(ts)
     item["created_at"] = format_display_date(item["timestamp"])  # KST 표기로 통일
+    fs = item.get("first_seen")
+    if not isinstance(fs, (int, float)) or isinstance(fs, bool) or fs <= 0:
+        item.pop("first_seen", None)
+    else:
+        item["first_seen"] = int(fs)
 
     # category가 리스트나 튜플 형태인 경우 문자열로 복구
     if isinstance(item.get("category"), (list, tuple)):
@@ -1408,13 +1413,21 @@ def _dedupe_key(item: dict):
 def dedupe_feeds(items):
     """같은 출처의 같은 제목(구글 뉴스 재배포 기사, 같은 제목 반복 글)은 가장 먼저 올라온 항목 하나만 남김"""
     best = {}
+    seen = {}  # 같은 제목 묶음에서 가장 이른 first_seen (없는 옛 글이 하나라도 있으면 0)
     for item in items:
         key = _dedupe_key(item)
         if key is None:
             continue
+        seen[key] = min(seen.get(key, item.get("first_seen", 0)), item.get("first_seen", 0))
         cur = best.get(key)
         if cur is None or item.get("timestamp", 0) < cur.get("timestamp", 0):
             best[key] = item
+    # 이미 있던 글과 같은 제목의 재배포 기사가 대표가 돼도 새 글로 보이지 않도록 처음 본 시각을 물려줌
+    for key, item in best.items():
+        if seen[key]:
+            item["first_seen"] = seen[key]
+        else:
+            item.pop("first_seen", None)
     keep = {id(x) for x in best.values()}
     return [x for x in items if _dedupe_key(x) is None or id(x) in keep]
 
@@ -1444,6 +1457,13 @@ def merge_feeds(existing_items, new_items, now_ts=None):
         # 발매 예정 상품·날짜 미상 글처럼 날짜가 '지금'으로 찍히는 항목은 처음 수집한 시각을 유지 (매시간 맨 위로 올라오지 않도록)
         keep_first = item.pop("keep_first_seen", False)
         prev = feed_map.get(item["id"])
+        # 처음 수집한 시각(화면의 NEW 표시용). 글의 날짜와 따로 둠 → 늦게 수집된 옛 날짜 글도 새 글로 잡힘.
+        # 이 필드가 생기기 전부터 있던 글에는 붙이지 않음 (전부 새 글로 보이지 않도록)
+        item.pop("first_seen", None)
+        if prev is None:
+            item["first_seen"] = now_ts
+        elif "first_seen" in prev:
+            item["first_seen"] = prev["first_seen"]
         if keep_first:
             sticky.add(item["id"])
             if prev:

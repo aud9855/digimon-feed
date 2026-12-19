@@ -125,6 +125,28 @@ class ScreenTest(unittest.TestCase):
         self.assertEqual(run_js(shape % json.dumps(feeds[:3])), [["d", []], ["b", ["c"]]])
         self.assertEqual(run_js(shape % json.dumps(feeds[:2])), [["d", []], ["c", []]])
 
+    def test_new_items(self):
+        item = lambda id_, fs=None, group=None: dict(id=id_, timestamp=100, **({"first_seen": fs} if fs else {}),
+                                                    **({"group": group} if group else {}))
+        feeds = [item("old"), item("seen", 50), item("fresh", 200), item("lead", 50, "lead"), item("folded", 300, "lead")]
+        shape = "groupCards(%s).map(g => [g.lead.id, isNewCard(g, %d)])"
+        # 첫 방문(기준 0)에는 새 글 없음
+        self.assertEqual(run_js(shape % (json.dumps(feeds), 0)), [["old", False], ["seen", False], ["fresh", False], ["lead", False]])
+        # 기준 100: first_seen 이 더 큰 글, 접힌 글만 새 글인 묶음도 새 카드. first_seen 없는 옛 글은 아님
+        self.assertEqual(run_js(shape % (json.dumps(feeds), 100)), [["old", False], ["seen", False], ["fresh", True], ["lead", True]])
+
+    def test_seen_mark(self):
+        feeds = json.dumps([{"first_seen": 300}, {"first_seen": 200}, {}])
+        # 첫 방문: 기준 0, 다음을 위해 가장 늦은 first_seen 저장
+        self.assertEqual(run_js(f"nextSeenMark(0, null, {feeds})"), {"since": 0, "save": 300})
+        # 다음 방문: 지난번 값이 기준
+        self.assertEqual(run_js(f"nextSeenMark(250, null, {feeds})"), {"since": 250, "save": 300})
+        # 같은 탭에서 새로고침: 처음 정한 기준 유지(첫 방문의 0도 유지)
+        self.assertEqual(run_js(f"nextSeenMark(300, 250, {feeds})"), {"since": 250, "save": 300})
+        self.assertEqual(run_js(f"nextSeenMark(300, 0, {feeds})"), {"since": 0, "save": 300})
+        # first_seen 이 없는 옛 데이터: 저장값이 줄지 않음
+        self.assertEqual(run_js("nextSeenMark(250, null, [{}])"), {"since": 250, "save": 250})
+
 
 if __name__ == "__main__":
     unittest.main()

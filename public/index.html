@@ -242,6 +242,12 @@
         <div id="item-count-text" class="font-bold text-[#004ce8] dark:text-blue-400 font-mono">0 ENTRIES</div>
       </div>
 
+      <!-- 지난번 이후 새 글. 새 글이 없거나 첫 방문이면 숨김 -->
+      <div id="new-bar" class="hidden flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-red-50 dark:bg-red-950/40 border border-red-200 dark:border-red-900/60">
+        <span id="new-bar-text" role="status" class="text-xs font-black text-red-600 dark:text-red-400"></span>
+        <button id="new-only-btn" onclick="toggleOnlyNew()" aria-pressed="false" class="touch-press min-h-[32px] px-2.5 -my-1 -mr-1 rounded-lg text-[11px] font-bold text-red-700 dark:text-red-300 hover:bg-red-100 dark:hover:bg-red-900/40"></button>
+      </div>
+
       <!-- Feeds List: Actual 'Blue Card' Form-Factor Cards -->
       <div id="cards-container" class="space-y-4">
         <!-- Loading Skeleton Cards -->
@@ -532,6 +538,24 @@
       }).sort((a, b) => (b.lead.timestamp || 0) - (a.lead.timestamp || 0));
     }
 
+    // 새 글: 수집기(crawl.py 의 merge_feeds)가 글을 처음 받은 시각을 first_seen(초)에 넣음.
+    // 기준(since)이 0이면 첫 방문이라 새 글 없음. first_seen 이 없는 옛 데이터도 새 글이 아님
+    function isNewItem(item, since) {
+      return since > 0 && Number(item.first_seen || 0) > since;
+    }
+    // 묶음은 접힌 글 중 하나만 새 글이어도 새 카드
+    function isNewCard(card, since) {
+      return isNewItem(card.lead, since) || card.others.some(x => isNewItem(x, since));
+    }
+    function latestFirstSeen(items) {
+      return items.reduce((m, x) => Math.max(m, Number(x.first_seen) || 0), 0);
+    }
+    // 이번 방문의 기준과 다음 방문을 위해 저장할 값. stored: 지난번에 저장한 값(없으면 0), session: 이 탭에서 이미 정한 기준(없으면 null)
+    function nextSeenMark(stored, session, items) {
+      const since = session ?? stored;
+      return { since, save: Math.max(stored, latestFirstSeen(items)) };
+    }
+
     // Bookmarks (스크랩)
     // 카드에 필요한 필드를 복사해 저장 → 피드에서 지워진 뒤(90일 경과)에도 스크랩이 남음
     // 저장 형식: [{ id, title, ... }]. 예전 형식(id 문자열 배열)도 읽고, 피드를 받은 뒤 내용을 채움
@@ -610,6 +634,7 @@
       selectedPeriodDays = days;
       lsSet('digi_period', String(days));
       updatePeriodButtons();
+      resetPaging();
       renderCards();
     }
 
@@ -624,6 +649,55 @@
       });
     }
 
+    // 지난번 이후 새 글. 기준은 탭을 처음 연 순간 정하고 sessionStorage 에 둠 → 새로고침해도 NEW 가 사라지지 않음.
+    // 저장소가 막혀 있으면 기준 0(NEW 없음)으로 그대로 동작
+    const LAST_SEEN_KEY = 'digi_last_seen';
+    let newSince = 0;
+    let showOnlyNew = false;
+
+    // 휴대폰·설치 앱처럼 탭을 오래 열어 두면 기준이 며칠씩 묵어 이미 본 글까지 NEW 로 남음 → 이 시간이 지나면 새 방문으로 봄
+    const SEEN_MARK_TTL = 3 * 3600 * 1000;
+    let memMark = null; // sessionStorage 가 막혀도 이 페이지 안에서는 기준 유지 { since, at }
+
+    function updateSeenMark() {
+      let mark = memMark;
+      try {
+        const v = JSON.parse(sessionStorage.getItem(LAST_SEEN_KEY) || 'null');
+        if (v && typeof v.since === 'number' && typeof v.at === 'number') mark = v;
+      } catch (_) {}
+      const now = Date.now();
+      const fresh = mark && now - mark.at >= 0 && now - mark.at < SEEN_MARK_TTL;
+      const stored = parseInt(lsGet(LAST_SEEN_KEY, '0'), 10) || 0;
+      const next = nextSeenMark(stored, fresh ? mark.since : null, feeds);
+      newSince = next.since;
+      memMark = fresh ? mark : { since: newSince, at: now };
+      try { sessionStorage.setItem(LAST_SEEN_KEY, JSON.stringify(memMark)); } catch (_) {}
+      if (next.save > stored) lsSet(LAST_SEEN_KEY, String(next.save));
+    }
+
+    function toggleOnlyNew() {
+      showOnlyNew = !showOnlyNew;
+      resetPaging();
+      renderCards();
+    }
+
+    // 목록은 PAGE_SIZE 장씩 그림. 탭·검색·기간이 바뀌면 처음으로, 스크랩·새로고침으로 다시 그릴 때는 유지
+    const PAGE_SIZE = 60;
+    let shownCount = PAGE_SIZE;
+    function resetPaging() {
+      shownCount = PAGE_SIZE;
+    }
+    function showMore() {
+      shownCount += PAGE_SIZE;
+      renderCards();
+    }
+    // '더 보기'가 화면 가까이 오면 저절로 다음 장을 그림 (지원하지 않는 브라우저는 단추로)
+    const moreObserver = 'IntersectionObserver' in window
+      ? new IntersectionObserver(entries => {
+          if (entries.some(e => e.isIntersecting)) showMore();
+        }, { rootMargin: '600px 0px' })
+      : null;
+
     // Fetch Feeds
     async function fetchFeeds(isManual = false) {
       const icon = document.getElementById('refresh-icon');
@@ -636,6 +710,7 @@
         const data = await res.json();
 
         feeds = (data.feeds || []).sort((a, b) => (b.timestamp || 0) - (a.timestamp || 0));
+        updateSeenMark();
         feedsLoaded = true;
         feedLoadError = false;
         migrateBookmarks();
@@ -750,7 +825,7 @@
             const link = safeUrl(item.link);
             const isBked = bkIds.has(item.id);
             const body = `
-              <span class="text-[13px] font-bold leading-snug line-clamp-2 text-slate-800 dark:text-slate-200">${escapeHtml(cleanTitle(item.title))}</span>
+              <span class="text-[13px] font-bold leading-snug line-clamp-2 text-slate-800 dark:text-slate-200">${isNewItem(item, newSince) ? '<span class="text-[10px] font-black text-red-500 font-mono">NEW</span> ' : ''}${escapeHtml(cleanTitle(item.title))}</span>
               <span class="block truncate text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">${escapeHtml(item.source || item.source_badge || '')} · ${escapeHtml(formatRelativeTime(item.timestamp, item.created_at))}</span>`;
             return `
               <li class="flex items-center gap-1">
@@ -809,22 +884,36 @@
       });
 
       // 스크랩 보기에서는 묶지 않음 (저장한 글이 접힌 채 숨지 않도록)
-      const cards = showOnlyBookmarks ? filtered.map(lead => ({ key: lead.id, lead, others: [] })) : groupCards(filtered);
+      const allCards = showOnlyBookmarks ? filtered.map(lead => ({ key: lead.id, lead, others: [] })) : groupCards(filtered);
+
+      // 지금 탭·검색 안의 새 카드 수. 스크랩 보기에서는 띠를 숨기고 '새 글만'도 풀어 둠
+      const newCount = allCards.filter(card => isNewCard(card, newSince)).length;
+      const onlyNew = showOnlyNew && !showOnlyBookmarks;
+      document.getElementById('new-bar').classList.toggle('hidden', showOnlyBookmarks || (newCount === 0 && !onlyNew));
+      document.getElementById('new-bar-text').textContent = `🆕 지난번 이후 새 글 ${newCount.toLocaleString()}개`;
+      const onlyBtn = document.getElementById('new-only-btn');
+      onlyBtn.textContent = onlyNew ? '전체 보기' : '새 글만 보기';
+      onlyBtn.setAttribute('aria-pressed', String(onlyNew));
+
+      const cards = onlyNew ? allCards.filter(card => isNewCard(card, newSince)) : allCards;
       document.getElementById('item-count-text').textContent = `${cards.length} ENTRIES`;
 
-      if (filtered.length === 0) {
+      if (moreObserver) moreObserver.disconnect();
+      if (cards.length === 0) {
         container.innerHTML = `
           <div class="py-16 text-center text-slate-500 bg-white/80 dark:bg-[#070e22]/80 backdrop-blur rounded-2xl border border-blue-200 dark:border-blue-900/60 p-6 shadow-sm">
             <div class="text-4xl mb-2">🃏</div>
-            <p class="font-extrabold text-sm text-slate-800 dark:text-slate-200">${showOnlyBookmarks ? '스크랩한 글이 없습니다.' : '데이터가 없습니다.'}</p>
-            <p class="text-xs mt-1 text-slate-500">${showOnlyBookmarks ? '카드의 ☆ 버튼을 눌러 스크랩해 보세요.' : '기간을 더 늘려보거나 다른 탭을 눌러보세요.'}</p>
+            <p class="font-extrabold text-sm text-slate-800 dark:text-slate-200">${showOnlyBookmarks ? '스크랩한 글이 없습니다.' : onlyNew ? '이 탭에는 새 글이 없습니다.' : '데이터가 없습니다.'}</p>
+            <p class="text-xs mt-1 text-slate-500">${showOnlyBookmarks ? '카드의 ☆ 버튼을 눌러 스크랩해 보세요.' : onlyNew ? '위의 \'전체 보기\'를 누르면 모든 글이 보입니다.' : '기간을 더 늘려보거나 다른 탭을 눌러보세요.'}</p>
           </div>
         `;
         return;
       }
 
-      container.innerHTML = cards.map(({ key, lead: item, others }) => {
+      const rest = cards.length - shownCount;
+      container.innerHTML = cards.slice(0, shownCount).map(({ key, lead: item, others }) => {
         const isBked = bkIds.has(item.id);
+        const isNew = isNewCard({ lead: item, others }, newSince);
         const relativeTime = formatRelativeTime(item.timestamp, item.created_at);
         const displayTitle = escapeHtml(cleanTitle(item.title));
         const snippet = cleanSnippet(item);
@@ -878,6 +967,7 @@
               <!-- Card Header -->
               <div class="flex items-center justify-between gap-2 mb-2">
                 <div class="flex items-center gap-2 flex-wrap">
+                  ${isNew ? '<span class="text-[10px] font-black px-1.5 py-0.5 rounded-md bg-red-500 text-white tracking-wider font-mono">NEW</span>' : ''}
                   <span class="text-[10px] font-black px-2 py-0.5 rounded-md border ${badgeStyle} tracking-wider font-mono">${escapeHtml(item.source_badge || item.source)}</span>
                   <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">${escapeHtml(item.source || '')}</span>
                   <span class="text-blue-400/40">·</span>
@@ -929,7 +1019,11 @@
             </div>
           </article>
         `;
-      }).join('');
+      }).join('') + (rest > 0 ? `
+        <button id="more-cards-btn" onclick="showMore()" class="touch-press w-full min-h-[44px] rounded-2xl bg-white/90 dark:bg-[#070e22]/90 border-2 border-blue-200 dark:border-blue-900/60 hover:border-[#004ce8] text-sm font-black text-[#004ce8] dark:text-blue-400">더 보기 (남은 ${rest.toLocaleString()}개)</button>
+      ` : '');
+      const moreBtn = document.getElementById('more-cards-btn');
+      if (moreBtn && moreObserver) moreObserver.observe(moreBtn);
     }
 
     // 탭 칩에 글 수를 붙이고, 0건인 탭은 숨김 (전체와 지금 고른 탭은 남김)
@@ -953,6 +1047,7 @@
           btn.className = "cat-chip touch-press px-3.5 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs";
         }
       });
+      resetPaging();
       renderCards();
     }
 
@@ -967,6 +1062,8 @@
         clearBtn.classList.add('hidden');
       }
       clearTimeout(feedSearchTimer);
+      resetPaging();
+      if (moreObserver) moreObserver.disconnect(); // 다시 그리기 전(150ms)에 옛 '더 보기'가 다음 장을 부르지 않도록
       if (immediate) renderCards();
       else feedSearchTimer = setTimeout(renderCards, 150);
     }
@@ -980,6 +1077,7 @@
 
     // Go Home: Reset category, search, bookmark filter, switch to feed and scroll to top
     function goHome() {
+      showOnlyNew = false;
       switchView('feed');
       setCategory('all');
       const input = document.getElementById('search-input');
@@ -1004,6 +1102,7 @@
         btn.className = "cat-chip touch-press px-3.5 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 shrink-0 flex items-center gap-1 ml-auto shadow-xs";
         btn.innerHTML = "<span class='text-amber-400'>★</span><span>스크랩</span>";
       }
+      resetPaging();
       renderCards();
     }
 
@@ -1037,7 +1136,7 @@
       // 이미 SW가 있던 상태에서 새 버전으로 바뀔 때만 한 번 새로고침.
       const hadController = !!navigator.serviceWorker.controller;
       window.addEventListener('load', () => {
-        navigator.serviceWorker.register('sw.js?v=24').then((reg) => {
+        navigator.serviceWorker.register('sw.js?v=25').then((reg) => {
           reg.update();
         }).catch(console.error);
 
