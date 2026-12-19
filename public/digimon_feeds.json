@@ -1,52 +1,52 @@
 {
-  "last_updated": "2026-12-19 10:49:55",
-  "total_count": 1091,
+  "last_updated": "2026-12-19 16:15:38",
+  "total_count": 1098,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.5
+      "seconds": 1.3
     },
     {
       "name": "Google News (EN)",
-      "count": 29,
+      "count": 28,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 1.3
     },
     {
       "name": "Google News (JA)",
       "count": 35,
       "errors": 0,
-      "seconds": 1.5
+      "seconds": 1.4
     },
     {
       "name": "루리웹 모형정보",
       "count": 0,
       "errors": 4,
-      "seconds": 128.2,
+      "seconds": 128.1,
       "last_error": "Ruliweb (디지바이스) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017?search_type=subject&search_key=%EB%94%94%EC%A7%80%EB%B0%94%EC%9D%B4%EC%8A%A4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=44"
     },
     {
       "name": "디시 디지몬",
       "count": 0,
       "errors": 1,
-      "seconds": 0.5,
+      "seconds": 0.7,
       "last_error": "DC digimon HTTP 403"
     },
     {
       "name": "디시 디지카",
       "count": 0,
       "errors": 1,
-      "seconds": 0.6,
+      "seconds": 0.7,
       "last_error": "DC tcg_digimon HTTP 404"
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 0.8
+      "seconds": 0.9
     },
     {
       "name": "WithTheWill",
@@ -65,7 +65,7 @@
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.5
+      "seconds": 0.6
     },
     {
       "name": "X(트위터)",
@@ -75,15 +75,15 @@
     },
     {
       "name": "Instagram",
-      "count": 63,
+      "count": 65,
       "errors": 0,
-      "seconds": 2.6
+      "seconds": 2.5
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 0.8
+      "seconds": 0.9
     },
     {
       "name": "해외 애니 뉴스",
@@ -101,7 +101,7 @@
       "name": "공식 상품 (digimon.net)",
       "count": 32,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 1.6
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
@@ -126,7 +126,7 @@
       "name": "아카라이브",
       "count": 0,
       "errors": 0,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "네이버 게임",
@@ -136,6 +136,91 @@
     }
   ],
   "feeds": [
+    {
+      "id": "0c533dedaf6329b1fb6f4cd3075a9604",
+      "title": "[일본뉴스] 리마스터판 『디지몬 어드벤처』 제54화가 12월 20일 9시에 방송. 팬 투표 1위의 최종회 에피소드",
+      "snippet": "リマスター版『デジモンアドベンチャー』第54話が12月20日9時に放送。ファン投票1位の最終回エピソード ファミ通",
+      "source": "ファミ通",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4ZF9lVEJvTVNDWGZId3Y3ZmpyYTNPZ3E5QThEczVXeEM2TmpSWFUtR3FSQ1ZjaUVFX0VWNHF6a0VzOWZYYnpPX0FUZzYzWlhpZDlwN0hyTQ?oc=5",
+      "image": null,
+      "timestamp": 1797646860,
+      "created_at": "2026-12-19 11:21",
+      "title_orig": "リマスター版『デジモンアドベンチャー』第54話が12月20日9時に放送。ファン投票1位の最終回エピソード",
+      "title_ja": "リマスター版『デジモンアドベンチャー』第54話が12月20日9時に放送。ファン投票1位の最終回エピソード"
+    },
+    {
+      "id": "02b0d4dbdd34532c59edd5c1c9fa1e81",
+      "title": "[위키몬 신규] EX14-075 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (EX14-075 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/EX14-075_%28DCG%29",
+      "image": null,
+      "timestamp": 1797646423,
+      "created_at": "2026-12-19 11:13",
+      "title_orig": "EX14-075 (DCG)"
+    },
+    {
+      "id": "232e2572945c8b22cb60cc70a707412a",
+      "title": "[위키몬 신규] EX14-069 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (EX14-069 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/EX14-069_%28DCG%29",
+      "image": null,
+      "timestamp": 1797646421,
+      "created_at": "2026-12-19 11:13",
+      "title_orig": "EX14-069 (DCG)"
+    },
+    {
+      "id": "0760655b9af523b49b47bf53658fdd58",
+      "title": "[위키몬 신규] EX14-072 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (EX14-072 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/EX14-072_%28DCG%29",
+      "image": null,
+      "timestamp": 1797645353,
+      "created_at": "2026-12-19 10:55",
+      "title_orig": "EX14-072 (DCG)"
+    },
+    {
+      "id": "983f2500dbfaf3d95a2dc82bf563a46e",
+      "title": "[위키몬 신규] EX14-067 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (EX14-067 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/EX14-067_%28DCG%29",
+      "image": null,
+      "timestamp": 1797645346,
+      "created_at": "2026-12-19 10:55",
+      "title_orig": "EX14-067 (DCG)"
+    },
+    {
+      "id": "767ac69d8cf09bace4d35e8e74501595",
+      "title": "[위키몬 신규] EX14-066 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (EX14-066 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/EX14-066_%28DCG%29",
+      "image": null,
+      "timestamp": 1797645342,
+      "created_at": "2026-12-19 10:55",
+      "title_orig": "EX14-066 (DCG)"
+    },
     {
       "id": "e8a7cc0e84f360c9376f94753fe7814a",
       "title": "[일본뉴스] ⟪디지몬 어드벤처 팝업 숍⟫ 키디랜드 하라주쿠점·오사카 우메다점에서",
@@ -14067,6 +14152,19 @@
       "category": "sns",
       "category_name": "SNS/해외",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11cjktbE4wUFF5TDVIX3JiR1JoVW9UVEI1Q3RNTW9Od3BlVEdKZ0lhNGRIOXRwd3E5TW91YWZLNzNld1o0NTZTbVhBVzUyeTY1bGc?oc=5",
+      "image": null,
+      "timestamp": 1791615600,
+      "created_at": "2026-10-10 16:00"
+    },
+    {
+      "id": "dbf76c3af2ebc5d1e307fcac95490c9c",
+      "title": "[인스타] Black vs Black ⚠️ Fan-made AI-generated concept images. Not official LEGO or Digimon products, rumors, or leaks. ⚠️ AI로 제작한 팬메이드 콘셉트 이미지이며, 공식 레고 제품이나 출시 루머 및 유출 정보가 아닙니다. #LEGO #Digimon #BlackWarGreymon #Bl",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "sns",
+      "category_name": "SNS/해외",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50TFJzT1hjLTZ3dTg0dGF0U0dKdWZWQldDWXNHa3p6QWVsNXhXV0tXWjE0VkloQ29MS0l6MnNfZUw4V2JiNlhYdG5GTHBCOWxsNkE?oc=5",
       "image": null,
       "timestamp": 1791615600,
       "created_at": "2026-10-10 16:00"
