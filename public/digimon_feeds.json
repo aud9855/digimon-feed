@@ -1,32 +1,31 @@
 {
-  "last_updated": "2026-12-19 16:15:38",
-  "total_count": 1098,
+  "last_updated": "2026-12-19 22:44:31",
+  "total_count": 1102,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.4
     },
     {
       "name": "Google News (EN)",
       "count": 28,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.4
     },
     {
       "name": "Google News (JA)",
       "count": 35,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 1.5
     },
     {
       "name": "루리웹 모형정보",
-      "count": 0,
-      "errors": 4,
-      "seconds": 128.1,
-      "last_error": "Ruliweb (디지바이스) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017?search_type=subject&search_key=%EB%94%94%EC%A7%80%EB%B0%94%EC%9D%B4%EC%8A%A4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=44"
+      "count": 32,
+      "errors": 0,
+      "seconds": 1.9
     },
     {
       "name": "디시 디지몬",
@@ -46,7 +45,7 @@
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 0.9
+      "seconds": 1.0
     },
     {
       "name": "WithTheWill",
@@ -59,19 +58,19 @@
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.6
+      "seconds": 0.5
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.4
+      "seconds": 0.6
     },
     {
       "name": "Instagram",
@@ -83,19 +82,19 @@
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9
+      "seconds": 0.8
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.8
+      "seconds": 0.9
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9
+      "seconds": 1.0
     },
     {
       "name": "공식 상품 (digimon.net)",
@@ -117,25 +116,67 @@
     },
     {
       "name": "루리웹 게임·애니",
-      "count": 0,
-      "errors": 3,
-      "seconds": 96.1,
-      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015?search_type=subject&search_key=디지몬) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015?search_type=subject&search_key=%EB%94%94%EC%A7%80%EB%AA%AC (Caused by Con"
+      "count": 24,
+      "errors": 0,
+      "seconds": 1.1
     },
     {
       "name": "아카라이브",
       "count": 0,
       "errors": 0,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.4
+      "seconds": 0.5
     }
   ],
   "feeds": [
+    {
+      "id": "e68c5e1ccad46bac0e7302ce277e9151",
+      "title": "[일본뉴스] 『디지몬 어드벤처』 반데몬과 다크 마스터즈 등이 대집결! 「DARK COLLECTION」 팝업",
+      "snippet": "『デジモンアドベンチャー』ヴァンデモンやダークマスターズらが大集結！「DARK COLLECTION」POP-UP ニコニコニュース",
+      "source": "ニコニコニュース",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96cEFzQWt2RUlKRkhwWDZkMVBlRjVURUdYcmc0TWtGYzRIb09veURkaUltT2dEWUU0eXpmZG9BdFdzcy1weXVrZko5bFRzU2NmTUZCUDZkTjNCWGtyRXJ5TGh3MURmMkRnVHVxVXgwbElSaUk?oc=5",
+      "image": null,
+      "timestamp": 1797674595,
+      "created_at": "2026-12-19 19:03",
+      "title_orig": "『デジモンアドベンチャー』ヴァンデモンやダークマスターズらが大集結！「DARK COLLECTION」POP-UP",
+      "title_ja": "『デジモンアドベンチャー』ヴァンデモンやダークマスターズらが大集結！「DARK COLLECTION」POP-UP"
+    },
+    {
+      "id": "64e5faf392694db4f9dbe7ac54699a9d",
+      "title": "[위키몬 신규] 엔젤 폴리스",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (Angel Police)입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/Angel_Police",
+      "image": null,
+      "timestamp": 1797673310,
+      "created_at": "2026-12-19 18:41",
+      "title_orig": "Angel Police"
+    },
+    {
+      "id": "ef9651de6c93cb62facaf658a2a71ab6",
+      "title": "[위키몬 신규] 팀 큐트 ♥",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (Team Cute ♥)입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/Team_Cute_%E2%99%A5",
+      "image": null,
+      "timestamp": 1797671485,
+      "created_at": "2026-12-19 18:11",
+      "title_orig": "Team Cute ♥"
+    },
     {
       "id": "0c533dedaf6329b1fb6f4cd3075a9604",
       "title": "[일본뉴스] 리마스터판 『디지몬 어드벤처』 제54화가 12월 20일 9시에 방송. 팬 투표 1위의 최종회 에피소드",
@@ -479,6 +520,21 @@
       "created_at": "2026-12-17 17:04",
       "title_orig": "デジタルモンスター 渡辺けんじ氏デザイン ヴィンテージ加工Tシャツ (全2種)",
       "title_ja": "デジタルモンスター 渡辺けんじ氏デザイン ヴィンテージ加工Tシャツ (全2種)"
+    },
+    {
+      "id": "9817303fcc5ed797266e390cf5f92d95",
+      "title": "[일본뉴스] 【디지몬 UP】 벨스타몬(SP Ver.)은 뽑아야 할까?",
+      "snippet": "【デジモンUP】ベルスターモン(SP Ver.)は引くべき？ GameWith",
+      "source": "GameWith",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1tdnRnRXc1bzAzRGY4UG9NQzFOMUkyOUJYVUNaVnBZOVlZeW15eDRsV2dkRHBMZ01nNzdKNmNhZ2IwMnNGRXg4YjcwLWg?oc=5",
+      "image": null,
+      "timestamp": 1797494251,
+      "created_at": "2026-12-17 16:57",
+      "title_orig": "【デジモンUP】ベルスターモン(SP Ver.)は引くべき？",
+      "title_ja": "【デジモンUP】ベルスターモン(SP Ver.)は引くべき？"
     },
     {
       "id": "85aac7f460ba6dd7e8b21610d47ba677",
