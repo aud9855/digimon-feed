@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21 04:03:59",
+  "last_updated": "2026-12-21 07:57:39",
   "total_count": 1112,
   "retention_days": 90,
   "sources": [
@@ -11,13 +11,13 @@
     },
     {
       "name": "Google News (EN)",
-      "count": 33,
+      "count": 32,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 1.6
     },
     {
       "name": "Google News (JA)",
-      "count": 35,
+      "count": 34,
       "errors": 0,
       "seconds": 1.6
     },
@@ -25,27 +25,27 @@
       "name": "루리웹 모형정보",
       "count": 32,
       "errors": 0,
-      "seconds": 1.7
+      "seconds": 2.3
     },
     {
       "name": "디시 디지몬",
       "count": 0,
       "errors": 1,
-      "seconds": 0.9,
+      "seconds": 1.0,
       "last_error": "DC digimon HTTP 403"
     },
     {
       "name": "디시 디지카",
       "count": 0,
       "errors": 1,
-      "seconds": 0.8,
+      "seconds": 1.0,
       "last_error": "DC tcg_digimon HTTP 404"
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 1.0
+      "seconds": 1.2
     },
     {
       "name": "WithTheWill",
@@ -58,67 +58,67 @@
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 0.2
+      "seconds": 0.3
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.6
+      "seconds": 0.5
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.4
+      "seconds": 0.5
     },
     {
       "name": "Instagram",
-      "count": 61,
+      "count": 63,
       "errors": 0,
-      "seconds": 2.7
+      "seconds": 3.0
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 1.0
+      "seconds": 0.9
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.8
+      "seconds": 0.9
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 1.5
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 32,
       "errors": 0,
-      "seconds": 2.0
+      "seconds": 2.3
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
-      "count": 23,
+      "count": 24,
       "errors": 0,
-      "seconds": 1.2
+      "seconds": 1.1
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 1.3
     },
     {
       "name": "루리웹 게임·애니",
-      "count": 26,
+      "count": 24,
       "errors": 0,
-      "seconds": 1.9
+      "seconds": 1.7
     },
     {
       "name": "아카라이브",
@@ -130,14 +130,14 @@
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.4
+      "seconds": 0.6
     }
   ],
   "feeds": [
     {
       "id": "94ac74bd440018ec252771aa97b96de9",
-      "title": "[해외뉴스] 디지몬의 90년대 오리지널 애니메이션 디자인이 사랑스러운 새로운 선택받은 아이들 코스프레 컬렉션과 함께 돌아온다",
-      "snippet": "Digimon’s Original ’90s Anime Designs Return With Adorable New DigiDestined Cosplay Collection Essential Japan",
+      "title": "[해외뉴스] 디지몬의 90년대 원작 애니메이션에서 영감을 받은 사랑스러운 새로운 '선택받은 아이들' 코스프레 컬렉션",
+      "snippet": "Digimon’s Original ’90s Anime Inspires Adorable New DigiDestined Cosplay Collection Essential Japan",
       "source": "Essential Japan",
       "source_badge": "해외뉴스",
       "category": "general",
@@ -146,7 +146,7 @@
       "image": null,
       "timestamp": 1797781980,
       "created_at": "2026-12-21 00:53",
-      "title_orig": "Digimon’s Original ’90s Anime Designs Return With Adorable New DigiDestined Cosplay Collection"
+      "title_orig": "Digimon’s Original ’90s Anime Inspires Adorable New DigiDestined Cosplay Collection"
     },
     {
       "id": "556bb69e4a979a7c26a037a35c0e047b",
@@ -2593,20 +2593,6 @@
       "title_orig": "Digimon Story: Time Stranger releases story trailer for A Hero’s Eternal Legacy DLC"
     },
     {
-      "id": "d6363662756bab214f11133d00fc7266",
-      "title": "[해외뉴스] 『디지몬 스토리 타임 스트레인저: 영웅의 유지』 '스토리 트레일러' 공개",
-      "snippet": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released Nintendo Life",
-      "source": "Nintendo Life",
-      "source_badge": "해외뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOWhZQmFEWEw3MUVPRktYd2NvZG5FWHBHUUVzQkZUeGxhU0dlcnZhckVrbGJ0RE9oa0F2OWhHUFU5ODlLSHAySDl1S25ramI1ZmUxNWN2WFlEVHNVNWU1UURyYW9NWGRKZEJMbEYxTjBEbmYxRGN6N21JNTVQU0JYWGlFSXpQZ3p6b1BEV2xoSUdrVDI1Y3JJNTdncGFpRGN5LWQzb3dta2N5TmlFdWZGSFcxTVBBQQ?oc=5",
-      "image": null,
-      "timestamp": 1797080400,
-      "created_at": "2026-12-12 22:00",
-      "title_orig": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released"
-    },
-    {
       "id": "8fd87518393c93bbfdb509555645e9d0",
       "title": "[일본뉴스] 『디지몬 세이버즈』 방영 20주년 기념 일러스트 공개, 전 48화 기간 한정 무료 배포 (코믹 나탈리)",
       "snippet": "「デジモンセイバーズ」放送20周年記念のイラスト公開、全48話を期間限定無料配信 (コミックナタリー) Yahoo!ニュース",
@@ -2799,6 +2785,20 @@
       "created_at": "2026-12-12 20:24",
       "title_orig": "『デジモンストーリー タイムストレンジャー』大型DLCの最新映像が公開。ガンマモン、ララモン、レオルモンなど登場キャラやデジモン一挙解禁",
       "title_ja": "『デジモンストーリー タイムストレンジャー』大型DLCの最新映像が公開。ガンマモン、ララモン、レオルモンなど登場キャラやデジモン一挙解禁"
+    },
+    {
+      "id": "d6363662756bab214f11133d00fc7266",
+      "title": "[해외뉴스] 『디지몬 스토리 타임 스트레인저: 영웅의 유지』 '스토리 트레일러' 공개",
+      "snippet": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released Nintendo Life",
+      "source": "Nintendo Life",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOWhZQmFEWEw3MUVPRktYd2NvZG5FWHBHUUVzQkZUeGxhU0dlcnZhckVrbGJ0RE9oa0F2OWhHUFU5ODlLSHAySDl1S25ramI1ZmUxNWN2WFlEVHNVNWU1UURyYW9NWGRKZEJMbEYxTjBEbmYxRGN6N21JNTVQU0JYWGlFSXpQZ3p6b1BEV2xoSUdrVDI1Y3JJNTdncGFpRGN5LWQzb3dta2N5TmlFdWZGSFcxTVBBQQ?oc=5",
+      "image": null,
+      "timestamp": 1797062400,
+      "created_at": "2026-12-12 17:00",
+      "title_orig": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released"
     },
     {
       "id": "43e23d15432f96c10cf0fd9d3772fce6",
