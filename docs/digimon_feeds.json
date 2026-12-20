@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21 00:02:29",
+  "last_updated": "2026-12-21 04:03:59",
   "total_count": 1112,
   "retention_days": 90,
   "sources": [
@@ -7,45 +7,45 @@
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.5
+      "seconds": 1.7
     },
     {
       "name": "Google News (EN)",
-      "count": 32,
+      "count": 33,
       "errors": 0,
-      "seconds": 1.5
+      "seconds": 1.4
     },
     {
       "name": "Google News (JA)",
       "count": 35,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 1.6
     },
     {
       "name": "루리웹 모형정보",
-      "count": 31,
+      "count": 32,
       "errors": 0,
-      "seconds": 2.0
+      "seconds": 1.7
     },
     {
       "name": "디시 디지몬",
       "count": 0,
       "errors": 1,
-      "seconds": 1.4,
+      "seconds": 0.9,
       "last_error": "DC digimon HTTP 403"
     },
     {
       "name": "디시 디지카",
       "count": 0,
       "errors": 1,
-      "seconds": 1.4,
+      "seconds": 0.8,
       "last_error": "DC tcg_digimon HTTP 404"
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 1.1
+      "seconds": 1.0
     },
     {
       "name": "WithTheWill",
@@ -64,25 +64,25 @@
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.4
+      "seconds": 0.6
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.5
+      "seconds": 0.4
     },
     {
       "name": "Instagram",
-      "count": 63,
+      "count": 61,
       "errors": 0,
-      "seconds": 2.8
+      "seconds": 2.7
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 0.8
+      "seconds": 1.0
     },
     {
       "name": "해외 애니 뉴스",
@@ -94,31 +94,31 @@
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.5
+      "seconds": 1.4
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 32,
       "errors": 0,
-      "seconds": 2.6
+      "seconds": 2.0
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
-      "count": 22,
+      "count": 23,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.2
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.4
     },
     {
       "name": "루리웹 게임·애니",
-      "count": 24,
+      "count": 26,
       "errors": 0,
-      "seconds": 2.7
+      "seconds": 1.9
     },
     {
       "name": "아카라이브",
@@ -130,10 +130,24 @@
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.6
+      "seconds": 0.4
     }
   ],
   "feeds": [
+    {
+      "id": "94ac74bd440018ec252771aa97b96de9",
+      "title": "[해외뉴스] 디지몬의 90년대 오리지널 애니메이션 디자인이 사랑스러운 새로운 선택받은 아이들 코스프레 컬렉션과 함께 돌아온다",
+      "snippet": "Digimon’s Original ’90s Anime Designs Return With Adorable New DigiDestined Cosplay Collection Essential Japan",
+      "source": "Essential Japan",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNHFhMW9jazdDMEYtTGc4MmdXaHZrQ0R3c2MwVTVhdEhrRU96ZzFXdzZTMnlZLVFPN0ZFX3NfT3M5RUdfdFU0UEpxUzU4VWRad3VreXZiUm94WjdJd3YxNFg0aHg4WnY4UVBJeHc1YkxCM3U0eUVPa0pFNDRUZW9NZ2Y5RnFJX1JGb29DTTBTVzI0LVV5elcwb3gyZlcwSnVSeXlCdDdmRXh0MmdPRFVYUUZpdXMzWHpJVEtvY1FUdndIZC1X?oc=5",
+      "image": null,
+      "timestamp": 1797781980,
+      "created_at": "2026-12-21 00:53",
+      "title_orig": "Digimon’s Original ’90s Anime Designs Return With Adorable New DigiDestined Cosplay Collection"
+    },
     {
       "id": "556bb69e4a979a7c26a037a35c0e047b",
       "title": "[해외뉴스] 디지몬 스토리 타임 스트레인저: 영웅의 영원한 유산 스토리 트레일러에서 유카와 감마몬을 소개한다",
@@ -147,19 +161,6 @@
       "timestamp": 1797760986,
       "created_at": "2026-12-20 19:03",
       "title_orig": "Digimon Story Time Stranger: A Hero's Eternal Legacy Story Trailer Introduces Yuka And Gammamon"
-    },
-    {
-      "id": "4c0b26cd715edb46096b7b091e8859d8",
-      "title": "[루리웹] [우리들이 선택한 베스트 어드벤처] 12월 27일 「디지몬 테이머즈」 방...",
-      "snippet": "루리웹 애니정보 디지몬 최신 소식입니다.",
-      "source": "루리웹 애니정보",
-      "source_badge": "루리웹",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://bbs.ruliweb.com/family/211/board/300015/read/2446918",
-      "image": null,
-      "timestamp": 1797730620,
-      "created_at": "2026-12-20 10:37"
     },
     {
       "id": "8ce87e7f286997242c75abb3bf440e85",
@@ -190,6 +191,19 @@
       "created_at": "2026-12-20 02:15",
       "title_orig": "デジモン新プロジェクト始動！謎のイラスト公開 『デジモンセイバーズ』20周年で記念絵＆全48話無料公開へ",
       "title_ja": "デジモン新プロジェクト始動！謎のイラスト公開 『デジモンセイバーズ』20周年で記念絵＆全48話無料公開へ"
+    },
+    {
+      "id": "4c0b26cd715edb46096b7b091e8859d8",
+      "title": "[루리웹] [우리들이 선택한 베스트 어드벤처] 12월 27일 「디지몬 테이머즈」 방...",
+      "snippet": "루리웹 애니정보 디지몬 최신 소식입니다.",
+      "source": "루리웹 애니정보",
+      "source_badge": "루리웹",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://bbs.ruliweb.com/family/211/board/300015/read/2446918",
+      "image": null,
+      "timestamp": 1797692400,
+      "created_at": "2026-12-20 00:00"
     },
     {
       "id": "62688ed3e475ba596c26aabb7c5a68d5",
@@ -2638,20 +2652,6 @@
       "title_ja": "『デジモンストーリー タイムストレンジャー』大型DLC「英雄の遺志」の最新映像にて、登場キャラやデジモンが一挙に公開"
     },
     {
-      "id": "43e23d15432f96c10cf0fd9d3772fce6",
-      "title": "[해외뉴스] 디지몬 스토리 타임 스트레인저: 영웅의 영원한 유산 스토리 트레일러 공개",
-      "snippet": "Digimon Story Time Stranger: A Hero's Eternal Legacy story trailer released RPG Site",
-      "source": "RPG Site",
-      "source_badge": "해외뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT3M0QTVqSi11N2U5NDA3MXZNUmRtSUxIUkVDUjIzWHdWY0Rhd2lFM1pkTXJKdmVFOGdPdVJCODNjdFlrd0ZkNmVITU1WMXNQQTVBOW9VaGo3UjdaSk1LaF9TaXdYWmZvMWFjaTJIdzBnTzJLRWlGcG5veEE0Q0JoRG83M0s0N3RXMFhJUjR0bWotWlpEei02Z3JoVENQQ3d3TVNHaHRqTmQ1WUJXVGQ5NmN5UQ?oc=5",
-      "image": null,
-      "timestamp": 1797076163,
-      "created_at": "2026-12-12 20:49",
-      "title_orig": "Digimon Story Time Stranger: A Hero's Eternal Legacy story trailer released"
-    },
-    {
       "id": "daf23cc5df7e557b879d29f1ce5fc7e4",
       "title": "[일본뉴스] 이미지·사진 | 디지몬 신 프로젝트 시동! 의문의 일러스트 공개 『디지몬 세이버즈』 20주년 기념 일러스트 & 전 48화 무료 공개 2번째 장",
       "snippet": "画像・写真 | デジモン新プロジェクト始動！謎のイラスト公開 『デジモンセイバーズ』20周年で記念絵＆全48話無料公開へ 2枚目 オリコンニュース",
@@ -2680,21 +2680,6 @@
       "created_at": "2026-12-12 20:39",
       "title_orig": "デジモン新プロジェクト始動！謎のイラスト公開 『デジモンセイバーズ』20周年で記念絵＆全48話無料公開へ (オリコン)",
       "title_ja": "デジモン新プロジェクト始動！謎のイラスト公開 『デジモンセイバーズ』20周年で記念絵＆全48話無料公開へ (オリコン)"
-    },
-    {
-      "id": "d7066fd07a9f0e9aba41f0e67b768880",
-      "title": "[일본뉴스] 디지몬 신 프로젝트 시동! 의문의 일러스트 공개 『디지몬 세이버즈』 20주년 기념화 & 전 48화 무료 공개 예정",
-      "snippet": "デジモン新プロジェクト始動!謎のイラスト公開 『デジモンセイバーズ』20周年で記念絵&全48話無料公開へ オリコンニュース",
-      "source": "オリコンニュース",
-      "source_badge": "일본뉴스",
-      "category": "game",
-      "category_name": "신작/공식속보",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ObXAxSGI2clFoRmFBLXBBaW83X3AwR2kwRHV5RFEzOXN4ZVdVWm8zZ0t5Q0pzc0g1bXJxZTZlaDVzaGNnTmpjdGR3QzN3R215Z1lqSWR3?oc=5",
-      "image": null,
-      "timestamp": 1797075540,
-      "created_at": "2026-12-12 20:39",
-      "title_orig": "デジモン新プロジェクト始動!謎のイラスト公開 『デジモンセイバーズ』20周年で記念絵&全48話無料公開へ",
-      "title_ja": "デジモン新プロジェクト始動!謎のイラスト公開 『デジモンセイバーズ』20周年で記念絵&全48話無料公開へ"
     },
     {
       "id": "47b5b946bdedf1e392910b3965c552fc",
@@ -2814,6 +2799,35 @@
       "created_at": "2026-12-12 20:24",
       "title_orig": "『デジモンストーリー タイムストレンジャー』大型DLCの最新映像が公開。ガンマモン、ララモン、レオルモンなど登場キャラやデジモン一挙解禁",
       "title_ja": "『デジモンストーリー タイムストレンジャー』大型DLCの最新映像が公開。ガンマモン、ララモン、レオルモンなど登場キャラやデジモン一挙解禁"
+    },
+    {
+      "id": "43e23d15432f96c10cf0fd9d3772fce6",
+      "title": "[해외뉴스] 디지몬 스토리 타임 스트레인저: 영웅의 영원한 유산 스토리 트레일러 공개",
+      "snippet": "Digimon Story Time Stranger: A Hero's Eternal Legacy story trailer released RPG Site",
+      "source": "RPG Site",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT3M0QTVqSi11N2U5NDA3MXZNUmRtSUxIUkVDUjIzWHdWY0Rhd2lFM1pkTXJKdmVFOGdPdVJCODNjdFlrd0ZkNmVITU1WMXNQQTVBOW9VaGo3UjdaSk1LaF9TaXdYWmZvMWFjaTJIdzBnTzJLRWlGcG5veEE0Q0JoRG83M0s0N3RXMFhJUjR0bWotWlpEei02Z3JoVENQQ3d3TVNHaHRqTmQ1WUJXVGQ5NmN5UQ?oc=5",
+      "image": null,
+      "timestamp": 1797062400,
+      "created_at": "2026-12-12 17:00",
+      "title_orig": "Digimon Story Time Stranger: A Hero's Eternal Legacy story trailer released"
+    },
+    {
+      "id": "d7066fd07a9f0e9aba41f0e67b768880",
+      "title": "[일본뉴스] 디지몬 신 프로젝트 시동! 의문의 일러스트 공개 『디지몬 세이버즈』 20주년 기념화 & 전 48화 무료 공개 예정",
+      "snippet": "デジモン新プロジェクト始動!謎のイラスト公開 『デジモンセイバーズ』20周年で記念絵&全48話無料公開へ オリコンニュース",
+      "source": "オリコンニュース",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ObXAxSGI2clFoRmFBLXBBaW83X3AwR2kwRHV5RFEzOXN4ZVdVWm8zZ0t5Q0pzc0g1bXJxZTZlaDVzaGNnTmpjdGR3QzN3R215Z1lqSWR3?oc=5",
+      "image": null,
+      "timestamp": 1797062400,
+      "created_at": "2026-12-12 17:00",
+      "title_orig": "デジモン新プロジェクト始動!謎のイラスト公開 『デジモンセイバーズ』20周年で記念絵&全48話無料公開へ",
+      "title_ja": "デジモン新プロジェクト始動!謎のイラスト公開 『デジモンセイバーズ』20周年で記念絵&全48話無料公開へ"
     },
     {
       "id": "37f6a6a72cf02df33a403a3bfa96d4b2",
@@ -15779,20 +15793,6 @@
       "timestamp": 1790037637,
       "created_at": "2026-09-22 09:40",
       "title_orig": "Digimon Beatbreak Anime Teases Final Episode with New Visual"
-    },
-    {
-      "id": "0ab6e8c6a56ec1ecfb592c27bc70778f",
-      "title": "[디지카] 사이버펑크 토너먼트 결과 | 에그맨 덱 빌더",
-      "snippet": "Cyberpunk Tournament Results | Egman Deck Builder Egman Deck Builder",
-      "source": "Egman Events",
-      "source_badge": "디지카",
-      "category": "card",
-      "category_name": "카드게임(TCG)",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ubzFWcjFYTHMtX1g1aVd0Mkt1UW9vbXAtM0h6YTVzX2dvSENFTE0yUTBBWWhSVEVraWl0U1RmV2xKTHczNFhtUGdVR1ZBYTI0UWtja19IMEdTZldObkRkcHhON3p5SEo0?oc=5",
-      "image": null,
-      "timestamp": 1790014818,
-      "created_at": "2026-09-22 03:20",
-      "title_orig": "Cyberpunk Tournament Results | Egman Deck Builder"
     },
     {
       "id": "93cfb36216af4fc9dd9fc863dc0b10d3",
