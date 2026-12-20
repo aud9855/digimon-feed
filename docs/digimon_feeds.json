@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-20 11:51:15",
-  "total_count": 1111,
+  "last_updated": "2026-12-20 17:52:35",
+  "total_count": 1109,
   "retention_days": 90,
   "sources": [
     {
@@ -13,7 +13,7 @@
       "name": "Google News (EN)",
       "count": 33,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 1.3
     },
     {
       "name": "Google News (JA)",
@@ -25,27 +25,27 @@
       "name": "루리웹 모형정보",
       "count": 32,
       "errors": 0,
-      "seconds": 1.7
+      "seconds": 7.3
     },
     {
       "name": "디시 디지몬",
       "count": 0,
       "errors": 1,
-      "seconds": 0.9,
+      "seconds": 1.0,
       "last_error": "DC digimon HTTP 403"
     },
     {
       "name": "디시 디지카",
       "count": 0,
       "errors": 1,
-      "seconds": 0.9,
+      "seconds": 1.1,
       "last_error": "DC tcg_digimon HTTP 404"
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 1.0
+      "seconds": 1.5
     },
     {
       "name": "WithTheWill",
@@ -64,25 +64,25 @@
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.6
+      "seconds": 0.5
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.5
+      "seconds": 0.4
     },
     {
       "name": "Instagram",
-      "count": 63,
+      "count": 61,
       "errors": 0,
-      "seconds": 2.4
+      "seconds": 2.6
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 0.8
+      "seconds": 0.9
     },
     {
       "name": "해외 애니 뉴스",
@@ -94,7 +94,7 @@
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.4
     },
     {
       "name": "공식 상품 (digimon.net)",
@@ -106,19 +106,19 @@
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 22,
       "errors": 0,
-      "seconds": 1.1
+      "seconds": 1.8
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.0
+      "seconds": 1.2
     },
     {
       "name": "루리웹 게임·애니",
-      "count": 25,
+      "count": 26,
       "errors": 0,
-      "seconds": 0.9
+      "seconds": 3.3
     },
     {
       "name": "아카라이브",
@@ -1617,6 +1617,21 @@
       "created_at": "2026-12-15 18:00",
       "title_orig": "【写真・画像 6/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
       "title_ja": "【写真・画像 6/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送"
+    },
+    {
+      "id": "700d80ce17cc5003b80075c4b7685d4f",
+      "title": "[일본뉴스] 【사진·이미지 3/11장】 디지몬 아오노아카시: 토에이 애니메이션 “수수께끼의 신작”은 「디지몬」이었다 시리즈 최초로 학원이 무대 내년 4월 4일부터 일요일 아침 방송",
+      "snippet": "【写真・画像 3/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送 MANTAN WEB",
+      "source": "MANTAN WEB",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBndWllY0NnNTRvTWhGX3BGcHFmblRzcnV2RTFRNnlsaGxIZ0VtYmhjQ2RwYVhMWUhCY21uc0Rzb3VUSENXRnl2Y3NfYXRpaGxqUHZZWHdTTkRRN1d2OWRUUVE2emlucHdYRmhqZTZJaS1LU29GTFlWMG5iRlF4dw?oc=5",
+      "image": null,
+      "timestamp": 1797325200,
+      "created_at": "2026-12-15 18:00",
+      "title_orig": "【写真・画像 3/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
+      "title_ja": "【写真・画像 3/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送"
     },
     {
       "id": "21a88d73028c14b5b3b407228019843a",
@@ -15735,46 +15750,6 @@
       "timestamp": 1790014818,
       "created_at": "2026-09-22 03:20",
       "title_orig": "Cyberpunk Tournament Results | Egman Deck Builder"
-    },
-    {
-      "id": "6a1c40604513cde450af98321c5ae41c",
-      "title": "[해외뉴스] 애니메이션 디지몬 비트브레이크, 신규 비주얼로 최종회 예고",
-      "snippet": "DIGIMON BEATBREAK Anime Teases Final Episode with New Visual Crunchyroll",
-      "source": "Crunchyroll",
-      "source_badge": "해외뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQWkweThjT1RhVm9yWndZMUt0WXNaRzRyMEc5T0s0YVBlVldtOGt2bWN5RUx6c2IteU9ta0RzOHB6VVh6THNDUHpJVzNKWEhGendXdjJINE8yS0NfcVNKdGNqQ2czM1J0LU5WVF9uT2xuaFFTa0FUdERsWXhsMHpvVzZ0aEZpaTdVTGhwb3pIc1V3UzRBNEhnS19n?oc=5",
-      "image": null,
-      "timestamp": 1789974000,
-      "created_at": "2026-09-21 16:00",
-      "title_orig": "DIGIMON BEATBREAK Anime Teases Final Episode with New Visual"
-    },
-    {
-      "id": "fd8173045d3ebe93572a681b004751ed",
-      "title": "[인스타] #디지몬 극장판 2주차 특전 간단 정리✨️ 🔥극장별로 나누는 건 상술 아니냐고요🔥 ➕️ 모바일, 실물 티켓 모두 가능!⭐️ (실물 티켓은 ‘최초 출력한 지류 티켓’만 인정!) ➕️ 계정당 최대 2매 제한!⭐️ (메가 매니아 멤버십만 최대 4매 가능!) 디지몬 극장판 2주차 특전으로",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jWEV5UF8xMW1felJXYmVmcS02dlpVOWVIMEtHT0hQS1hLYjZOc1hGMWFRYkZJMkdVYV82UHRERVcwemNpYkdENGxwc3Vxc2o1SlE?oc=5",
-      "image": null,
-      "timestamp": 1789974000,
-      "created_at": "2026-09-21 16:00"
-    },
-    {
-      "id": "b568228de1300a73823f1353282d59c2",
-      "title": "[디지카] 이벤트 - 디지몬 카드 게임 월드 챔피언십 26-27 SEASON 2 카드샵 예선",
-      "snippet": "이벤트 - 디지몬 카드 게임 월드 챔피언십 26-27 SEASON 2 카드샵 예선 디지몬 카드 게임",
-      "source": "공식 디지카KR",
-      "source_badge": "디지카",
-      "category": "card",
-      "category_name": "카드게임(TCG)",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aaGRFbEVsUUhHOFVoc3AzYXNpTlZIbm8zS1h6UGh2WV81c05GLUh3VGF2d3l3THdfQlEyR1dPWWRPWFVESk9iTTN6eHNJdw?oc=5",
-      "image": null,
-      "timestamp": 1789966440,
-      "created_at": "2026-09-21 13:54"
     },
     {
       "id": "93cfb36216af4fc9dd9fc863dc0b10d3",
