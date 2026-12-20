@@ -1,19 +1,19 @@
 {
-  "last_updated": "2026-12-20 08:41:39",
-  "total_count": 1109,
+  "last_updated": "2026-12-20 11:51:15",
+  "total_count": 1111,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 1.5
     },
     {
       "name": "Google News (EN)",
-      "count": 32,
+      "count": 33,
       "errors": 0,
-      "seconds": 1.5
+      "seconds": 1.4
     },
     {
       "name": "Google News (JA)",
@@ -23,30 +23,29 @@
     },
     {
       "name": "루리웹 모형정보",
-      "count": 0,
-      "errors": 4,
-      "seconds": 128.1,
-      "last_error": "Ruliweb (디지바이스) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017?search_type=subject&search_key=%EB%94%94%EC%A7%80%EB%B0%94%EC%9D%B4%EC%8A%A4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=44"
+      "count": 32,
+      "errors": 0,
+      "seconds": 1.7
     },
     {
       "name": "디시 디지몬",
       "count": 0,
       "errors": 1,
-      "seconds": 0.7,
+      "seconds": 0.9,
       "last_error": "DC digimon HTTP 403"
     },
     {
       "name": "디시 디지카",
       "count": 0,
       "errors": 1,
-      "seconds": 0.6,
+      "seconds": 0.9,
       "last_error": "DC tcg_digimon HTTP 404"
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 0.9
+      "seconds": 1.0
     },
     {
       "name": "WithTheWill",
@@ -59,49 +58,49 @@
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.5
+      "seconds": 0.6
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.4
+      "seconds": 0.5
     },
     {
       "name": "Instagram",
-      "count": 62,
+      "count": 63,
       "errors": 0,
-      "seconds": 2.5
+      "seconds": 2.4
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9
+      "seconds": 0.8
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9
+      "seconds": 0.8
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9
+      "seconds": 1.3
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 32,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 2.1
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
@@ -113,29 +112,56 @@
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.2
+      "seconds": 1.0
     },
     {
       "name": "루리웹 게임·애니",
-      "count": 0,
-      "errors": 3,
-      "seconds": 96.1,
-      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015?search_type=subject&search_key=디지몬) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015?search_type=subject&search_key=%EB%94%94%EC%A7%80%EB%AA%AC (Caused by Con"
+      "count": 25,
+      "errors": 0,
+      "seconds": 0.9
     },
     {
       "name": "아카라이브",
       "count": 0,
       "errors": 0,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.4
+      "seconds": 0.5
     }
   ],
   "feeds": [
+    {
+      "id": "4c0b26cd715edb46096b7b091e8859d8",
+      "title": "[루리웹] [우리들이 선택한 베스트 어드벤처] 12월 27일 「디지몬 테이머즈」 방...",
+      "snippet": "루리웹 애니정보 디지몬 최신 소식입니다.",
+      "source": "루리웹 애니정보",
+      "source_badge": "루리웹",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://bbs.ruliweb.com/family/211/board/300015/read/2446918",
+      "image": null,
+      "timestamp": 1797730620,
+      "created_at": "2026-12-20 10:37"
+    },
+    {
+      "id": "8ce87e7f286997242c75abb3bf440e85",
+      "title": "[일본뉴스] 장난기 넘치고 귀여운 앉은 모습으로 소프비 피규어화! 『디지몬 어드벤처 02』 브이몬이 반프레스토의 「SOFVIMATES」 시리즈에 등장!",
+      "snippet": "やんちゃで可愛い座り姿でソフビフィギュア化！『デジモンアドベンチャー02』ブイモンがバンプレストの「SOFVIMATES」シリーズに登場！ 電撃ホビーウェブ",
+      "source": "電撃ホビーウェブ",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoZnNJM1ZHMUpFd0ZNUTdVYVBnUTFDUlc5bEpNcW5ld1VySUlkSEVIc0Z2TkRhZGVqaDZobjhOXy14YnF5akl1VHVFX3R4WkY3?oc=5",
+      "image": null,
+      "timestamp": 1797728537,
+      "created_at": "2026-12-20 10:02",
+      "title_orig": "やんちゃで可愛い座り姿でソフビフィギュア化！『デジモンアドベンチャー02』ブイモンがバンプレストの「SOFVIMATES」シリーズに登場！",
+      "title_ja": "やんちゃで可愛い座り姿でソフビフィギュア化！『デジモンアドベンチャー02』ブイモンがバンプレストの「SOFVIMATES」シリーズに登場！"
+    },
     {
       "id": "62688ed3e475ba596c26aabb7c5a68d5",
       "title": "[일본뉴스] 점페스 행사장에 「메가하우스」 신작 피규어가 다수 전시! 【원피스, 나루토, 히로아카, 은혼, 디지몬 등／점프 페스타 2027】 – Hobby JAPAN Web",
@@ -3353,21 +3379,6 @@
       "title_ja": "#『デジモン』シリーズ の検索結果(9件)"
     },
     {
-      "id": "73fa02888fd00c3c3aa902a05773cc20",
-      "title": "[하비뉴스] 그레이몬과 피요몬 등을 도트 디자인으로 입체화! 『디지몬』 도트 피규어 참 시리즈 제2탄이 가샤폰에 등장!",
-      "snippet": "グレイモンやピヨモンなどをドットデザインで立体化！『デジモン』のドットフィギュアチャームシリーズ第2弾がガシャポンに登場！ 電撃ホビーウェブ",
-      "source": "전격하비",
-      "source_badge": "하비뉴스",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpTzJTazhXODduTEpBeTdRMFIyNHRnaUZxQy1QLWtBYnpQd0xjTE4zZkZhckROdnEyaFY3YzI3UjBtQUlUbThDUDRicDJLaVdz?oc=5",
-      "image": null,
-      "timestamp": 1796810400,
-      "created_at": "2026-12-09 19:00",
-      "title_orig": "グレイモンやピヨモンなどをドットデザインで立体化！『デジモン』のドットフィギュアチャームシリーズ第2弾がガシャポンに登場！",
-      "title_ja": "グレイモンやピヨモンなどをドットデザインで立体化！『デジモン』のドットフィギュアチャームシリーズ第2弾がガシャポンに登場！"
-    },
-    {
       "id": "9bf6955073c4e35d0c6b94dbae488599",
       "title": "[일본뉴스] 「디지몬 테이머즈」 레나몬＆마키노 루키의 늠름한 자태가 피규어로! 카드 슬래시 장면도 재현할 수 있는 2체 세트가 재판(인사이드)",
       "snippet": "「デジモンテイマーズ」レナモン＆牧野留姫の凛々しい立ち姿がフィギュアに！カードスラッシュのシーンも再現できる2体セットが再販（インサイド） Yahoo!ニュース",
@@ -3381,6 +3392,21 @@
       "created_at": "2026-12-09 17:50",
       "title_orig": "「デジモンテイマーズ」レナモン＆牧野留姫の凛々しい立ち姿がフィギュアに！カードスラッシュのシーンも再現できる2体セットが再販（インサイド）",
       "title_ja": "「デジモンテイマーズ」レナモン＆牧野留姫の凛々しい立ち姿がフィギュアに！カードスラッシュのシーンも再現できる2体セットが再販（インサイド）"
+    },
+    {
+      "id": "73fa02888fd00c3c3aa902a05773cc20",
+      "title": "[하비뉴스] 그레이몬과 피요몬 등을 도트 디자인으로 입체화! 『디지몬』 도트 피규어 참 시리즈 제2탄이 가샤폰에 등장!",
+      "snippet": "グレイモンやピヨモンなどをドットデザインで立体化！『デジモン』のドットフィギュアチャームシリーズ第2弾がガシャポンに登場！ 電撃ホビーウェブ",
+      "source": "전격하비",
+      "source_badge": "하비뉴스",
+      "category": "figure",
+      "category_name": "피규어/굿즈",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpTzJTazhXODduTEpBeTdRMFIyNHRnaUZxQy1QLWtBYnpQd0xjTE4zZkZhckROdnEyaFY3YzI3UjBtQUlUbThDUDRicDJLaVdz?oc=5",
+      "image": null,
+      "timestamp": 1796803200,
+      "created_at": "2026-12-09 17:00",
+      "title_orig": "グレイモンやピヨモンなどをドットデザインで立体化！『デジモン』のドットフィギュアチャームシリーズ第2弾がガシャポンに登場！",
+      "title_ja": "グレイモンやピヨモンなどをドットデザインで立体化！『デジモン』のドットフィギュアチャームシリーズ第2弾がガシャポンに登場！"
     },
     {
       "id": "852a6e8b3bd4658877c16f144ffc9b1b",
