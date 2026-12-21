@@ -1,89 +1,88 @@
 {
-  "last_updated": "2026-12-21 17:10:24",
-  "total_count": 1115,
+  "last_updated": "2026-12-22 03:23:54",
+  "total_count": 1127,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.5
     },
     {
       "name": "Google News (EN)",
-      "count": 32,
+      "count": 33,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 3.8
     },
     {
       "name": "Google News (JA)",
       "count": 34,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.7
     },
     {
       "name": "루리웹 모형정보",
-      "count": 0,
-      "errors": 4,
-      "seconds": 128.1,
-      "last_error": "Ruliweb (디지바이스) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017?search_type=subject&search_key=%EB%94%94%EC%A7%80%EB%B0%94%EC%9D%B4%EC%8A%A4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=44"
+      "count": 32,
+      "errors": 0,
+      "seconds": 1.6
     },
     {
       "name": "디시 디지몬",
       "count": 0,
       "errors": 1,
-      "seconds": 0.6,
+      "seconds": 0.8,
       "last_error": "DC digimon HTTP 403"
     },
     {
       "name": "디시 디지카",
       "count": 0,
       "errors": 1,
-      "seconds": 0.5,
+      "seconds": 0.8,
       "last_error": "DC tcg_digimon HTTP 404"
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 0.8
+      "seconds": 0.9
     },
     {
       "name": "WithTheWill",
       "count": 0,
       "errors": 1,
-      "seconds": 0.1,
+      "seconds": 0.2,
       "last_error": "WithTheWill crawling failed: 403 Client Error: Forbidden for url: https://withthewill.net/forums/announcements-and-news.10/index.rss"
     },
     {
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.5
+      "seconds": 0.6
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.4
+      "seconds": 0.5
     },
     {
       "name": "Instagram",
-      "count": 62,
+      "count": 64,
       "errors": 0,
-      "seconds": 5.5
+      "seconds": 3.0
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 0.8
+      "seconds": 1.0
     },
     {
       "name": "해외 애니 뉴스",
@@ -95,38 +94,37 @@
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9
+      "seconds": 1.0
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 32,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 1.7
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
-      "count": 24,
+      "count": 22,
       "errors": 0,
-      "seconds": 1.1
+      "seconds": 1.3
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.1
+      "seconds": 1.5
     },
     {
       "name": "루리웹 게임·애니",
-      "count": 0,
-      "errors": 3,
-      "seconds": 96.1,
-      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015?search_type=subject&search_key=디지몬) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015?search_type=subject&search_key=%EB%94%94%EC%A7%80%EB%AA%AC (Caused by Con"
+      "count": 24,
+      "errors": 0,
+      "seconds": 1.3
     },
     {
       "name": "아카라이브",
       "count": 0,
       "errors": 0,
-      "seconds": 0.4
+      "seconds": 0.2
     },
     {
       "name": "네이버 게임",
@@ -136,6 +134,105 @@
     }
   ],
   "feeds": [
+    {
+      "id": "a2eaac491711b4b28d7596e3e1003bd6",
+      "title": "[위키몬 신규] BT27-086 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (BT27-086 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/BT27-086_%28DCG%29",
+      "image": null,
+      "timestamp": 1797876161,
+      "created_at": "2026-12-22 03:02",
+      "title_orig": "BT27-086 (DCG)"
+    },
+    {
+      "id": "fceb0c36dac51b7d1f602fd938e4ed2c",
+      "title": "[위키몬 신규] BT27-018 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (BT27-018 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/BT27-018_%28DCG%29",
+      "image": null,
+      "timestamp": 1797874595,
+      "created_at": "2026-12-22 02:36",
+      "title_orig": "BT27-018 (DCG)"
+    },
+    {
+      "id": "aabc8aaf049d24b79568ab5b6eb29b0f",
+      "title": "[위키몬 신규] BT27-014 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (BT27-014 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/BT27-014_%28DCG%29",
+      "image": null,
+      "timestamp": 1797870326,
+      "created_at": "2026-12-22 01:25",
+      "title_orig": "BT27-014 (DCG)"
+    },
+    {
+      "id": "8cf4e38b298e4bd09469afda21788da7",
+      "title": "[위키몬 신규] BT27-011 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (BT27-011 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/BT27-011_%28DCG%29",
+      "image": null,
+      "timestamp": 1797868211,
+      "created_at": "2026-12-22 00:50",
+      "title_orig": "BT27-011 (DCG)"
+    },
+    {
+      "id": "a1842daf642f7c63ca99aed2a16f4b49",
+      "title": "[위키몬 신규] BT27-006 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (BT27-006 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/BT27-006_%28DCG%29",
+      "image": null,
+      "timestamp": 1797866925,
+      "created_at": "2026-12-22 00:28",
+      "title_orig": "BT27-006 (DCG)"
+    },
+    {
+      "id": "b16a3d7e90d054adbd66f55884569e30",
+      "title": "[해외뉴스] 디지몬 월드 더스크 - 리뷰",
+      "snippet": "Digimon World Dusk - Review IGN Southeast Asia",
+      "source": "IGN Southeast Asia",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fOVhrS1l6LTJXcDBmYW44SGE3R0hSekVGSFRVVXI3OGN2dTlXeXBId1pCYWhHU2gyQVBVd0VtNXE4dEhjZVhPZ19JQ04zZTZfSDU1alZTOEM1QzZDRDBxbk5MSUliSzNqUWRvUjBoR0RvSE1aZS1yd2Q1bw?oc=5",
+      "image": null,
+      "timestamp": 1797850985,
+      "created_at": "2026-12-21 20:03",
+      "title_orig": "Digimon World Dusk - Review"
+    },
+    {
+      "id": "a51b329b0fecb48baa53c08ff098271d",
+      "title": "[일본뉴스] 마감 임박! 즉시 완판된 「디지몬」 「다마고치」 30주년 축하 기념 세트가 2차 예약 중 (인사이드)",
+      "snippet": "締切ギリギリ！即完売の「デジモン」「たまごっち」祝30周年記念セットが2次予約中 (インサイド) Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeGxIRmJZcEJ2ejh6LUpsZTd2Ym41SVhqN1dpd1lvUVNiOXFHbHBrTHJFTDNURlpxUWIzWWpudWpNRHBrV0htRHY2SkduXzMtcmpCR0FGbGRLSVZQUnFLcXpfODZobUdGQUZIRnZfLUMtRkI3Z29JYV95MWozWUFLWE9oV3BleDluSW5zN2VB?oc=5",
+      "image": null,
+      "timestamp": 1797841472,
+      "created_at": "2026-12-21 17:24",
+      "title_orig": "締切ギリギリ！即完売の「デジモン」「たまごっち」祝30周年記念セットが2次予約中 (インサイド)",
+      "title_ja": "締切ギリギリ！即完売の「デジモン」「たまごっち」祝30周年記念セットが2次予約中 (インサイド)"
+    },
     {
       "id": "0a62e05ca9adc9a2a94e3e3e86f2296e",
       "title": "[일본뉴스] 마감 직전! 순식간에 매진된 '디지몬' '다마고치' 축 30주년 기념 세트가 2차 예약 접수 중 (인사이드)",
@@ -150,6 +247,21 @@
       "created_at": "2026-12-21 15:30",
       "title_orig": "締切ギリギリ！即完売の「デジモン」「たまごっち」祝30周年記念セットが2次予約中（インサイド）",
       "title_ja": "締切ギリギリ！即完売の「デジモン」「たまごっち」祝30周年記念セットが2次予約中（インサイド）"
+    },
+    {
+      "id": "5ccba7b3cdb2ce71a026b1d02a090368",
+      "title": "[일본뉴스] 마감 임박! 즉시 완판된 「디지몬」 「다마고치」 30주년 축하 기념 세트가 2차 예약 중",
+      "snippet": "締切ギリギリ！即完売の「デジモン」「たまごっち」祝30周年記念セットが2次予約中 インサイド",
+      "source": "インサイド",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JNG93d3VWNUg3bDNSMXB2YW5PMkhMWHEwNDBGZDRhT2FSMjZ5ZDFPODk2eWFmeXdscl9ONEJKYzBMdWZSZzdXTDR1VXpMb2E1V25rODYwaUJObHgwU2Rpd3JycWFqMlNyWGc?oc=5",
+      "image": null,
+      "timestamp": 1797834603,
+      "created_at": "2026-12-21 15:30",
+      "title_orig": "締切ギリギリ！即完売の「デジモン」「たまごっち」祝30周年記念セットが2次予約中",
+      "title_ja": "締切ギリギリ！即完売の「デジモン」「たまごっち」祝30周年記念セットが2次予約中"
     },
     {
       "id": "95515310e5328930b22cd35e564ff2dc",
@@ -177,6 +289,19 @@
       "timestamp": 1797781980,
       "created_at": "2026-12-21 00:53",
       "title_orig": "Digimon’s Original ’90s Anime Inspires Adorable New DigiDestined Cosplay Collection"
+    },
+    {
+      "id": "cc9026ad2ed8d2cb2febeca91349567d",
+      "title": "[루리웹] 오늘은 디지몬 세이버즈 OP 히라리 발매 20주년🎉",
+      "snippet": "루리웹 애니정보 디지몬 최신 소식입니다.",
+      "source": "루리웹 애니정보",
+      "source_badge": "루리웹",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://bbs.ruliweb.com/family/211/board/300015/read/2447051",
+      "image": null,
+      "timestamp": 1797778800,
+      "created_at": "2026-12-21 00:00"
     },
     {
       "id": "556bb69e4a979a7c26a037a35c0e047b",
@@ -307,6 +432,19 @@
       "created_at": "2026-12-19 17:02",
       "title_orig": "デジモンビートブレイク 第48話あらすじと先行カット公開 東映アニメーション",
       "title_ja": "デジモンビートブレイク 第48話あらすじと先行カット公開 東映アニメーション"
+    },
+    {
+      "id": "bb0f62de0f092c5200b3a1ff202130b4",
+      "title": "[인스타] . 🌟 원형 첫 공개 📌 디지몬 어드벤처 💕 ✔️ 오챠토모 시리즈 & 피타큐트 시리즈 🎪 점프 페스타 2027에서 원형 전시 중 ✅ 일본에서 발표된 정보로, 예약 일정은 국내외 사정에 따라 변동될 수 있습니다. #메가하우스공식몰 #베스트하비 #디지몬어드벤처",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "figure",
+      "category_name": "피규어/굿즈",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWT292SVRVQWZLZllFVF9ObFpsME1TbGF6MjZiQWZVVW9Tdl9oNzFtelFqanhaZWFMWnFOMXU2cW5yNnNsSFRENUpRbldwWG45REE?oc=5",
+      "image": null,
+      "timestamp": 1797651388,
+      "created_at": "2026-12-19 12:36"
     },
     {
       "id": "0c533dedaf6329b1fb6f4cd3075a9604",
@@ -513,8 +651,8 @@
     },
     {
       "id": "531b14f5fb0574bcd0aae25864698e74",
-      "title": "[일본뉴스] 2026년 12월 26일(토)부터 『디지몬 어드벤처 POP-UP SHOP 〜DARK COLLECTION〜』이 키디랜드 하라주쿠점・오사카 우메다점에서 개최 결정!! | 주식회사 ClaN Entertainment의 보도자료",
-      "snippet": "2026年12月26日(土)より『デジモンアドベンチャー POP-UP SHOP 〜DARK COLLECTION〜』がキデイランド原宿店・大阪梅田店で開催決定！！ | 株式会社ClaN Entertainmentのプレスリリース PR T",
+      "title": "[일본뉴스] 2026년 12월 26일(토)부터 『디지몬 어드벤처 POP-UP SHOP ~DARK COLLECTION~』이 키디랜드 하라주쿠점・오사카 우메다점에서 개최 결정!!",
+      "snippet": "2026年12月26日(土)より『デジモンアドベンチャー POP-UP SHOP 〜DARK COLLECTION〜』がキデイランド原宿店・大阪梅田店で開催決定！！ PR TIMES",
       "source": "PR TIMES",
       "source_badge": "일본뉴스",
       "category": "general",
@@ -523,8 +661,8 @@
       "image": null,
       "timestamp": 1797580802,
       "created_at": "2026-12-18 17:00",
-      "title_orig": "2026年12月26日(土)より『デジモンアドベンチャー POP-UP SHOP 〜DARK COLLECTION〜』がキデイランド原宿店・大阪梅田店で開催決定！！ | 株式会社ClaN Entertainmentのプレスリリース",
-      "title_ja": "2026年12月26日(土)より『デジモンアドベンチャー POP-UP SHOP 〜DARK COLLECTION〜』がキデイランド原宿店・大阪梅田店で開催決定！！ | 株式会社ClaN Entertainmentのプレスリリース"
+      "title_orig": "2026年12月26日(土)より『デジモンアドベンチャー POP-UP SHOP 〜DARK COLLECTION〜』がキデイランド原宿店・大阪梅田店で開催決定！！",
+      "title_ja": "2026年12月26日(土)より『デジモンアドベンチャー POP-UP SHOP 〜DARK COLLECTION〜』がキデイランド原宿店・大阪梅田店で開催決定！！"
     },
     {
       "id": "b8afe6da9b9fab7a94efe4298873b527",
@@ -543,8 +681,8 @@
     {
       "id": "7774f76622a0fb9b2e1c80eceb166ff0",
       "title": "[해외뉴스] 디지몬 크레스트 아줄 성우진: 이노우에 마리나가 디지몬 역을 맡는다",
-      "snippet": "Digimon Crest Azul Voice Cast: Marina Inoue Plays a Digimon Voice Over Herald",
-      "source": "Voice Over Herald",
+      "snippet": "Digimon Crest Azul Voice Cast: Marina Inoue Plays a Digimon voiceoverherald.com",
+      "source": "voiceoverherald.com",
       "source_badge": "해외뉴스",
       "category": "general",
       "category_name": "일반/뉴스",
@@ -1587,6 +1725,21 @@
       "title_ja": "【デジモン30周年記念作品】TVアニメシリーズ第11作目がついに始動！『デジモンアオノアカシ』2027年4月4日（日）より放送開始！"
     },
     {
+      "id": "568713d1359f1fee29e112490d853e42",
+      "title": "[일본뉴스] 【디지몬 30주년 기념 작품】 TV 애니메이션 시리즈 제11편이 마침내 시동! 『디지몬 아오노아카시』 2027년 4월 4일(일)부터 방영 시작! | 토에이 애니메이션 주식회사의 보도자료",
+      "snippet": "【デジモン30周年記念作品】TVアニメシリーズ第11作目がついに始動！『デジモンアオノアカシ』2027年4月4日（日）より放送開始！ | 東映アニメーション株式会社のプレスリリース PR TIMES",
+      "source": "PR TIMES",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vdzVjOFNTVWVyaVBDbWVNdHVDVXYyejJQV0E0aTRtTTlSelRNSGlUX0prOXk5VmF3RXRHcGhGczkwdFFLSVJJclEzUnAwR1lfLWMya19DTjcwRkFPWF9aVDhyRHlKa3duOENj?oc=5",
+      "image": null,
+      "timestamp": 1797325201,
+      "created_at": "2026-12-15 18:00",
+      "title_orig": "【デジモン30周年記念作品】TVアニメシリーズ第11作目がついに始動！『デジモンアオノアカシ』2027年4月4日（日）より放送開始！ | 東映アニメーション株式会社のプレスリリース",
+      "title_ja": "【デジモン30周年記念作品】TVアニメシリーズ第11作目がついに始動！『デジモンアオノアカシ』2027年4月4日（日）より放送開始！ | 東映アニメーション株式会社のプレスリリース"
+    },
+    {
       "id": "dc29d508950220a3354263192e6617a4",
       "title": "[일본뉴스] 시리즈 첫 학원물 신작 TV 애니메이션 『디지몬 아오노아카시』 27년 4월 방송 개시 메인 캐스트로 카와시마 레이지, 이노우에 마리나, 와카야마 시온, 하야미 사오리",
       "snippet": "シリーズ初の学園もの 新作TVアニメ「デジモンアオノアカシ」27年4月放送開始 メインキャストに川島零士、井上麻里奈、若山詩音、早見沙織 アニメハック",
@@ -2312,6 +2465,19 @@
       "title_ja": "アニメ『デジモンセイバーズ』全48話が期間限定で無料配信。20周年を記念した描き下ろしイラスト、メインスタッフインタビュー解禁"
     },
     {
+      "id": "2fbc14dcd686f0ec208cf9cf32e4ba9e",
+      "title": "그 시절 ‘선택받은 아이들’ 모여라…역대 디지몬 총출동 [르포]",
+      "snippet": "그 시절 ‘선택받은 아이들’ 모여라…역대 디지몬 총출동 [르포] 매일경제",
+      "source": "매일경제",
+      "source_badge": "뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OQmpjM2drQ0Z1alk5NHVTYWJYZHBndEVUQnRfUUR4elBWTGQwdHIyVWNRX3YyRnlfdV9DemRJTzJGcXhBOWZDenptT3FiejhzZXMwUQ?oc=5",
+      "image": null,
+      "timestamp": 1797148800,
+      "created_at": "2026-12-13 17:00"
+    },
+    {
       "id": "3c5a8089c4f69d090b482fbdd891c3f0",
       "title": "[일본뉴스] 「디지몬」 도트 피규어 참이 감성 자극! 그레이몬과 파타몬 등 전 6종, 로고 플레이트의 더블 참 사양 (인사이드)",
       "snippet": "「デジモン」ドットフィギュアチャームがエモい！グレイモンやパタモンなど全6種、ロゴプレートのWチャーム仕様 (インサイド) Yahoo!ニュース",
@@ -2385,19 +2551,6 @@
       "created_at": "2026-12-13 10:15",
       "title_orig": "2027年配信予定 大型DLC 『デジモンストーリー タイムストレンジャー 英雄の遺志』ストーリートレーラー公開！",
       "title_ja": "2027年配信予定 大型DLC 『デジモンストーリー タイムストレンジャー 英雄の遺志』ストーリートレーラー公開！"
-    },
-    {
-      "id": "2fbc14dcd686f0ec208cf9cf32e4ba9e",
-      "title": "그 시절 ‘선택받은 아이들’ 모여라…역대 디지몬 총출동 [르포]",
-      "snippet": "그 시절 ‘선택받은 아이들’ 모여라…역대 디지몬 총출동 [르포] 매일경제",
-      "source": "매일경제",
-      "source_badge": "뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OQmpjM2drQ0Z1alk5NHVTYWJYZHBndEVUQnRfUUR4elBWTGQwdHIyVWNRX3YyRnlfdV9DemRJTzJGcXhBOWZDenptT3FiejhzZXMwUQ?oc=5",
-      "image": null,
-      "timestamp": 1797119706,
-      "created_at": "2026-12-13 08:55"
     },
     {
       "id": "de8bf9980028c79a0b837f26806146fd",
@@ -3097,6 +3250,19 @@
       "image": null,
       "timestamp": 1796990787,
       "created_at": "2026-12-11 21:06"
+    },
+    {
+      "id": "df92c1391cab04870eb3a05bf4277dab",
+      "title": "[인스타] ★최신 카드 소개★ 12월 23일 발매 예정인 『DAWN OF LIBERATOR』의 최신 카드를 소개합니다. 오늘 공개할 카드는 「라그나몬」입니다. https://digimoncard.co.kr/ #디지몬카드게임 #디지몬 #デジカ #DigimonCardGame",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "figure",
+      "category_name": "피규어/굿즈",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oc0NNYXNmWnNDNVV5Z3NXUHFkNTV4OHhVVU94QWwyUWU5V044TUZzSlBfVzJFWXRfbFBMdDdZQ0ZoY01VQnY2TmIyanJ1WEMyWGc?oc=5",
+      "image": null,
+      "timestamp": 1796987382,
+      "created_at": "2026-12-11 20:09"
     },
     {
       "id": "7032ec0e97697dafca975a41b812dde5",
@@ -4690,6 +4856,19 @@
       "image": null,
       "timestamp": 1795997352,
       "created_at": "2026-11-30 09:09"
+    },
+    {
+      "id": "f686f7f6914ea337c12d36eca841dac9",
+      "title": "[디지카] 상품정보 - 엑스트라 부스터 DAWN OF LIBERATOR【EXK-11】",
+      "snippet": "상품정보 - 엑스트라 부스터 DAWN OF LIBERATOR【EXK-11】 디지몬 카드 게임",
+      "source": "공식 디지카KR",
+      "source_badge": "디지카",
+      "category": "card",
+      "category_name": "카드게임(TCG)",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Bb1J1X2I0V1EwWmltei1NX3BrVFB0ZGdPeWVaYkZWbFRBLUJGaHNQeHBMR3VGemQ3Rzg1SVVzdjdENjZNMlNKalkxNU1VOEhNYXc?oc=5",
+      "image": null,
+      "timestamp": 1795987605,
+      "created_at": "2026-11-30 06:26"
     },
     {
       "id": "ac74793bb84036e1c0fdcd82e5b0af52",
@@ -11140,20 +11319,6 @@
       "created_at": "2026-10-29 11:21"
     },
     {
-      "id": "a408ab687b4d6db41b3d0b5d6e11e9db",
-      "title": "[해외뉴스] 디지몬 알리시온 모바일 카드 게임 사전 등록 시작",
-      "snippet": "Digimon Alysion Mobile Card Game Pre-registration Starts Siliconera",
-      "source": "Siliconera",
-      "source_badge": "해외뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX1gxdkR6WXBxY1oycVc3cDI1QWhucC1TREJZbnFHaEFpTmMyZ2x5YXJuYjdKazN3bnNBMjNSNjZCNGstcC1qWHhKQUJjNENfeHg5RmNaVEU5Z3RYVE1jVUlQbVVvZ0t1N1Z3OThuTkxKck53R3lQTzRQQ25wQ090dEtkQ0F0dTRod0NvbQ?oc=5",
-      "image": null,
-      "timestamp": 1793210400,
-      "created_at": "2026-10-29 03:00",
-      "title_orig": "Digimon Alysion Mobile Card Game Pre-registration Starts"
-    },
-    {
       "id": "eea2c588b7b057825ee70e4edde04135",
       "title": "[해외뉴스] 완전히 새로운 ‘디지몬 알리시온’ 앱으로 『디지몬 리버레이터』의 세계로",
       "snippet": "Enter the World of Digimon Liberator with the Brand New ‘Digimon Alysion’ App The Pop Insider",
@@ -11368,6 +11533,20 @@
       "created_at": "2026-10-28 16:26",
       "title_orig": "【デジモンUP】武之内空＆ピヨモンは引くべき？",
       "title_ja": "【デジモンUP】武之内空＆ピヨモンは引くべき？"
+    },
+    {
+      "id": "a408ab687b4d6db41b3d0b5d6e11e9db",
+      "title": "[해외뉴스] 디지몬 알리시온 모바일 카드 게임 사전 등록 시작",
+      "snippet": "Digimon Alysion Mobile Card Game Pre-registration Starts Siliconera",
+      "source": "Siliconera",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX1gxdkR6WXBxY1oycVc3cDI1QWhucC1TREJZbnFHaEFpTmMyZ2x5YXJuYjdKazN3bnNBMjNSNjZCNGstcC1qWHhKQUJjNENfeHg5RmNaVEU5Z3RYVE1jVUlQbVVvZ0t1N1Z3OThuTkxKck53R3lQTzRQQ25wQ090dEtkQ0F0dTRod0NvbQ?oc=5",
+      "image": null,
+      "timestamp": 1793170800,
+      "created_at": "2026-10-28 16:00",
+      "title_orig": "Digimon Alysion Mobile Card Game Pre-registration Starts"
     },
     {
       "id": "f83d71092eb0ec9a9956ef06fff52b06",
@@ -15824,21 +16003,6 @@
       "image": null,
       "timestamp": 1790146800,
       "created_at": "2026-09-23 16:00"
-    },
-    {
-      "id": "7aec4e6ca4f387a2d997e0b9f42d9460",
-      "title": "[공식] 제158회 디지민 투표 스타트",
-      "snippet": "디지몬 공식 사이트 ニュース",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "game",
-      "category_name": "일반/뉴스",
-      "link": "https://digimon.net/topic/detail.php?id=2083",
-      "image": null,
-      "timestamp": 1790089200,
-      "created_at": "2026-09-23 00:00",
-      "title_orig": "第158回デジ民投票スタート",
-      "title_ja": "第158回デジ民投票スタート"
     },
     {
       "id": "93cfb36216af4fc9dd9fc863dc0b10d3",
