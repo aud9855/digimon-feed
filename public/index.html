@@ -275,8 +275,11 @@
 
         <div id="dex-level-chips" class="flex items-center gap-1.5 overflow-x-auto pb-1 no-scrollbar"></div>
 
-        <div class="flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400 px-1">
+        <div id="dex-newest" class="hidden"></div>
+
+        <div class="flex items-center justify-between gap-2 text-[11px] text-slate-500 dark:text-slate-400 px-1">
           <span id="dex-count-text" class="font-bold text-[#004ce8] dark:text-blue-400 font-mono">LOADING…</span>
+          <button id="dex-sort-btn" onclick="toggleDexSort()" class="hidden touch-press ml-auto px-2 py-1 rounded-lg font-bold text-blue-600 dark:text-blue-400 border border-blue-200 dark:border-blue-900/60"></button>
           <label class="flex items-center gap-1.5 cursor-pointer select-none">
             <input id="dex-include-ex" type="checkbox" onchange="onDexIncludeEx(this.checked)" class="accent-[#004ce8]">
             <span>공식 외 디지몬(EX) 포함</span>
@@ -1136,7 +1139,7 @@
       // 이미 SW가 있던 상태에서 새 버전으로 바뀔 때만 한 번 새로고침.
       const hadController = !!navigator.serviceWorker.controller;
       window.addEventListener('load', () => {
-        navigator.serviceWorker.register('sw.js?v=25').then((reg) => {
+        navigator.serviceWorker.register('sw.js?v=26').then((reg) => {
           reg.update();
         }).catch(console.error);
 
@@ -1194,6 +1197,9 @@
     const dexState = { kind: 'digimon', query: '', level: '전체', includeEx: false, shown: 0, selected: null, listScroll: 0, evoFilter: 'all', evoMore: {} };
     let appmonList = [];
     const DEX_PAGE = 60;
+    const DEX_NEWEST = 12;
+    const DEX_SORT_KEY = 'digi_dex_sort';
+    dexState.sort = lsGet(DEX_SORT_KEY) === 'new' ? 'new' : 'no';
     const DEX_LEVELS = ['전체', '유년기 I', '유년기 II', '성장기', '성숙기', '완전체', '궁극체', '아머체', '하이브리드체', '기타'];
     const DEX_MAIN_LEVELS = new Set(DEX_LEVELS.slice(1, -1));
 
@@ -1349,14 +1355,84 @@
       `).join('');
     }
 
-    function dexThumb(d, size) {
-      return d.image
-        ? `<img src="${escapeHtml(d.image)}" alt="" loading="lazy" class="${size} object-contain shrink-0" onerror="this.style.visibility='hidden'">`
-        : `<span class="${size} shrink-0 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-[10px] text-slate-400">?</span>`;
+    // 그림이 없을 때의 안내. 아프몬은 그림 자료가 아예 없어 '준비 중'이라고 하지 않음
+    function noImageText(d) {
+      return d.kind === 'appmon' ? '그림 없음' : '그림 준비 중';
+    }
+
+    // 틀의 aria-label 이 안쪽 글을 덮으므로, 그림이 없다는 안내도 여기에 넣음
+    function viewerLabel(d, noImage) {
+      return (noImage ? noImageText(d) + '. ' : '') + '일러스트/도트/TCG 이미지 전환';
+    }
+
+    // withText: 글자가 들어갈 만큼 큰 자리(목록). 작은 자리(진화·관련 칸)는 알 모양만
+    function dexThumb(d, size, withText = false) {
+      if (d.image) return `<img src="${escapeHtml(d.image)}" alt="" loading="lazy" class="${size} object-contain shrink-0" onerror="this.style.visibility='hidden'">`;
+      const label = noImageText(d);
+      return `<span role="img" aria-label="${label}" title="${label}" class="${size} shrink-0 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-center text-[8px] leading-[1.15] font-bold text-slate-500 dark:text-slate-400">${withText
+        ? label.replace(' ', '<br>')
+        : '<svg class="w-1/2 h-1/2 opacity-60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3c4 0 7 6 7 10.5a7 7 0 0 1-14 0C5 9 8 3 12 3z"/></svg>'}</span>`;
     }
 
     function dexNoLabel(d) {
       return d.official && d.kind !== 'appmon' ? `No.${d.no}` : d.no;
+    }
+
+    // Dex Order
+    // 공식 번호는 등록된 순서라 큰 번호가 최신. 공식 외(EX) 디지몬은 등록 시점을 알 수 없어 최신순에서도 뒤에 그대로 둠
+    function sortDex(items, sort) {
+      if (sort !== 'new') return items;
+      return [...items.filter(d => d.official).reverse(), ...items.filter(d => !d.official)];
+    }
+
+    function newestDex(list, n) {
+      return sortDex(list, 'new').filter(d => d.official).slice(0, n);
+    }
+
+    // 진화 조각 파일과 그 안의 열쇠 (scraper/build_dex.py 의 evo_slot 과 같아야 함)
+    function evoSlot(d) {
+      if (d.api_id) return [String(Math.floor(d.api_id / 100)), String(d.api_id)];
+      return ['n' + Math.floor(parseInt(d.no, 10) / 100), d.no];
+    }
+
+    function wikimonPageName(d, evo) {
+      if (evo && evo.wiki) return evo.wiki.replace(/ /g, '_');
+      if (!d.api_name) { // 공식 영문 표기는 전부 대문자라 그대로는 문서가 안 열림
+        const en = d.name_en || '';
+        return (en.charAt(0) + en.slice(1).toLowerCase()).replace(/ /g, '_');
+      }
+      const raw = d.api_name === 'Hackmon' ? 'Huckmon' : d.api_name;
+      return raw.replace(/^([^(]*[^\s(])\((.+)\)$/, '$1: $2').replace(/ /g, '_');
+    }
+    // End Dex Order
+
+    function toggleDexSort() {
+      dexState.sort = dexState.sort === 'new' ? 'no' : 'new';
+      lsSet(DEX_SORT_KEY, dexState.sort);
+      renderDexList(true);
+    }
+
+    // 목록 위 '새로 등록된 디지몬' 줄: 아무것도 고르지 않은 첫 화면에서만 (최신순에서는 목록과 겹치므로 숨김)
+    function renderDexNewest() {
+      const box = document.getElementById('dex-newest');
+      const btn = document.getElementById('dex-sort-btn');
+      const isDigimon = dexState.kind !== 'appmon';
+      btn.classList.toggle('hidden', !isDigimon);
+      btn.textContent = dexState.sort === 'new' ? '↓ 최신순' : '↑ 번호순';
+      btn.setAttribute('aria-label', dexState.sort === 'new' ? '지금 최신순. 누르면 번호순으로' : '지금 번호순. 누르면 최신순으로');
+      const show = isDigimon && dexState.sort !== 'new' && !dexState.query && dexState.level === '전체';
+      box.classList.toggle('hidden', !show);
+      if (!show || box.innerHTML) return;
+      box.innerHTML = `
+        <p class="text-[11px] font-bold text-slate-500 dark:text-slate-400 px-1 pb-1.5">🆕 새로 등록된 디지몬 <span class="font-normal text-slate-400">· 공식 도감 최신 ${DEX_NEWEST}종</span></p>
+        <div class="flex gap-1.5 overflow-x-auto pb-1 no-scrollbar">
+          ${newestDex(dexList, DEX_NEWEST).map(d => `
+            <div onclick="openDexDetail(${jsArg(d.no)})" role="button" tabindex="0" class="touch-press cursor-pointer shrink-0 w-[84px] p-2 rounded-xl bg-white/95 dark:bg-[#070e22]/95 border border-blue-200/80 dark:border-blue-900/60 hover:border-[#004ce8] flex flex-col items-center gap-1 text-center transition">
+              ${dexThumb(d, 'w-11 h-11', true)}
+              <span class="w-full text-[11px] font-black text-slate-900 dark:text-slate-100 leading-tight truncate" title="${escapeHtml(d.name)}">${escapeHtml(d.name)}</span>
+              <span class="text-[9px] text-slate-400">${escapeHtml(d.level)}</span>
+            </div>`).join('')}
+        </div>`;
     }
 
     function renderDexList(reset) {
@@ -1366,15 +1442,17 @@
         renderDexLoadState(); // 로딩 중/실패 안내를 '조건에 맞는 디지몬이 없습니다'로 덮어쓰지 않음
         return;
       }
-      const items = currentDexSource().filter(dexMatches);
+      const matched = currentDexSource().filter(dexMatches);
+      const items = dexState.kind === 'appmon' ? matched : sortDex(matched, dexState.sort);
       if (reset) {
+        renderDexNewest();
         dexState.shown = 0;
         box.innerHTML = '';
       }
       const next = items.slice(dexState.shown, dexState.shown + DEX_PAGE);
       box.insertAdjacentHTML('beforeend', next.map(d => `
         <div onclick="openDexDetail(${jsArg(d.no)})" role="button" tabindex="0" class="touch-press cursor-pointer p-2 sm:p-2.5 rounded-xl bg-white/95 dark:bg-[#070e22]/95 border border-blue-200/80 dark:border-blue-900/60 hover:border-[#004ce8] flex items-center gap-2 sm:gap-2.5 transition">
-          ${dexThumb(d, 'w-9 h-9 sm:w-11 sm:h-11')}
+          ${dexThumb(d, 'w-9 h-9 sm:w-11 sm:h-11', true)}
           <div class="min-w-0 flex-1">
             <p class="text-[9.5px] sm:text-[10px] font-bold font-mono ${d.official ? 'text-blue-600 dark:text-blue-400' : 'text-slate-400'}">${escapeHtml(dexNoLabel(d))}</p>
             <p class="text-xs sm:text-sm font-black text-slate-900 dark:text-slate-100 leading-tight break-keep truncate">${escapeHtml(d.name)}${d.name_dub ? ` <span class="text-[10px] sm:text-[11px] font-bold text-slate-400">(${escapeHtml(d.name_dub)})</span>` : ''}</p>
@@ -1560,12 +1638,12 @@
     const EVO_ICON = Object.fromEntries(EVO_CATS.map(([k, , i]) => [k, i]));
     const EVO_PAGE = 12;
 
-    async function loadEvoBucket(apiId) {
-      const bucket = Math.floor(apiId / 100), key = 'evo:' + bucket;
+    async function loadEvoBucket(d) {
+      const [bucket, id] = evoSlot(d), key = 'evo:' + bucket;
       if (!(key in dexExtraCache)) {
         dexExtraCache[key] = fetch(`data/evo/${bucket}.json`).then(r => r.ok ? r.json() : {}).catch(() => ({}));
       }
-      return (await dexExtraCache[key])[String(apiId)] || null;
+      return (await dexExtraCache[key])[id] || null;
     }
 
     function baseName(d) {
@@ -1581,7 +1659,7 @@
     }
 
     async function loadDexEvolution(d) {
-      const evo = d.api_id ? await loadEvoBucket(d.api_id) : null;
+      const evo = await loadEvoBucket(d);
       if (!stillShowing(d)) return;
       dexState.evoMore = {};
       renderDexEvolution(d, evo);
@@ -1590,7 +1668,7 @@
     function setEvoFilter(k) {
       dexState.evoFilter = k;
       const d = dexByNo[dexState.selected];
-      if (d && d.api_id) loadEvoBucket(d.api_id).then(evo => stillShowing(d) && renderDexEvolution(d, evo));
+      if (d) loadEvoBucket(d).then(evo => stillShowing(d) && renderDexEvolution(d, evo));
     }
 
     function showMoreEvo(side) {
@@ -1638,11 +1716,6 @@
         </div>`;
     }
 
-    function wikimonPageName(d) {
-      const raw = d.api_name === 'Hackmon' ? 'Huckmon' : (d.api_name || d.name_en || '');
-      return raw.replace(/^([^(]*[^\s(])\((.+)\)$/, '$1: $2').replace(/ /g, '_');
-    }
-
     function renderDexEvolution(d, evo) {
       const box = document.getElementById('dex-evo');
       if (!box) return;
@@ -1651,9 +1724,9 @@
         <h3 class="flex items-baseline gap-2">
           <span class="text-sm font-black text-slate-900 dark:text-white">🧬 진화</span>
           <span class="text-[10px] font-bold tracking-widest text-blue-600/70 dark:text-blue-400/70 font-mono">EVOLUTION</span>
-          <a href="https://wikimon.net/${encodeURIComponent(wikimonPageName(d))}" target="_blank" rel="noopener" class="ml-auto text-[10px] font-medium text-slate-400 underline">출처: Wikimon</a>
+          <a href="https://wikimon.net/${encodeURIComponent(wikimonPageName(d, evo))}" target="_blank" rel="noopener" class="ml-auto text-[10px] font-medium text-slate-400 underline">출처: Wikimon</a>
         </h3>`;
-      if (!evo) {
+      if (!evo || !(evo.f || evo.t)) {
         box.innerHTML = head + '<p class="text-xs text-slate-400">진화 정보가 없습니다.</p>';
         return;
       }
@@ -2030,6 +2103,12 @@
       }
 
       img.style.visibility = 'visible';
+      const noImage = !d.image && !(mode === 'dot' && d.dot_image) && !(mode === 'tcg' && hasTcg);
+      const noImageBox = document.getElementById('dex-no-image');
+      if (noImageBox) noImageBox.classList.toggle('hidden', !noImage);
+      frame.setAttribute('aria-label', viewerLabel(d, noImage));
+      const badge = document.getElementById('dex-viewer-badge');
+      if (badge) badge.classList.toggle('hidden', noImage);
 
       if (mode === 'dot' && d.dot_image) {
         frame.className = 'lcd-screen w-full h-64 sm:h-80 rounded-2xl flex items-center justify-center p-4 border-2 border-emerald-500/40 shadow-inner relative overflow-hidden cursor-pointer select-none group touch-press transition-all duration-300';
@@ -2077,12 +2156,14 @@
         frame.className = 'bg-gradient-to-b from-blue-50 to-slate-100 dark:from-[#08122c] dark:to-[#050b1a] w-full h-64 sm:h-80 rounded-2xl flex items-center justify-center p-4 border border-blue-200/60 dark:border-blue-900/60 shadow-inner relative overflow-hidden cursor-pointer select-none group touch-press transition-all duration-300';
         img.className = 'max-w-full max-h-full object-contain filter drop-shadow-xl group-hover:scale-105 transition duration-300 select-none';
         img.style.imageRendering = 'auto';
-        img.src = d.image || '';
+        if (d.image) img.src = d.image;
+        else img.removeAttribute('src');
         if (badgeIcon) badgeIcon.textContent = '🎨';
-        if (badgeText) badgeText.textContent = '공식 일러스트';
+        if (badgeText) badgeText.textContent = '일러스트';
         const bar = document.getElementById('dex-tcg-rarity-bar');
         if (bar) bar.classList.add('hidden');
       }
+      img.classList.toggle('hidden', noImage); // 위에서 className 을 다시 쓰므로 맨 끝에서
     }
 
     function renderDexDetail(d) {
@@ -2120,21 +2201,25 @@
                 onclick="cycleDexViewerMode()"
                 role="button"
                 tabindex="0"
-                aria-label="일러스트/도트/TCG 이미지 전환"
+                aria-label="${viewerLabel(d, !d.image)}"
                 class="bg-gradient-to-b from-blue-50 to-slate-100 dark:from-[#08122c] dark:to-[#050b1a] w-full h-64 sm:h-80 rounded-2xl flex items-center justify-center p-4 border border-blue-200/60 dark:border-blue-900/60 shadow-inner relative overflow-hidden cursor-pointer select-none group touch-press transition-all duration-300"
                 title="클릭하여 일러스트/도트/TCG 전환"
               >
                 <img 
                   id="dex-viewer-img" 
-                  src="${escapeHtml(d.image || '')}" 
+                  ${d.image ? `src="${escapeHtml(d.image)}"` : ''} 
                   alt="${escapeHtml(d.name)}" 
                   referrerpolicy="no-referrer"
-                  class="max-w-full max-h-full object-contain filter drop-shadow-xl group-hover:scale-105 transition duration-300 select-none"
+                  class="${d.image ? '' : 'hidden '}max-w-full max-h-full object-contain filter drop-shadow-xl group-hover:scale-105 transition duration-300 select-none"
                   onerror="this.style.visibility='hidden'"
                 >
-                <div class="absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-lg bg-black/60 backdrop-blur text-[10px] text-white font-bold flex items-center gap-1.5 pointer-events-none shadow-xs">
+                <div id="dex-no-image" class="${d.image ? 'hidden ' : ''}text-center space-y-1">
+                  <p class="text-sm font-black text-slate-500 dark:text-slate-400">${noImageText(d)}</p>
+                  ${d.url ? '<p class="text-[11px] text-slate-500 dark:text-slate-400">공식 도감에서 볼 수 있습니다</p>' : ''}
+                </div>
+                <div id="dex-viewer-badge" class="${d.image ? '' : 'hidden '}absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-lg bg-black/60 backdrop-blur text-[10px] text-white font-bold flex items-center gap-1.5 pointer-events-none shadow-xs">
                   <span id="dex-viewer-mode-icon">🎨</span>
-                  <span id="dex-viewer-mode-badge">공식 일러스트</span>
+                  <span id="dex-viewer-mode-badge">일러스트</span>
                 </div>
               </div>
 

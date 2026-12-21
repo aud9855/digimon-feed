@@ -13,6 +13,7 @@ import unittest
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 sys.path.insert(0, os.path.join(ROOT, "scraper"))
+import build_dex  # noqa: E402
 import crawl  # noqa: E402
 
 with open(os.path.join(ROOT, "public", "index.html"), encoding="utf-8") as f:
@@ -29,6 +30,7 @@ def run_js(expression):
         _between("    function escapeHtml(", "    // Theme Management").replace("location.href", "'https://feed.test/'"),
         _between("    // Title Cleaner", "    // Bookmarks (스크랩)"),
         _between("    function upcomingReleases(", "    function toggleReleases("),
+        _between("    // Dex Order", "    // End Dex Order"),
         f"console.log(JSON.stringify({expression}));",
     ])
     out = subprocess.run(["node", "-"], input=script, capture_output=True, text=True, encoding="utf-8", check=True)
@@ -39,6 +41,12 @@ class FilesTest(unittest.TestCase):
     def test_docs_is_copy_of_public(self):
         for name in ("index.html", "sw.js"):
             self.assertTrue(filecmp.cmp(os.path.join(ROOT, "public", name), os.path.join(ROOT, "docs", name), shallow=False), name)
+
+    def test_evo_files_are_copied(self):
+        a, b = (os.path.join(ROOT, d, "data", "evo") for d in ("public", "docs"))
+        names = sorted(os.listdir(a))
+        self.assertEqual(names, sorted(os.listdir(b)))
+        self.assertEqual(filecmp.cmpfiles(a, b, names, shallow=False)[0], names)
 
     def test_title_prefixes_match_crawler(self):
         listed = re.search(r"replace\(/\^\\\[\((.*?)\)\\\]", HTML).group(1).split("|")
@@ -146,6 +154,30 @@ class ScreenTest(unittest.TestCase):
         self.assertEqual(run_js(f"nextSeenMark(300, 0, {feeds})"), {"since": 0, "save": 300})
         # first_seen 이 없는 옛 데이터: 저장값이 줄지 않음
         self.assertEqual(run_js("nextSeenMark(250, null, [{}])"), {"since": 250, "save": 250})
+
+    def test_dex_order(self):
+        dex = [{"no": "0001", "official": True}, {"no": "0002", "official": True}, {"no": "1332", "official": True},
+               {"no": "EX-0001", "official": False}, {"no": "EX-0002", "official": False}]
+        nos = lambda expr: run_js(f"({expr}).map(d => d.no)")
+        data = json.dumps(dex)
+        self.assertEqual(nos(f"sortDex({data}, 'no')"), [d["no"] for d in dex])
+        self.assertEqual(nos(f"sortDex({data}, 'new')"), ["1332", "0002", "0001", "EX-0001", "EX-0002"])
+        self.assertEqual(nos(f"newestDex({data}, 2)"), ["1332", "0002"])
+
+    def test_evo_slot_matches_builder(self):
+        with open(os.path.join(ROOT, "public", "data", "dex.json"), encoding="utf-8") as f:
+            dex = [{k: d[k] for k in ("no", "api_id") if k in d} for d in json.load(f)["digimons"]]
+        self.assertEqual(run_js(f"{json.dumps(dex)}.map(evoSlot)"), [list(build_dex.evo_slot(d)) for d in dex])
+
+    def test_wikimon_link(self):
+        cases = [
+            ({"api_name": "Hackmon"}, None, "Huckmon"),
+            ({"api_name": "Omegamon(Merciful Mode)"}, {}, "Omegamon:_Merciful_Mode"),
+            ({"name_en": "ZOMBIEPLUTOMON"}, {"wiki": "Zombie Plutomon"}, "Zombie_Plutomon"),
+            ({"name_en": "YUKINAMON"}, None, "Yukinamon"),
+            ({}, None, ""),
+        ]
+        self.assertEqual(run_js(f"{json.dumps([c[:2] for c in cases])}.map(([d, e]) => wikimonPageName(d, e))"), [c[2] for c in cases])
 
 
 if __name__ == "__main__":

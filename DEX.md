@@ -25,7 +25,7 @@ Digi-API  ──(generate_digidex.py)──> public/data/digimon_all_index.json 
 |---|---|
 | 번호, 공식 한국어 이름, 영문 표기, 등급, 유형, 속성, X항체·크로스워즈 여부, 관련된 디지몬, 공식 페이지 주소 | 프로필 문장, 필살기, 공식 일러스트 |
 
-그림은 Digi-API 이미지 주소를 사용합니다.
+그림은 Digi-API 이미지 주소를 사용합니다. Digi-API에 없는 디지몬은 "그림 준비 중"으로 표시합니다.
 
 ## 상세 화면에서 바로 보는 정보 (실행 중 불러옴, 저장 안 함)
 
@@ -44,6 +44,7 @@ Digi-API  ──(generate_digidex.py)──> public/data/digimon_all_index.json 
 - 공식 도감: `No.0001`부터. **오래된 등록이 1번**(공식 목록은 최신순이라 역순으로 매김).
 - 한 번 매긴 번호는 `data/official/numbers.json`에 고정되고, 새 디지몬은 뒤에 이어 붙습니다.
 - 공식 도감에 없는 Digi-API 디지몬: `EX-0001`부터 (Digi-API id 순). 목록에서 "공식 외 디지몬(EX) 포함"을 켜야 보입니다.
+- 목록 위 "새로 등록된 디지몬"과 최신순은 이 번호가 큰 순서입니다. EX는 등록 시점을 알 수 없어 최신순에서도 맨 뒤입니다.
 
 ## 이름
 
@@ -66,6 +67,9 @@ Digi-API  ──(generate_digidex.py)──> public/data/digimon_all_index.json 
 - 출처: [Wikimon](https://wikimon.net) 각 디지몬 문서의 "Evolves From / Evolves To". 진화마다 붙은 출처(애니 회차·게임·기기·카드)를 함께 저장합니다.
 - 수집: `scraper/collect_wikimon.py` — MediaWiki API(`api.php`)만 사용, 50문서씩, 요청 간 60초(robots.txt Crawl-delay), 프로젝트를 밝힌 User-Agent. 문서 본문은 저장하지 않고 진화 연결·조건·출처 이름만 저장.
 - 결과: `data/wikimon/evolutions.json`, 분류 점검용 `data/wikimon/report.md`. `build_dex.py`가 `data/evo/<api_id//100>.json`으로 나눠 앱에 제공.
+- Digi-API에 없는 공식 디지몬(주로 최신): 공식 영문 표기로 문서 제목을 만들어 함께 받고(`scraper/wiki_titles.py`), `data/evo/n<번호//100>.json`에 도감 번호로 저장. 띄어쓰기 때문에 제목을 못 찾으면(실행 기록에 경고로 나옴) `data/wikimon/titles.json`에 `"공식 디렉터리명": "문서 제목"`을 추가.
+- 예전에 받은 문서에는 새 디지몬으로 가는 진화가 빠져 있어, 나중에 받은 문서(`evolutions.json`의 `added`)의 기록을 뒤집어 상대 쪽에도 보여 줌(`build_dex.py`의 `reverse_links`).
+- `report.md`는 전체 수집(`--refresh`) 때만 새로 씀.
 - 출처 분류: 📺애니 · 🎮게임 · 🃏TCG · 📟기기(V-pet) · 📚기타(공식 사전 등). 규칙은 `collect_wikimon.py`의 `CAT_RULES`.
 - 화면: 출처 필터 + 진화 전 | 현재·아종 | 진화 후. 기본은 전체, 배지를 누르면 작품명·조건. 상세 화면에 "출처: Wikimon" 링크.
 - 갱신: `collect-wikimon.yml` 매주 수요일.
