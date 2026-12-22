@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-12-23 01:22:08",
-  "total_count": 1143,
+  "last_updated": "2026-12-23 06:45:10",
+  "total_count": 1164,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.6
+      "seconds": 1.5
     },
     {
       "name": "Google News (EN)",
       "count": 30,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 1.6
     },
     {
       "name": "Google News (JA)",
-      "count": 34,
+      "count": 33,
       "errors": 0,
       "seconds": 1.5
     },
@@ -25,7 +25,7 @@
       "name": "루리웹 모형정보",
       "count": 32,
       "errors": 0,
-      "seconds": 1.9
+      "seconds": 1.7
     },
     {
       "name": "디시 디지몬",
@@ -58,31 +58,31 @@
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 0.3
+      "seconds": 1.5
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 3.1
+      "seconds": 0.5
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.5
+      "seconds": 0.4
     },
     {
       "name": "Instagram",
       "count": 61,
       "errors": 0,
-      "seconds": 2.7
+      "seconds": 2.8
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 0.8
+      "seconds": 1.1
     },
     {
       "name": "해외 애니 뉴스",
@@ -94,7 +94,7 @@
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 1.4
     },
     {
       "name": "공식 상품 (digimon.net)",
@@ -112,11 +112,11 @@
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.1
+      "seconds": 1.2
     },
     {
       "name": "루리웹 게임·애니",
-      "count": 24,
+      "count": 25,
       "errors": 0,
       "seconds": 1.4
     },
@@ -124,7 +124,7 @@
       "name": "아카라이브",
       "count": 0,
       "errors": 0,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "네이버 게임",
@@ -134,6 +134,272 @@
     }
   ],
   "feeds": [
+    {
+      "id": "7b920f2890801ba6fde53a0c9f3c0606",
+      "title": "[해외뉴스] 디지몬 크레스트 아줄",
+      "snippet": "Digimon Crest Azul IGN Polska",
+      "source": "IGN Polska",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VMDNvSUtyUUtnWkdzNllZUjNIWjItVC1jWjVwQnJwXzlhdVNyVDJqeWVGUzBsUEt1cjNPbUxpRnBodlBKNjkzRjlGZE1EZw?oc=5",
+      "image": null,
+      "timestamp": 1797973154,
+      "created_at": "2026-12-23 05:59",
+      "title_orig": "Digimon Crest Azul"
+    },
+    {
+      "id": "d5fe6a5591cf0dc0ca20cc1556a71865",
+      "title": "[위키몬 신규] BD03-10 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (BD03-10 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/BD03-10_%28DCG%29",
+      "image": null,
+      "timestamp": 1797969333,
+      "created_at": "2026-12-23 04:55",
+      "title_orig": "BD03-10 (DCG)"
+    },
+    {
+      "id": "99a4f11259efd7e721af1b37e6f3216f",
+      "title": "[위키몬 신규] BD03-09 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (BD03-09 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/BD03-09_%28DCG%29",
+      "image": null,
+      "timestamp": 1797969205,
+      "created_at": "2026-12-23 04:53",
+      "title_orig": "BD03-09 (DCG)"
+    },
+    {
+      "id": "b1d225f3b9ac30b1615980b154d97aed",
+      "title": "[위키몬 신규] BD03-08 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (BD03-08 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/BD03-08_%28DCG%29",
+      "image": null,
+      "timestamp": 1797969009,
+      "created_at": "2026-12-23 04:50",
+      "title_orig": "BD03-08 (DCG)"
+    },
+    {
+      "id": "f28beeee660ed4a018f4d767db181ea6",
+      "title": "[해외뉴스] 디지몬: 월드 베스트 픽스 - 공식 기념 트레일러",
+      "snippet": "Digimon: World's Best Picks - Official Commemorative Trailer IGN",
+      "source": "IGN",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSXF1ZW8tZl95UUJyMWVMZThxblIyTS1lR29ta3NzX0dTZV9Ob2Z6M0RiYTMtR0szUy10dGNQT0pGblZzcUtTYjBEUVowUG13NzhvcG9LeG9QZ0gyZklvd3I3YWRhYTdKNXJWWWJNS213dklGSjI1NVVTajhZbllxbklxVGdUT0FpYmo0?oc=5",
+      "image": null,
+      "timestamp": 1797968841,
+      "created_at": "2026-12-23 04:47",
+      "title_orig": "Digimon: World's Best Picks - Official Commemorative Trailer"
+    },
+    {
+      "id": "26019be3297245ae14874d2bdf30a0de",
+      "title": "[해외뉴스] 디지몬: 월드 베스트 픽스 - 공식 기념 트레일러",
+      "snippet": "Digimon: World's Best Picks - Official Commemorative Trailer IGN India",
+      "source": "IGN India",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLTNlQnRNX3R1QjEzU0Jra3BTRm1OTDFWTzV4MTZvbzlXQkRwZFJzSVB0dFhWZjhGMGtwVkg3TlYtbWR4SEZfZFJ6QVd5TTBjcFlsUXhRdEJXTGxpd2tUd2tXSXg0ejZlMW5NZF9HLXk1ME1XMktVLWxVYU1acWJESWl4cXJHM01lSnVhOTdIb3VYZw?oc=5",
+      "image": null,
+      "timestamp": 1797968841,
+      "created_at": "2026-12-23 04:47",
+      "title_orig": "Digimon: World's Best Picks - Official Commemorative Trailer"
+    },
+    {
+      "id": "26488d80eb15f6a46e29cb9464b4e836",
+      "title": "[위키몬 신규] BD03-07 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (BD03-07 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/BD03-07_%28DCG%29",
+      "image": null,
+      "timestamp": 1797968532,
+      "created_at": "2026-12-23 04:42",
+      "title_orig": "BD03-07 (DCG)"
+    },
+    {
+      "id": "2e88ca83f1aadf79f8a39f7319d79026",
+      "title": "[위키몬 신규] BD03-06 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (BD03-06 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/BD03-06_%28DCG%29",
+      "image": null,
+      "timestamp": 1797968075,
+      "created_at": "2026-12-23 04:34",
+      "title_orig": "BD03-06 (DCG)"
+    },
+    {
+      "id": "95fbd9cd60ec9443061522d17b2ee21c",
+      "title": "[위키몬 신규] BD03-05 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (BD03-05 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/BD03-05_%28DCG%29",
+      "image": null,
+      "timestamp": 1797967727,
+      "created_at": "2026-12-23 04:28",
+      "title_orig": "BD03-05 (DCG)"
+    },
+    {
+      "id": "9b1a7d6c39ecfe41edab69406759be1b",
+      "title": "[위키몬 신규] BD03-04 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (BD03-04 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/BD03-04_%28DCG%29",
+      "image": null,
+      "timestamp": 1797967469,
+      "created_at": "2026-12-23 04:24",
+      "title_orig": "BD03-04 (DCG)"
+    },
+    {
+      "id": "58f1156e7de1a6c7367d2746f90cbc91",
+      "title": "[해외뉴스] 토에이, 점프 페스타에서 ‘원피스 필름 갓 밸리’, 신작 ‘디지몬’ & ‘프리큐어’ 애니메이션 티저 공개",
+      "snippet": "Toei Teases ‘One Piece Film God Valley’, New ‘Digimon’ & ‘PreCure’ Anime at Jump Festa Animation Magazine",
+      "source": "Animation Magazine",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYUl4VllzaXdvLWk1U0lnWnJRbGZPNDVfYmNiZHFBcXk3QkN3QldSS3B2NU9mQTlQSkFiVHJPNk11bmkwSDlGeUxpaDRRTmQyNnNwYUNDNGh3UE9Cam9ac1p2R1AxRTAwck54VFpPWHBaSHpIREM2VVNiTS1ydE5TOWM0MzROaDZ5MzJPVEZJaDNWbVczU096RnhxU3NiV0daemlDeGtVbWxhcWJUTFdoazFmdUJZaEx4c3NSQw?oc=5",
+      "image": null,
+      "timestamp": 1797967397,
+      "created_at": "2026-12-23 04:23",
+      "title_orig": "Toei Teases ‘One Piece Film God Valley’, New ‘Digimon’ & ‘PreCure’ Anime at Jump Festa"
+    },
+    {
+      "id": "ca2bb7794dd7a0461b294dd6e060e575",
+      "title": "[위키몬 신규] BD03-03 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (BD03-03 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/BD03-03_%28DCG%29",
+      "image": null,
+      "timestamp": 1797967301,
+      "created_at": "2026-12-23 04:21",
+      "title_orig": "BD03-03 (DCG)"
+    },
+    {
+      "id": "9bcf58380c55bf2e01029aa10c598b24",
+      "title": "[위키몬 신규] BD03-02 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (BD03-02 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/BD03-02_%28DCG%29",
+      "image": null,
+      "timestamp": 1797967056,
+      "created_at": "2026-12-23 04:17",
+      "title_orig": "BD03-02 (DCG)"
+    },
+    {
+      "id": "0433a1402e2f471e03db6156fd4d6aa6",
+      "title": "[위키몬 신규] BD03-01 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (BD03-01 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/BD03-01_%28DCG%29",
+      "image": null,
+      "timestamp": 1797966665,
+      "created_at": "2026-12-23 04:11",
+      "title_orig": "BD03-01 (DCG)"
+    },
+    {
+      "id": "c4a7d693337f2bc745e578234d3daa79",
+      "title": "[위키몬 신규] BD02-10 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (BD02-10 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/BD02-10_%28DCG%29",
+      "image": null,
+      "timestamp": 1797966096,
+      "created_at": "2026-12-23 04:01",
+      "title_orig": "BD02-10 (DCG)"
+    },
+    {
+      "id": "6551b7b13a3bf56c29b0c32b9cf59f5e",
+      "title": "[위키몬 신규] BD02-09 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (BD02-09 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/BD02-09_%28DCG%29",
+      "image": null,
+      "timestamp": 1797965782,
+      "created_at": "2026-12-23 03:56",
+      "title_orig": "BD02-09 (DCG)"
+    },
+    {
+      "id": "3b0218efd4c11acea6e5fa3fdb917867",
+      "title": "[위키몬 신규] BD02-08 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (BD02-08 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/BD02-08_%28DCG%29",
+      "image": null,
+      "timestamp": 1797964883,
+      "created_at": "2026-12-23 03:41",
+      "title_orig": "BD02-08 (DCG)"
+    },
+    {
+      "id": "bd635dc0456f6299127762859faaffc2",
+      "title": "[위키몬 신규] BD02-07 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (BD02-07 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/BD02-07_%28DCG%29",
+      "image": null,
+      "timestamp": 1797964429,
+      "created_at": "2026-12-23 03:33",
+      "title_orig": "BD02-07 (DCG)"
+    },
+    {
+      "id": "1cdaee7892153367665eab873deb19c3",
+      "title": "[위키몬 신규] BD02-06 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (BD02-06 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/BD02-06_%28DCG%29",
+      "image": null,
+      "timestamp": 1797964250,
+      "created_at": "2026-12-23 03:30",
+      "title_orig": "BD02-06 (DCG)"
+    },
     {
       "id": "2816a37b6b562afc9160f3c9f658b6d3",
       "title": "[위키몬 신규] BT27-088 (DCG)",
@@ -243,19 +509,6 @@
       "image": null,
       "timestamp": 1797915797,
       "created_at": "2026-12-22 14:03"
-    },
-    {
-      "id": "35347c069fd80b543f904bb57adb9ac8",
-      "title": "[디지카] Yellow WarGreymon - Master Rank S1 by 폭주외동렛츠엔이삼공",
-      "snippet": "Yellow WarGreymon - Master Rank S1 by 폭주외동렛츠엔이삼공 digimoncard.io",
-      "source": "DigimonCard.io",
-      "source_badge": "디지카",
-      "category": "card",
-      "category_name": "카드게임(TCG)",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFaWs2d1I1QUhnSHZuQ0RKVExSSTc2OVNWNVdRaUNxQlZYQ3Jwd3V2aGVhbWNlVFV0SUx6b3c3M0VlLXZXcmRBam96N21PX2Z3WVIwWVhZdVpSRjZMQ0h2eXJyTjVBd1oyc3BHVjktU1BfbmJqOXdmQTh3?oc=5",
-      "image": null,
-      "timestamp": 1797913444,
-      "created_at": "2026-12-22 13:24"
     },
     {
       "id": "b3475747d19a19febaac6314ca96b78a",
@@ -453,6 +706,21 @@
       "created_at": "2026-12-21 17:24",
       "title_orig": "締切ギリギリ！即完売の「デジモン」「たまごっち」祝30周年記念セットが2次予約中 (インサイド)",
       "title_ja": "締切ギリギリ！即完売の「デジモン」「たまごっち」祝30周年記念セットが2次予約中 (インサイド)"
+    },
+    {
+      "id": "a445123ea922d8f0d3019477081ae53b",
+      "title": "[일본뉴스] 【디지몬 UP】 플루토몬(SP Ver.)의 평가와 성능",
+      "snippet": "【デジモンUP】プルートモン(SP Ver.)の評価と性能 GameWith",
+      "source": "GameWith",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pVy1XcU03OHJmcFB4WVRNdDhyOFNOeW1ZME1pTmhDZ1FZUDZKUVpJRDBZdjczNGVzZWJaWWFLQWhPTGlBQ2VSclk2azE?oc=5",
+      "image": null,
+      "timestamp": 1797840000,
+      "created_at": "2026-12-21 17:00",
+      "title_orig": "【デジモンUP】プルートモン(SP Ver.)の評価と性能",
+      "title_ja": "【デジモンUP】プルートモン(SP Ver.)の評価と性能"
     },
     {
       "id": "0a62e05ca9adc9a2a94e3e3e86f2296e",
@@ -900,8 +1168,8 @@
     },
     {
       "id": "531b14f5fb0574bcd0aae25864698e74",
-      "title": "[일본뉴스] 2026년 12월 26일(토)부터 『디지몬 어드벤처 팝업 스토어 ~DARK COLLECTION~』이 키디랜드 하라주쿠점·오사카 우메다점에서 개최 결정!! | 주식회사 ClaN Entertainment의 보도자료",
-      "snippet": "2026年12月26日(土)より『デジモンアドベンチャー POP-UP SHOP 〜DARK COLLECTION〜』がキデイランド原宿店・大阪梅田店で開催決定！！ | 株式会社ClaN Entertainmentのプレスリリース PR T",
+      "title": "[일본뉴스] 2026년 12월 26일(토)부터 『디지몬 어드벤처 팝업 숍 ~DARK COLLECTION~』이 키디랜드 하라주쿠점·오사카 우메다점에서 개최 결정!!",
+      "snippet": "2026年12月26日(土)より『デジモンアドベンチャー POP-UP SHOP 〜DARK COLLECTION〜』がキデイランド原宿店・大阪梅田店で開催決定！！ PR TIMES",
       "source": "PR TIMES",
       "source_badge": "일본뉴스",
       "category": "general",
@@ -910,8 +1178,8 @@
       "image": null,
       "timestamp": 1797580802,
       "created_at": "2026-12-18 17:00",
-      "title_orig": "2026年12月26日(土)より『デジモンアドベンチャー POP-UP SHOP 〜DARK COLLECTION〜』がキデイランド原宿店・大阪梅田店で開催決定！！ | 株式会社ClaN Entertainmentのプレスリリース",
-      "title_ja": "2026年12月26日(土)より『デジモンアドベンチャー POP-UP SHOP 〜DARK COLLECTION〜』がキデイランド原宿店・大阪梅田店で開催決定！！ | 株式会社ClaN Entertainmentのプレスリリース"
+      "title_orig": "2026年12月26日(土)より『デジモンアドベンチャー POP-UP SHOP 〜DARK COLLECTION〜』がキデイランド原宿店・大阪梅田店で開催決定！！",
+      "title_ja": "2026年12月26日(土)より『デジモンアドベンチャー POP-UP SHOP 〜DARK COLLECTION〜』がキデイランド原宿店・大阪梅田店で開催決定！！"
     },
     {
       "id": "b8afe6da9b9fab7a94efe4298873b527",
@@ -1040,6 +1308,19 @@
       "image": null,
       "timestamp": 1797519600,
       "created_at": "2026-12-18 00:00"
+    },
+    {
+      "id": "35347c069fd80b543f904bb57adb9ac8",
+      "title": "[디지카] Yellow WarGreymon - Master Rank S1 by 폭주외동렛츠엔이삼공",
+      "snippet": "Yellow WarGreymon - Master Rank S1 by 폭주외동렛츠엔이삼공 digimoncard.io",
+      "source": "DigimonCard.io",
+      "source_badge": "디지카",
+      "category": "card",
+      "category_name": "카드게임(TCG)",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFaWs2d1I1QUhnSHZuQ0RKVExSSTc2OVNWNVdRaUNxQlZYQ3Jwd3V2aGVhbWNlVFV0SUx6b3c3M0VlLXZXcmRBam96N21PX2Z3WVIwWVhZdVpSRjZMQ0h2eXJyTjVBd1oyc3BHVjktU1BfbmJqOXdmQTh3?oc=5",
+      "image": null,
+      "timestamp": 1797515915,
+      "created_at": "2026-12-17 22:58"
     },
     {
       "id": "4f1cd95d23a3bd90de8dec8834f50e04",
@@ -2038,8 +2319,8 @@
     {
       "id": "121fb67342b772f0fde0c411538e9a3c",
       "title": "[일본뉴스] 【사진·이미지 2/11장】 디지몬 아오노아카시: 토에이 애니메이션 \"수수께끼의 신작\"은 『디지몬』이었다 시리즈 첫 학원이 무대 내년 4월 4일부터 일요일 아침 방송",
-      "snippet": "【写真・画像 2/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送 Mantan Web",
-      "source": "Mantan Web",
+      "snippet": "【写真・画像 2/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送 MANTAN WEB",
+      "source": "MANTAN WEB",
       "source_badge": "일본뉴스",
       "category": "game",
       "category_name": "신작/공식속보",
@@ -2697,6 +2978,20 @@
       "image": null,
       "timestamp": 1797148800,
       "created_at": "2026-12-13 17:00"
+    },
+    {
+      "id": "7b360d10db3022e24b997997585f95af",
+      "title": "[해외뉴스] 디지몬 카드 게임 BT-27 이그니션 오브 X 발매: 레어도, 일본 발매일 및 2027년 3월 영문판 발매 정보",
+      "snippet": "Digimon Card Game BT-27 Ignition of X Is Out: Rarities, Japan Dates and the English Releases Into March 2027 Polkastarte",
+      "source": "Polkastarter",
+      "source_badge": "해외뉴스",
+      "category": "card",
+      "category_name": "카드게임(TCG)",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TX25jYmVzUHJnazF5VHZaYTRyVE9FV1d0OG9xTWpyTkZYVzNyNm9lVThmVkxVSUE2ZWNjZnBaNldZaUZORnNCTW1xZFFZWjRQd3pwU2dNUEdpd3R2ei1QU1BUYW40RFF2QUIycUZVZVEzalhYZ0ViTmpKUDQ2NjQ?oc=5",
+      "image": null,
+      "timestamp": 1797145200,
+      "created_at": "2026-12-13 16:00",
+      "title_orig": "Digimon Card Game BT-27 Ignition of X Is Out: Rarities, Japan Dates and the English Releases Into March 2027"
     },
     {
       "id": "3c5a8089c4f69d090b482fbdd891c3f0",
