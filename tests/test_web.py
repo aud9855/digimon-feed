@@ -31,6 +31,7 @@ def run_js(expression):
         _between("    // Title Cleaner", "    // Bookmarks (스크랩)"),
         _between("    function upcomingReleases(", "    function toggleReleases("),
         _between("    // Dex Order", "    // End Dex Order"),
+        _between("    // Source Status", "    // End Source Status"),
         f"console.log(JSON.stringify({expression}));",
     ])
     out = subprocess.run(["node", "-"], input=script, capture_output=True, text=True, encoding="utf-8", check=True)
@@ -154,6 +155,38 @@ class ScreenTest(unittest.TestCase):
         self.assertEqual(run_js(f"nextSeenMark(300, 0, {feeds})"), {"since": 0, "save": 300})
         # first_seen 이 없는 옛 데이터: 저장값이 줄지 않음
         self.assertEqual(run_js("nextSeenMark(250, null, [{}])"), {"since": 250, "save": 250})
+
+    def test_feed_age(self):
+        now = "Date.UTC(2026, 11, 22, 3, 0, 0)"  # 2026-12-22 12:00 KST
+        self.assertEqual(run_js(f"feedAgeHours('2026-12-22 10:06:03', {now})"), 1.8991666666666667)
+        self.assertEqual(run_js(f"feedAgeHours('2026-12-21 23:30:00', {now})"), 12.5)
+        self.assertEqual(run_js(f"feedAgeHours('2026-12-22T12:30', {now})"), 0)  # 시계가 조금 어긋나도 음수 없음
+        self.assertEqual(run_js(f"['', null, '방금 전', '2026-12-22 10:06:03Z', '2026-12-22T10:06:03+09:00'].map(v => feedAgeHours(v, {now}))"),
+                         [None, None, None, None, None])  # 시간대가 붙은 문자열은 한국 시각으로 잘못 읽지 않음
+        self.assertEqual(run_js("STALE_HOURS"), 12)
+
+    def test_source_summary(self):
+        sources = [
+            {"name": "A", "count": 30, "errors": 0, "seconds": 1.2},
+            {"name": "B", "count": 0, "errors": 2, "seconds": 3.0, "last_error": "HTTP 403"},
+            {"name": "C", "count": 5, "errors": 1, "seconds": 0.4, "last_error": "timeout"},
+        ]
+        got = run_js(f"summarizeSources({json.dumps(sources)})")
+        self.assertEqual([r["name"] for r in got["rows"]], ["A", "B", "C"])  # 순서는 JSON 그대로
+        self.assertEqual([r["count"] for r in got["rows"]], [30, 0, 5])
+        self.assertEqual(got["rows"][1]["lastError"], "HTTP 403")
+        self.assertEqual((got["total"], got["empty"], got["failed"]), (35, 1, 2))
+        # sources 가 없는 옛 데이터
+        for empty in ("null", "undefined", "{}", "[null, {}]"):
+            self.assertEqual(run_js(f"summarizeSources({empty})"), {"rows": [], "total": 0, "empty": 0, "failed": 0})
+
+    def test_source_summary_matches_feed_file(self):
+        with open(os.path.join(ROOT, "public", "digimon_feeds.json"), encoding="utf-8") as f:
+            sources = json.load(f).get("sources") or []
+        self.assertTrue(sources, "피드 파일에 sources 가 없음")
+        got = run_js(f"summarizeSources({json.dumps(sources)})")
+        self.assertEqual([(r["name"], r["count"], r["errors"]) for r in got["rows"]],
+                         [(s["name"], s["count"], s["errors"]) for s in sources])
 
     def test_dex_order(self):
         dex = [{"no": "0001", "official": True}, {"no": "0002", "official": True}, {"no": "1332", "official": True},

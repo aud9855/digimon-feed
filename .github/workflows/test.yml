@@ -2,9 +2,9 @@ name: Scraper Tests
 
 on:
   push:
-    paths: ['scraper/**', 'tests/**', '.github/workflows/test.yml']
+    paths: ['scraper/**', 'tests/**', 'public/**', 'docs/**', '.github/workflows/test.yml']
   pull_request:
-    paths: ['scraper/**', 'tests/**', '.github/workflows/test.yml']
+    paths: ['scraper/**', 'tests/**', 'public/**', 'docs/**', '.github/workflows/test.yml']
   workflow_dispatch:
 
 permissions:

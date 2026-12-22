@@ -1148,6 +1148,16 @@ SOURCES = [
     ("네이버 게임", crawl_naver_game),
 ]
 
+# 늘 0건인 소스 — 함수와 SOURCES 줄은 남기고 수집에서만 뺌. 다시 받을 수 있게 되면 여기서 지우면 됨
+# (2026-12-08~22 수집 40회 내내 0건을 보고 끔. 막힌 곳을 우회하지 않음)
+PAUSED_SOURCES = {
+    "디시 디지몬": "HTTP 403으로 막힘",
+    "디시 디지카": "HTTP 404 (갤러리 주소가 없음)",
+    "WithTheWill": "HTTP 403으로 막힘 (11-18이 마지막 수집)",
+    "아카라이브": "구글 뉴스가 arca.live 글을 싣지 않아 검색 결과가 늘 0건",
+}
+ACTIVE_SOURCES = [s for s in SOURCES if s[0] not in PAUSED_SOURCES]
+
 
 def _run_source(name, fn):
     """소스 하나 수집 → (항목 목록, 상태). 크롤러 밖으로 새어 나온 예외도 여기서 잡아 다른 소스는 계속"""
@@ -1174,8 +1184,8 @@ def _run_source(name, fn):
 
 
 def crawl_all(sources=None, workers=None):
-    """모든 소스를 동시에 수집 (네트워크 대기 위주라 스레드로 충분). 결과는 SOURCES 순서대로 이어 붙임"""
-    sources = SOURCES if sources is None else sources
+    """켜 둔 소스를 모두 동시에 수집 (네트워크 대기 위주라 스레드로 충분). 결과는 SOURCES 순서대로 이어 붙임"""
+    sources = ACTIVE_SOURCES if sources is None else sources
     workers = workers or CRAWL_WORKERS
     with _errors_lock:
         SOURCE_ERRORS.clear()
@@ -1632,7 +1642,7 @@ def main():
     # 기존 데이터를 먼저 읽음 — 손상됐으면 크롤링 전에 중단
     existing_items = load_existing_feeds()
 
-    print(f"Crawling {len(SOURCES)} sources ({CRAWL_WORKERS} workers)...")
+    print(f"Crawling {len(ACTIVE_SOURCES)} sources ({CRAWL_WORKERS} workers, {len(PAUSED_SOURCES)} paused)...")
     all_new_items, source_status = crawl_all()
     report_source_health(source_status)
 

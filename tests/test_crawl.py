@@ -129,6 +129,24 @@ class SourcesTest(unittest.TestCase):
         for name, fn in crawl.SOURCES:
             self.assertTrue(callable(fn), name)
 
+    def test_paused_sources_are_skipped(self):
+        names = [n for n, _ in crawl.SOURCES]
+        active = [n for n, _ in crawl.ACTIVE_SOURCES]
+        self.assertEqual(set(crawl.PAUSED_SOURCES) - set(names), set(), "끈 소스 이름이 SOURCES에 없음 (오타)")
+        self.assertEqual(set(active) & set(crawl.PAUSED_SOURCES), set())
+        self.assertEqual(len(active) + len(crawl.PAUSED_SOURCES), len(names))
+        self.assertEqual(active, [n for n in names if n in active], "켜 둔 소스의 순서가 바뀜")
+        for reason in crawl.PAUSED_SOURCES.values():
+            self.assertTrue(reason.strip())
+
+    def test_crawl_all_uses_active_sources_by_default(self):
+        called = []
+        fake = [("켜짐", lambda: called.append("켜짐") or [{"id": "1"}])]
+        with mock.patch.object(crawl, "ACTIVE_SOURCES", fake):
+            items, statuses = crawl.crawl_all(workers=1)
+        self.assertEqual(called, ["켜짐"])
+        self.assertEqual([s["name"] for s in statuses], ["켜짐"])
+
     def test_crawl_all_isolates_failures_and_keeps_order(self):
         def ok():
             return [{"id": "1"}, {"id": "2"}]

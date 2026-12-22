@@ -237,10 +237,25 @@
       <div class="flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400 px-1 pt-0.5">
         <div class="flex items-center gap-1.5 font-medium">
           <span class="text-blue-500 font-mono">SYS //</span>
-          <span id="last-updated-text">최신순 정렬됨</span>
+          <button id="source-status-btn" onclick="toggleSourceStatus()" aria-expanded="false" aria-controls="source-status" title="소스별 수집 결과 보기" class="touch-press inline-flex items-center gap-1 min-h-[28px] -my-1 text-left hover:text-[#004ce8] dark:hover:text-blue-300">
+            <span id="last-updated-text">최신순 정렬됨</span>
+            <span aria-hidden="true" class="text-[9px]">▾</span>
+          </button>
         </div>
         <div id="item-count-text" class="font-bold text-[#004ce8] dark:text-blue-400 font-mono">0 ENTRIES</div>
       </div>
+
+      <!-- 마지막 수집 뒤 STALE_HOURS 넘게 지났을 때만 보임 -->
+      <button id="stale-bar" onclick="toggleSourceStatus()" aria-expanded="false" aria-controls="source-status" class="hidden touch-press w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-left bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-900/60">
+        <span id="stale-bar-text" class="text-xs font-black text-amber-700 dark:text-amber-300"></span>
+        <span class="shrink-0 text-[11px] font-bold text-amber-700 dark:text-amber-300">소스별 결과</span>
+      </button>
+
+      <!-- 소스별 수집 결과 (digimon_feeds.json 의 sources). 갱신 시각을 누르면 열림 -->
+      <section id="source-status" aria-label="소스별 수집 결과" class="hidden bg-white/90 dark:bg-[#070e22]/90 rounded-2xl border border-blue-200 dark:border-blue-900/60 shadow-xs px-3 py-2.5 space-y-1.5">
+        <p id="source-status-summary" class="text-xs font-bold text-slate-600 dark:text-slate-300"></p>
+        <ul id="source-status-list" class="text-[11px] divide-y divide-slate-100 dark:divide-slate-800"></ul>
+      </section>
 
       <!-- 지난번 이후 새 글. 새 글이 없거나 첫 방문이면 숨김 -->
       <div id="new-bar" class="hidden flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-red-50 dark:bg-red-950/40 border border-red-200 dark:border-red-900/60">
@@ -719,6 +734,8 @@
         migrateBookmarks();
 
         document.getElementById('last-updated-text').textContent = `최근 갱신: ${data.last_updated || '방금 전'}`;
+        feedMeta = { lastUpdated: data.last_updated || '', sources: data.sources || null };
+        renderSourceStatus();
         renderCards();
       } catch (err) {
         console.error(err);
@@ -741,6 +758,76 @@
     // 한국 날짜 'YYYY-MM-DD' (보는 사람의 시간대와 무관)
     function todayKst() {
       return new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+    }
+
+    // Source Status: 수집 상태 (갱신 시각 경과, 소스별 건수·오류)
+    const STALE_HOURS = 12;
+
+    // 'YYYY-MM-DD HH:MM:SS'(한국 시각) → 지금까지 지난 시간. 읽을 수 없으면 null
+    function feedAgeHours(lastUpdated, nowMs) {
+      const m = /^(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2})(?::(\d{2}))?$/.exec(lastUpdated || '');
+      if (!m) return null;
+      const ms = Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4] - 9, +m[5], +(m[6] || 0));
+      return Math.max(0, (nowMs - ms) / 3600000);
+    }
+
+    // 소스 목록 → 화면에 쓸 요약. 순서는 JSON 그대로, 숫자도 JSON 그대로
+    function summarizeSources(sources) {
+      const rows = (Array.isArray(sources) ? sources : []).filter(s => s && s.name).map(s => ({
+        name: String(s.name),
+        count: Number(s.count) || 0,
+        errors: Number(s.errors) || 0,
+        lastError: s.last_error ? String(s.last_error) : '',
+      }));
+      return {
+        rows,
+        total: rows.reduce((n, r) => n + r.count, 0),
+        empty: rows.filter(r => r.count === 0).length,
+        failed: rows.filter(r => r.errors > 0).length,
+      };
+    }
+    // End Source Status
+
+    let feedMeta = { lastUpdated: '', sources: null };
+
+    function renderSourceStatus() {
+      const hours = feedAgeHours(feedMeta.lastUpdated, Date.now());
+      const stale = hours !== null && hours >= STALE_HOURS;
+      document.getElementById('stale-bar-text').textContent = stale ? `⚠ ${Math.floor(hours)}시간째 새로 수집되지 않았습니다` : '';
+      document.getElementById('stale-bar').classList.toggle('hidden', !stale);
+
+      const summary = summarizeSources(feedMeta.sources);
+      const summaryEl = document.getElementById('source-status-summary');
+      const list = document.getElementById('source-status-list');
+      if (!summary.rows.length) {
+        summaryEl.textContent = '이 데이터에는 소스별 기록이 없습니다.';
+        list.innerHTML = '';
+        return;
+      }
+      const parts = [`소스 ${summary.rows.length}곳에서 ${summary.total}건`];
+      if (summary.empty) parts.push(`0건 ${summary.empty}곳`);
+      if (summary.failed) parts.push(`오류 ${summary.failed}곳`);
+      summaryEl.textContent = (stale ? `⚠ 마지막 수집 뒤 ${Math.floor(hours)}시간이 지났습니다. ` : '') + `이번 수집: ${parts.join(' · ')}`;
+      list.innerHTML = summary.rows.map(r => {
+        const bad = r.count === 0;
+        const err = r.errors ? `<span class="text-amber-600 dark:text-amber-400"${r.lastError ? ` title="${escapeHtml(r.lastError)}"` : ''}>오류 ${r.errors}회</span>` : '';
+        return `<li class="flex items-center justify-between gap-2 py-1">
+          <span class="truncate ${bad ? 'text-red-600 dark:text-red-400 font-bold' : 'text-slate-600 dark:text-slate-300'}">${escapeHtml(r.name)}</span>
+          <span class="shrink-0 flex gap-2 font-mono">${err}<span class="${bad ? 'text-red-600 dark:text-red-400 font-bold' : 'text-slate-500 dark:text-slate-400'}">${r.count}건</span></span>
+        </li>`;
+      }).join('');
+    }
+
+    // 탭을 오래 열어 둔 뒤 돌아왔을 때 경과 시간을 다시 계산
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden && feedMeta.lastUpdated) renderSourceStatus();
+    });
+
+    function toggleSourceStatus() {
+      const panel = document.getElementById('source-status');
+      const open = panel.classList.toggle('hidden') === false;
+      for (const id of ['source-status-btn', 'stale-bar']) document.getElementById(id).setAttribute('aria-expanded', String(open));
+      if (open) renderSourceStatus();
     }
 
     function upcomingReleases(items, today) {
@@ -1139,7 +1226,7 @@
       // 이미 SW가 있던 상태에서 새 버전으로 바뀔 때만 한 번 새로고침.
       const hadController = !!navigator.serviceWorker.controller;
       window.addEventListener('load', () => {
-        navigator.serviceWorker.register('sw.js?v=26').then((reg) => {
+        navigator.serviceWorker.register('sw.js?v=27').then((reg) => {
           reg.update();
         }).catch(console.error);
 

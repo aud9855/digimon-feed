@@ -2,8 +2,9 @@ name: Digimon Auto Search & Scrape
 
 on:
   schedule:
-    # 매 1시간마다 자동 실행 (UTC 기준)
-    - cron: '0 * * * *'
+    # 3시간마다, 매시 23분 (UTC 기준). GitHub 예약은 정각에 몰려 밀리거나 빠지기 쉬워 정각을 피함
+    # (매시간 예약이었던 12월 초에도 실제로는 하루 2번쯤만 돌았음)
+    - cron: '23 */3 * * *'
   workflow_dispatch: # GitHub 웹 UI에서 수동 실행 버튼 지원
 
 permissions:
