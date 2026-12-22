@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-12-22 17:13:10",
-  "total_count": 1133,
+  "last_updated": "2026-12-23 01:22:08",
+  "total_count": 1143,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 5.3
-    },
-    {
-      "name": "Google News (EN)",
-      "count": 29,
-      "errors": 0,
       "seconds": 1.6
     },
     {
+      "name": "Google News (EN)",
+      "count": 30,
+      "errors": 0,
+      "seconds": 1.4
+    },
+    {
       "name": "Google News (JA)",
-      "count": 35,
+      "count": 34,
       "errors": 0,
       "seconds": 1.5
     },
@@ -25,7 +25,7 @@
       "name": "루리웹 모형정보",
       "count": 32,
       "errors": 0,
-      "seconds": 2.1
+      "seconds": 1.9
     },
     {
       "name": "디시 디지몬",
@@ -45,7 +45,7 @@
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 1.0
+      "seconds": 1.1
     },
     {
       "name": "WithTheWill",
@@ -58,23 +58,23 @@
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 0.1
+      "seconds": 0.3
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.5
+      "seconds": 3.1
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.4
+      "seconds": 0.5
     },
     {
       "name": "Instagram",
-      "count": 62,
+      "count": 61,
       "errors": 0,
       "seconds": 2.7
     },
@@ -88,37 +88,37 @@
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.8
+      "seconds": 0.9
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 1.3
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 32,
       "errors": 0,
-      "seconds": 2.3
+      "seconds": 2.2
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 23,
       "errors": 0,
-      "seconds": 1.1
+      "seconds": 1.2
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.6
+      "seconds": 1.1
     },
     {
       "name": "루리웹 게임·애니",
-      "count": 26,
+      "count": 24,
       "errors": 0,
-      "seconds": 1.7
+      "seconds": 1.4
     },
     {
       "name": "아카라이브",
@@ -135,6 +135,129 @@
   ],
   "feeds": [
     {
+      "id": "2816a37b6b562afc9160f3c9f658b6d3",
+      "title": "[위키몬 신규] BT27-088 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (BT27-088 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/BT27-088_%28DCG%29",
+      "image": null,
+      "timestamp": 1797956301,
+      "created_at": "2026-12-23 01:18",
+      "title_orig": "BT27-088 (DCG)"
+    },
+    {
+      "id": "51897aa2b0ce4ac9c1d943925f807268",
+      "title": "[위키몬 신규] BT27-033 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (BT27-033 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/BT27-033_%28DCG%29",
+      "image": null,
+      "timestamp": 1797951058,
+      "created_at": "2026-12-22 23:50",
+      "title_orig": "BT27-033 (DCG)"
+    },
+    {
+      "id": "b2635f4ce4a6cdb0f021383035bc357b",
+      "title": "[위키몬 신규] BT27-029 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (BT27-029 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/BT27-029_%28DCG%29",
+      "image": null,
+      "timestamp": 1797949439,
+      "created_at": "2026-12-22 23:23",
+      "title_orig": "BT27-029 (DCG)"
+    },
+    {
+      "id": "9c652dc270f35e6db1aaad644d694f51",
+      "title": "[위키몬 신규] BT27-027 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (BT27-027 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/BT27-027_%28DCG%29",
+      "image": null,
+      "timestamp": 1797946610,
+      "created_at": "2026-12-22 22:36",
+      "title_orig": "BT27-027 (DCG)"
+    },
+    {
+      "id": "083ffce5ef98b90ed19e520e07ca2b79",
+      "title": "[위키몬 신규] BT27-022 (DCG)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (BT27-022 (DCG))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/BT27-022_%28DCG%29",
+      "image": null,
+      "timestamp": 1797944928,
+      "created_at": "2026-12-22 22:08",
+      "title_orig": "BT27-022 (DCG)"
+    },
+    {
+      "id": "c40639d097aaa66775ff32f046739066",
+      "title": "[위키몬 신규] 택티몬 (알리시온)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (Tactimon (Alysion))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/Tactimon_%28Alysion%29",
+      "image": null,
+      "timestamp": 1797944739,
+      "created_at": "2026-12-22 22:05",
+      "title_orig": "Tactimon (Alysion)"
+    },
+    {
+      "id": "99e562b98eae5b9502bea45d6d31b1bc",
+      "title": "[인스타] 디지몬 어드벤처 X 리끌로우 콜라보 컬렉션 출시 🧣 - 그 시절 우리는 모두 선택받은 아이들이었다...! 와 ‘리끌로우‘가 만나 특별한 겨울 콜라보 컬렉션을 출시했어요🔥 용기의 아구몬, 우정의 파피몬, 희망의 파닥몬, 빛의 가트몬까지 ✨ 각 디지몬을 상징하는 컬러와 패턴에",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "figure",
+      "category_name": "피규어/굿즈",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95WXpCSXlBNF9VM3NWMk1ONUg4MER3YmVPLTlzM2RZSVFrOXQ5a3N6WUd2ZG93ODB6OE1HNkV6dlFlbjBGN3JCUVpwWFhjdm9HREp4MlRR?oc=5",
+      "image": null,
+      "timestamp": 1797928354,
+      "created_at": "2026-12-22 17:32"
+    },
+    {
+      "id": "34cfb037073c974e4212e4cf5ee85b85",
+      "title": "[네이버] ★ 2026 디지몬 마스터즈 어워즈 ★",
+      "snippet": "★ 2026 디지몬 마스터즈 어워즈 ★ NAVER",
+      "source": "네이버 게임",
+      "source_badge": "네이버",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWRS1UT1RHTl95RndlZTJkdGVGa21menhwV3ZzN3NoeUljUjRHX29kSTdVQWVRQWkxcWJJSHNUWWhxQlFISmRyM0hFQkJJR3BzbURDZE9DSFljSFVBZFVZT19SYzkxVllySVFUUW8xc1BFMWFSTmpoMk5Rdw?oc=5",
+      "image": null,
+      "timestamp": 1797915797,
+      "created_at": "2026-12-22 14:03"
+    },
+    {
+      "id": "35347c069fd80b543f904bb57adb9ac8",
+      "title": "[디지카] Yellow WarGreymon - Master Rank S1 by 폭주외동렛츠엔이삼공",
+      "snippet": "Yellow WarGreymon - Master Rank S1 by 폭주외동렛츠엔이삼공 digimoncard.io",
+      "source": "DigimonCard.io",
+      "source_badge": "디지카",
+      "category": "card",
+      "category_name": "카드게임(TCG)",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFaWs2d1I1QUhnSHZuQ0RKVExSSTc2OVNWNVdRaUNxQlZYQ3Jwd3V2aGVhbWNlVFV0SUx6b3c3M0VlLXZXcmRBam96N21PX2Z3WVIwWVhZdVpSRjZMQ0h2eXJyTjVBd1oyc3BHVjktU1BfbmJqOXdmQTh3?oc=5",
+      "image": null,
+      "timestamp": 1797913444,
+      "created_at": "2026-12-22 13:24"
+    },
+    {
       "id": "b3475747d19a19febaac6314ca96b78a",
       "title": "[해외뉴스] 디지몬 스토리: 타임 스트레인저 리뷰: 훌륭한 RPG, 무거운 메뉴",
       "snippet": "Digimon Story: Time Stranger Review: Great RPG, Heavy Menus Stevivor",
@@ -149,17 +272,17 @@
       "title_orig": "Digimon Story: Time Stranger Review: Great RPG, Heavy Menus"
     },
     {
-      "id": "99e562b98eae5b9502bea45d6d31b1bc",
-      "title": "[인스타] 디지몬 어드벤처 X 리끌로우 콜라보 컬렉션 출시 🧣 - 그 시절 우리는 모두 선택받은 아이들이었다...! 와 ‘리끌로우‘가 만나 특별한 겨울 콜라보 컬렉션을 출시했어요🔥 용기의 아구몬, 우정의 파피몬, 희망의 파닥몬, 빛의 가트몬까지 ✨ 각 디지몬을 상징하는 컬러와 패턴에",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95WXpCSXlBNF9VM3NWMk1ONUg4MER3YmVPLTlzM2RZSVFrOXQ5a3N6WUd2ZG93ODB6OE1HNkV6dlFlbjBGN3JCUVpwWFhjdm9HREp4MlRR?oc=5",
+      "id": "bc598b26d9a66681a0e2ecb5872669a8",
+      "title": "[트윗] 【추천 상품💿/#CD】 #디지몬 #디지몬_어드벤처 ▄▀▄▀▄▀ ★ ▀▄▀▄▀▄ 지금, 모험이 진화한다! ▀▄▀▄▀▄ ★ ▄▀▄▀▄▀ 어린 시절의 추억을 다시 한번 음악으로🎶 디지몬 시리즈를 함께해 온 명곡✨ 💿디지몬/어드벤처 tri./제5장 ED 암호 type-A 💿디지몬/어드벤처 - X",
+      "snippet": "X(트위터) 디지몬 공식/굿즈 속보 트윗입니다.",
+      "source": "X(트위터)",
+      "source_badge": "X(트위터)",
+      "category": "sns",
+      "category_name": "SNS/영상",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaSmU3R280SHRCc3VyTHNfaHVUQnJjOE41eS0tRUVVcFZVdEFfMmlKYWY0RmVjNjFhZlRUVTZWSC1EVzh1NjZLT05ZT1NUTy1JazlGX2Fxd2VodlRKaWtNYloyTTQ?oc=5",
       "image": null,
-      "timestamp": 1797905734,
-      "created_at": "2026-12-22 11:15"
+      "timestamp": 1797903001,
+      "created_at": "2026-12-22 10:30"
     },
     {
       "id": "a2eaac491711b4b28d7596e3e1003bd6",
@@ -262,6 +385,19 @@
       "title_ja": "デジモン図鑑に、新たにガーガモン、コルバモン、パノプテモンを追加！"
     },
     {
+      "id": "712b9df59ab5ddf24a17162af934971e",
+      "title": "[루리웹] 디지몬 스토리 타임 스트레인저 - 영웅의 유지 지역 소개.에이션트 와일즈...",
+      "snippet": "루리웹 콘솔뉴스 디지몬 최신 소식입니다.",
+      "source": "루리웹 콘솔뉴스",
+      "source_badge": "루리웹",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://bbs.ruliweb.com/news/board/1001/read/2368943",
+      "image": null,
+      "timestamp": 1797865200,
+      "created_at": "2026-12-22 00:00"
+    },
+    {
       "id": "5249a2f2b3533e7a841e7b0a80d7b6a5",
       "title": "[네이버] 네이버 게임 프로필",
       "snippet": "네이버 게임 프로필 네이버 게임",
@@ -287,6 +423,21 @@
       "timestamp": 1797850985,
       "created_at": "2026-12-21 20:03",
       "title_orig": "Digimon World Dusk - Review"
+    },
+    {
+      "id": "6ba24a8fd0ede0b1279caa8dc377c717",
+      "title": "[일본뉴스] 【디지몬 UP】 벨스타몬(SP Ver.)의 평가와 성능",
+      "snippet": "【デジモンUP】ベルスターモン(SP Ver.)の評価と性能 GameWith",
+      "source": "GameWith",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE53dXBrc3JGck9SbWFyRm9KSzkzNHRITVRSTUdISHFDRTYwS05ueVBuR3dmVXFlN2c4TDRfYUVfVHpVd3RVOXlPN2pOaU8?oc=5",
+      "image": null,
+      "timestamp": 1797847306,
+      "created_at": "2026-12-21 19:01",
+      "title_orig": "【デジモンUP】ベルスターモン(SP Ver.)の評価と性能",
+      "title_ja": "【デジモンUP】ベルスターモン(SP Ver.)の評価と性能"
     },
     {
       "id": "a51b329b0fecb48baa53c08ff098271d",
@@ -889,19 +1040,6 @@
       "image": null,
       "timestamp": 1797519600,
       "created_at": "2026-12-18 00:00"
-    },
-    {
-      "id": "35347c069fd80b543f904bb57adb9ac8",
-      "title": "[디지카] Yellow WarGreymon - Master Rank S1 by 폭주외동렛츠엔이삼공",
-      "snippet": "Yellow WarGreymon - Master Rank S1 by 폭주외동렛츠엔이삼공 digimoncard.io",
-      "source": "DigimonCard.io",
-      "source_badge": "디지카",
-      "category": "card",
-      "category_name": "카드게임(TCG)",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFaWs2d1I1QUhnSHZuQ0RKVExSSTc2OVNWNVdRaUNxQlZYQ3Jwd3V2aGVhbWNlVFV0SUx6b3c3M0VlLXZXcmRBam96N21PX2Z3WVIwWVhZdVpSRjZMQ0h2eXJyTjVBd1oyc3BHVjktU1BfbmJqOXdmQTh3?oc=5",
-      "image": null,
-      "timestamp": 1797515915,
-      "created_at": "2026-12-17 22:58"
     },
     {
       "id": "4f1cd95d23a3bd90de8dec8834f50e04",
@@ -2542,8 +2680,8 @@
       "category_name": "신작/공식속보",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pT0R5WXVYSHJRUkN4SWszYXNMUXN1TzlZT2pGam1sREtMbzQ4UUVmMjJiR0FMeHo5aGJrak9hSnc4Tlg5aF9FUVZjMGVnNS05UnlTVF9fOA?oc=5",
       "image": null,
-      "timestamp": 1797151500,
-      "created_at": "2026-12-13 17:45",
+      "timestamp": 1797148800,
+      "created_at": "2026-12-13 17:00",
       "title_orig": "アニメ『デジモンセイバーズ』全48話が期間限定で無料配信。20周年を記念した描き下ろしイラスト、メインスタッフインタビュー解禁",
       "title_ja": "アニメ『デジモンセイバーズ』全48話が期間限定で無料配信。20周年を記念した描き下ろしイラスト、メインスタッフインタビュー解禁"
     },
