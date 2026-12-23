@@ -1,88 +1,88 @@
 {
-  "last_updated": "2026-12-24 01:07:51",
-  "total_count": 1197,
+  "last_updated": "2026-12-24 06:44:23",
+  "total_count": 1201,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 2.2
+      "seconds": 1.6
     },
     {
       "name": "Google News (EN)",
-      "count": 28,
+      "count": 30,
       "errors": 0,
-      "seconds": 1.5
+      "seconds": 1.6
     },
     {
       "name": "Google News (JA)",
-      "count": 35,
+      "count": 34,
       "errors": 0,
-      "seconds": 1.9
+      "seconds": 1.4
     },
     {
       "name": "루리웹 모형정보",
-      "count": 32,
+      "count": 31,
       "errors": 0,
-      "seconds": 1.9
+      "seconds": 1.7
     },
     {
       "name": "디시 디지몬",
       "count": 0,
       "errors": 1,
-      "seconds": 1.0,
+      "seconds": 0.7,
       "last_error": "DC digimon HTTP 403"
     },
     {
       "name": "디시 디지카",
       "count": 0,
       "errors": 1,
-      "seconds": 1.0,
+      "seconds": 0.7,
       "last_error": "DC tcg_digimon HTTP 404"
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 1.1
+      "seconds": 1.0
     },
     {
       "name": "WithTheWill",
       "count": 0,
       "errors": 1,
-      "seconds": 0.2,
+      "seconds": 0.1,
       "last_error": "WithTheWill crawling failed: 403 Client Error: Forbidden for url: https://withthewill.net/forums/announcements-and-news.10/index.rss"
     },
     {
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 0.3
+      "seconds": 0.2
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.5
+      "seconds": 0.6
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.5
+      "seconds": 0.4
     },
     {
       "name": "Instagram",
-      "count": 62,
+      "count": 61,
       "errors": 0,
-      "seconds": 2.9
+      "seconds": 2.6
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 1.0
+      "seconds": 0.8
     },
     {
       "name": "해외 애니 뉴스",
@@ -94,31 +94,31 @@
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 1.1
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 32,
       "errors": 0,
-      "seconds": 2.2
+      "seconds": 1.9
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
-      "count": 24,
+      "count": 23,
       "errors": 0,
-      "seconds": 1.5
+      "seconds": 1.0
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.4
+      "seconds": 1.2
     },
     {
       "name": "루리웹 게임·애니",
       "count": 25,
       "errors": 0,
-      "seconds": 1.1
+      "seconds": 1.2
     },
     {
       "name": "아카라이브",
@@ -130,10 +130,24 @@
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.5
+      "seconds": 0.4
     }
   ],
   "feeds": [
+    {
+      "id": "a7cc4349de6fcc78740f2408391c18b3",
+      "title": "[위키몬 신규] 레올몬 (알리시온)",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (Liollmon (Alysion))입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/Liollmon_%28Alysion%29",
+      "image": null,
+      "timestamp": 1798054580,
+      "created_at": "2026-12-24 04:36",
+      "title_orig": "Liollmon (Alysion)"
+    },
     {
       "id": "b8e58d48a078868a5a7d871af43ff55c",
       "title": "[위키몬 신규] SD02-04 (DCG)",
@@ -289,6 +303,20 @@
       "title_orig": "EX14-001 (DCG)"
     },
     {
+      "id": "6a79ab2741056e6f31671153994c711e",
+      "title": "[해외뉴스] 디지털 펫에서 선택받은 아이들까지: 새로운 디지몬 디바이스가 도착했다!",
+      "snippet": "From Digital Pets to DigiDestined: New Digimon Devices Have Arrived! StreetInsider",
+      "source": "StreetInsider",
+      "source_badge": "해외뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRkNWb0JwWnFZeTEwbjNGNC1lNm5IQ0pZckFOdU8wc0daLXFLQW5FdjJxb1JUenRPY3RISHgwaktmRW92LUZHWWVTWTFFSXlESzNBbWtnYWw1bWItVEN0VjRCZmE1M3IyZWNydHpWY3RYWWlQUWFkN2xRLU9ULXgybmZaUlo2ZXFEczlLVXFzczR2ck9WM3BTOGowZzhKNlhLMEFjWW1GMWEzQ3N2Tjc1ZnNOR003TTIzazh5ZUFnUmlOcS1VMlE?oc=5",
+      "image": null,
+      "timestamp": 1798034713,
+      "created_at": "2026-12-23 23:05",
+      "title_orig": "From Digital Pets to DigiDestined: New Digimon Devices Have Arrived!"
+    },
+    {
       "id": "ba836af91e5f30dac40b7e01e9fe5ee0",
       "title": "[해외뉴스] 디지털 펫에서 선택받은 아이들까지: 새로운 디지몬 디바이스가 도착했다!",
       "snippet": "From Digital Pets to DigiDestined: New Digimon Devices Have Arrived! PR Newswire",
@@ -371,6 +399,20 @@
       "timestamp": 1798022546,
       "created_at": "2026-12-23 19:42",
       "title_orig": "Digimon Story Time Stranger: A Hero's Eternal Legacy Announcement Trailer"
+    },
+    {
+      "id": "afb9ceca6cd1173f1393510b625adc1c",
+      "title": "[해외뉴스] 디지몬: 더 무비",
+      "snippet": "Digimon: The Movie Box Office Mojo",
+      "source": "Box Office Mojo",
+      "source_badge": "해외뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb2tOaDVXQ01DZThVRVotRTBURUpRWDZ4bzZFRlMzRmlEZ0R3dzRLVEU0cGJsOThSOThPM1U1dTFCVTBLQkNjQThyV2RUR2doczF0Z0tnTFo2VnBYQm9sdVl4Y2lwY2hQeW8xbFhTOXc0aWFEVG5PSEdSc0VRMFpiRk15enZkaENGSFR3LVYxalBlQ3lkRW53MlFrMUpZXzA?oc=5",
+      "image": null,
+      "timestamp": 1798021993,
+      "created_at": "2026-12-23 19:33",
+      "title_orig": "Digimon: The Movie"
     },
     {
       "id": "477343f175fa7a0b04f89ec5c6db8ba6",
@@ -1552,6 +1594,19 @@
       "title_orig": "EX14-066 (DCG)"
     },
     {
+      "id": "379d76101463331f03fac5a6f421419d",
+      "title": "[인스타] 이번 2027 점프페스타에서 메가하우스의 디지몬 신상 제품들을 직접 볼 수 있다고해요😆 오챠토모 시리즈랑 피타큐토 그리고 토비마스 다 너무 귀엽지 않나요?! 😍 @mega_girlshobby #디지몬 #digimon #デジモン #digimonmerch #anime",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "sns",
+      "category_name": "SNS/해외",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1paW1RZTlJVFVFOXYtOU1pRV9VZFFTRldpTUd2aTc5dWc3MUlEeHVTUDF3SWprNHNsbExNZFdJRlpERXZGWEM0em1ZWWtJSTl2c2c?oc=5",
+      "image": null,
+      "timestamp": 1797643805,
+      "created_at": "2026-12-19 10:30"
+    },
+    {
       "id": "e8a7cc0e84f360c9376f94753fe7814a",
       "title": "[일본뉴스] ⟪디지몬 어드벤처 팝업 숍⟫ 키디랜드 하라주쿠점·오사카 우메다점에서",
       "snippet": "⟪デジモンアドベンチャー POP-UP SHOP⟫ キデイランド原宿店・大阪梅田店で ｄメニューニュース",
@@ -2731,21 +2786,6 @@
       "title_ja": "【デジモン30周年記念作品】TVアニメシリーズ第11作目がついに始動！『デジモンアオノアカシ』2027年4月4日（日）より放送開始！ | 東映アニメーション株式会社のプレスリリース"
     },
     {
-      "id": "4f803f25a546867220865f8b2297b96a",
-      "title": "[일본뉴스] 『디지몬』 신작은 내년 4월 방송으로 시리즈 첫 학원이 무대 『디지몬 아오노아카시』 캐스트 4명 발표",
-      "snippet": "『デジモン』新作は来年4月放送でシリーズ初の学園が舞台 『デジモンアオノアカシ』キャスト4人発表 オリコンニュース",
-      "source": "オリコンニュース",
-      "source_badge": "일본뉴스",
-      "category": "game",
-      "category_name": "신작/공식속보",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oeTh2MVY2X05DOHU0bEEwVWlTYkRNS2YxNnhNcWRZMERWWFBRWlRoN29DbXd6dzVSaTR3RFhnTUhCTWxMNkVPWmFYbHRMSk41QUljdzlBTFpHZw?oc=5",
-      "image": null,
-      "timestamp": 1797325200,
-      "created_at": "2026-12-15 18:00",
-      "title_orig": "『デジモン』新作は来年4月放送でシリーズ初の学園が舞台 『デジモンアオノアカシ』キャスト4人発表",
-      "title_ja": "『デジモン』新作は来年4月放送でシリーズ初の学園が舞台 『デジモンアオノアカシ』キャスト4人発表"
-    },
-    {
       "id": "baf4bd50d9a9dae39530ad1c7de9d0d4",
       "title": "[일본뉴스] 디지몬 아오노아카시: 토에이 애니메이션 \"수수께끼의 신작\"은 『디지몬』이었다 시리즈 첫 학원이 무대 내년 4월 4일부터 일요일 아침 방송",
       "snippet": "デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送 Mantan Web",
@@ -2893,6 +2933,21 @@
       "created_at": "2026-12-15 17:00",
       "title_orig": "デジモンアオノアカシ＞東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送（MANTANWEB）",
       "title_ja": "デジモンアオノアカシ＞東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送（MANTANWEB）"
+    },
+    {
+      "id": "7be63f2c380c8a7a2ab7a479488c9269",
+      "title": "[일본뉴스] 『디지몬』 신작은 내년 4월 방송으로 시리즈 첫 학원이 무대 『디지몬 아오노아카시』 캐스트 4명 발표",
+      "snippet": "『デジモン』新作は来年4月放送でシリーズ初の学園が舞台 『デジモンアオノアカシ』キャスト4人発表 オリコンニュース",
+      "source": "オリコンニュース",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xYWhVdGYxeEZIZ2NKNzBDTU9XamxTTHBoZWJrbmludXIxYTNsSGZJQjR5TGtWbXdsR2dMWlBDVUxMT3FQaFVVak5aOGZqQl9LSWd0eWF3?oc=5",
+      "image": null,
+      "timestamp": 1797321600,
+      "created_at": "2026-12-15 17:00",
+      "title_orig": "『デジモン』新作は来年4月放送でシリーズ初の学園が舞台 『デジモンアオノアカシ』キャスト4人発表",
+      "title_ja": "『デジモン』新作は来年4月放送でシリーズ初の学園が舞台 『デジモンアオノアカシ』キャスト4人発表"
     },
     {
       "id": "21a88d73028c14b5b3b407228019843a",
@@ -5014,8 +5069,8 @@
       "category_name": "게임/공식애니",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQTcwOG84X0xRZDdkNDNFV2M2bElweGltb25kRGFBaGhOUXVQeWJOZkJmdWItak5DY3JJRi1jdTRyOHlFS2hoTURxNnk5M05VZGVscDVoTVRGblpkZEpUTlhjWWJ5c21DLWFuRndqT0gxNjlKX05VVkpCakczdkJMV1pVTmkwc29PcnNtelJQcXgxT2pyeHhiWGIzUG5wU3piUmhGSHJEVTJMby1pdENMcDJiUXRuWkQyNnVhQkRieW9NU3dsV3Q4bndLdm5vSHJOVkNLR3ZjRE1hcm1KbWtkcEh2V3F0b2dh?oc=5",
       "image": null,
-      "timestamp": 1796537700,
-      "created_at": "2026-12-06 15:15",
+      "timestamp": 1796544000,
+      "created_at": "2026-12-06 17:00",
       "title_orig": "Digimon Story: Time Stranger, Resident Evil Requiem, More Games Win 2026 PlayStation Partner Awards"
     },
     {
