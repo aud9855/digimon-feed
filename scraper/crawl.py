@@ -181,7 +181,7 @@ def clean_text(text) -> str:
 
 
 def strip_query(url: str) -> str:
-    """쿼리스트링·# 제거 (루리웹 검색 결과 링크의 search_key 때문에 같은 글이 검색어마다 다른 id 가 되는 문제)"""
+    """쿼리스트링·# 제거 (루리웹 목록 링크의 쿼리 때문에 같은 글이 다른 id 가 되는 문제)"""
     try:
         p = urlsplit(url)
         return urlunsplit((p.scheme, p.netloc, p.path, "", ""))
@@ -587,28 +587,44 @@ def crawl_google_news_digimon():
     return items
 
 
-def _ruliweb_rows(url: str, limit: int):
-    """루리웹 게시판 목록 → (제목, 링크(쿼리 제거), 행) 목록"""
-    res = http_get(url)
-    if res.status_code != 200:
-        log_error(f"Ruliweb HTTP {res.status_code}: {url}")
-        return []
-    soup = BeautifulSoup(res.text, "html.parser")
-    out = []
-    for row in soup.select("tr.table_body")[:limit]:
-        title_elem = row.select_one("td.subject a.text_over") or row.select_one("td.subject a")
-        if not title_elem:
-            continue
-        title = clean_text(title_elem.get_text(strip=True))
-        link = title_elem.get("href", "")
-        if not link or "read/" not in link or "#cmt" in link or "notice" in row.get("class", []):
-            continue
-        if not link.startswith("http"):
-            link = "https://bbs.ruliweb.com" + link
-        # 검색 결과 링크의 ?search_type=…&search_key=… 를 떼어 같은 글은 같은 id 가 되도록
-        link = strip_query(link)
-        title = re.sub(r'\(\d+\)$', '', title).strip()
-        out.append((title, link, row))
+RULIWEB_PAGE_PAUSE = 1   # 같은 게시판의 다음 장을 받기 전에 쉬는 시간(초)
+
+
+def _ruliweb_rows(url: str, pages: int):
+    """루리웹 게시판 목록 앞쪽 pages 장 → (제목, 링크(쿼리 제거), 행) 목록
+
+    검색 주소(search_type=, search_key=)는 루리웹 robots.txt 가 막으므로 쓰지 않는다.
+    게시판을 그대로 받고, 디지몬 글은 부르는 쪽에서 제목으로 고른다.
+    """
+    out, seen = [], set()
+    for page in range(1, pages + 1):
+        if page > 1:
+            time.sleep(RULIWEB_PAGE_PAUSE)
+        page_url = url if page == 1 else f"{url}?page={page}"
+        res = http_get(page_url)
+        if res.status_code != 200:
+            log_error(f"Ruliweb HTTP {res.status_code}: {page_url}")
+            break
+        rows = BeautifulSoup(res.text, "html.parser").select("tr.table_body")
+        if not rows:   # 화면 구조가 바뀌면 조용히 0건이 되지 않게
+            log_error(f"Ruliweb 목록을 찾지 못함: {page_url}")
+            break
+        for row in rows:
+            title_elem = row.select_one("td.subject a.text_over") or row.select_one("td.subject a")
+            if not title_elem or "notice" in row.get("class", []):
+                continue
+            link = title_elem.get("href", "")
+            if "read/" not in link or "#cmt" in link:
+                continue
+            if not link.startswith("http"):
+                link = "https://bbs.ruliweb.com" + link
+            # ?page=… 등을 떼어 같은 글은 같은 id 가 되도록
+            link = strip_query(link)
+            if link in seen:   # 받는 사이 새 글이 올라와 다음 장으로 밀린 글
+                continue
+            seen.add(link)
+            title = re.sub(r'\(\d+\)$', '', clean_text(title_elem.get_text(strip=True))).strip()
+            out.append((title, link, row))
     return out
 
 
@@ -617,37 +633,34 @@ def _row_time(row) -> str:
     return time_elem.get_text(strip=True) if time_elem else ""
 
 
+def _is_digimon_hobby(title: str) -> bool:
+    """모형정보 게시판 글 중 디지몬 글인지 (제목에 '디지몬'이 없는 디지바이스·프론티어 상품 포함)"""
+    if "디지몬" in title or "디지바이스" in title:
+        return True
+    return "프론티어" in title and any(k in title for k in ("스피릿", "아그니몬", "볼프몬"))
+
+
 def crawl_ruliweb_hobby():
     items = []
-    # 디지몬, 프론티어, 쿠지, 완구/디지바이스 검색 교차 수집
-    search_keys = ["디지몬", "프론티어", "이치방쿠지 디지몬", "디지바이스"]
-    for skey in search_keys:
-        url = f"https://bbs.ruliweb.com/family/242/board/300017?search_type=subject&search_key={requests.utils.quote(skey)}"
-        try:
-            for title, link, row in _ruliweb_rows(url, 18):
-                if "board/300017/read/" not in link:
-                    continue
+    url = "https://bbs.ruliweb.com/family/242/board/300017"
+    try:
+        for title, link, row in _ruliweb_rows(url, 2):
+            if not _is_digimon_hobby(title):
+                continue
 
-                # 검색어 관련성 검증
-                title_l = title.lower()
-                if skey == "프론티어" and not any(k in title_l for k in ["디지몬", "스피릿", "아그니몬", "볼프몬"]):
-                    continue
-                if skey == "디지바이스" and not any(k in title_l for k in ["디지몬", "디지바이스", "펜들럼", "컬러"]):
-                    continue
+            img_elem = row.select_one("img.thumb")
+            img_src = img_elem.get("src") if img_elem else None
+            if img_src and img_src.startswith("//"):
+                img_src = "https:" + img_src
 
-                img_elem = row.select_one("img.thumb")
-                img_src = img_elem.get("src") if img_elem else None
-                if img_src and img_src.startswith("//"):
-                    img_src = "https:" + img_src
-
-                items.append(make_item(
-                    title=title, link=link, source="루리웹 모형정보", badge="루리웹",
-                    category=classify_category(title, "figure", "루리웹"),
-                    snippet="루리웹 피규어/프라모델/굿즈 정보 게시판 소식입니다.",
-                    image=img_src, raw_date=_row_time(row),
-                ))
-        except Exception as e:
-            log_error(f"Ruliweb ({skey}) crawling failed: {e}")
+            items.append(make_item(
+                title=title, link=link, source="루리웹 모형정보", badge="루리웹",
+                category=classify_category(title, "figure", "루리웹"),
+                snippet="루리웹 피규어/프라모델/굿즈 정보 게시판 소식입니다.",
+                image=img_src, raw_date=_row_time(row),
+            ))
+    except Exception as e:
+        log_error(f"Ruliweb board ({url}) crawling failed: {e}")
     return items
 
 
@@ -934,14 +947,16 @@ def crawl_figure_shops():
 def crawl_ruliweb_game_and_anime():
     """루리웹 콘솔/PC 게임 정보 및 애니메이션 정보 게시판"""
     items = []
-    boards = [
-        ("https://bbs.ruliweb.com/news/board/1001?search_type=subject&search_key=디지몬", "루리웹 콘솔뉴스", "game", "게임/공식애니"),
-        ("https://bbs.ruliweb.com/news/board/1003?search_type=subject&search_key=디지몬", "루리웹 PC뉴스", "game", "게임/공식애니"),
-        ("https://bbs.ruliweb.com/family/211/board/300015?search_type=subject&search_key=디지몬", "루리웹 애니정보", "game", "게임/공식애니"),
+    boards = [   # 주소, 받을 장 수 (수집 간격이 10시간까지 벌어져도 놓치지 않을 만큼), 이름, 분류
+        ("https://bbs.ruliweb.com/news/board/1001", 3, "루리웹 콘솔뉴스", "game", "게임/공식애니"),
+        ("https://bbs.ruliweb.com/news/board/1003", 2, "루리웹 PC뉴스", "game", "게임/공식애니"),
+        ("https://bbs.ruliweb.com/family/211/board/300015", 2, "루리웹 애니정보", "game", "게임/공식애니"),
     ]
-    for url, sname, cat, cat_name in boards:
+    for url, pages, sname, cat, cat_name in boards:
         try:
-            for title, link, row in _ruliweb_rows(url, 10):
+            for title, link, row in _ruliweb_rows(url, pages):
+                if "디지몬" not in title:
+                    continue
                 items.append(make_item(
                     title=f"[루리웹] {title}", link=link, source=sname, badge="루리웹",
                     category=(cat, cat_name),

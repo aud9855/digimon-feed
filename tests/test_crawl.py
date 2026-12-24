@@ -411,5 +411,57 @@ class MergeTest(unittest.TestCase):
         self.assertEqual([x["id"] for x in out], ["fresh"])
 
 
+class RuliwebTest(unittest.TestCase):
+    """robots.txt 가 막는 검색 주소 대신 게시판을 그대로 받아 제목으로 고름"""
+
+    @staticmethod
+    def _row(no, title, cls="table_body blocktarget", board="family/242/board/300017"):
+        return (f'<tr class="{cls}"><td class="subject"><a class="text_over" '
+                f'href="https://bbs.ruliweb.com/{board}/read/{no}?">{title}</a></td><td class="time">2026.12.23</td></tr>')
+
+    def _run(self, func, pages):
+        """pages: {주소 끝 → 행 HTML}. 받은 주소와 결과를 돌려줌"""
+        urls = []
+
+        def fake_get(url, *a, **kw):
+            urls.append(url)
+            body = next((h for end, h in pages.items() if url.endswith(end)), "")
+            return mock.Mock(status_code=200, text=f"<table>{body or self._row(1, '다른 글')}</table>")
+
+        with mock.patch.object(crawl, "http_get", fake_get), mock.patch.object(crawl.time, "sleep"):
+            return urls, func()
+
+    def test_no_url_blocked_by_robots(self):
+        blocked = ("/search", "cate=", "view=", "search_type=", "search_key=", "orderby=", "range=", "custom_list=")
+        for func in (crawl.crawl_ruliweb_hobby, crawl.crawl_ruliweb_game_and_anime):
+            urls, _ = self._run(func, {})
+            self.assertTrue(urls)
+            for url in urls:
+                self.assertFalse([b for b in blocked if b in url], url)
+
+    def test_hobby_filter_and_paging(self):
+        _, items = self._run(crawl.crawl_ruliweb_hobby, {
+            "300017": self._row(9, "[알림] 디지몬 공지", cls="table_body notice inside")
+            + self._row(10, "[플렉스] 고질라X디지몬 오메가몬(2)") + self._row(11, "건담 프론티어 예약")
+            + self._row(12, "프론티어 아그니몬 피규어"),
+            "?page=2": self._row(12, "프론티어 아그니몬 피규어") + self._row(13, "디지바이스 재판매"),
+        })
+        self.assertEqual([x["title"] for x in items], ["[플렉스] 고질라X디지몬 오메가몬", "프론티어 아그니몬 피규어", "디지바이스 재판매"])
+        # 검색으로 받던 때와 같은 링크 → 같은 id (이미 있는 글이 새 글로 또 들어오지 않음)
+        self.assertEqual(items[0]["link"], "https://bbs.ruliweb.com/family/242/board/300017/read/10")
+
+    def test_game_board_keeps_digimon_only(self):
+        _, items = self._run(crawl.crawl_ruliweb_game_and_anime, {
+            "1001?page=3": self._row(21, "디지몬 스토리 신규 영상", board="news/board/1001") + self._row(22, "디지털 싱글 발매", board="news/board/1001"),
+        })
+        self.assertEqual([(x["title"], x["source"]) for x in items], [("[루리웹] 디지몬 스토리 신규 영상", "루리웹 콘솔뉴스")])
+
+    def test_layout_change_is_reported(self):
+        with mock.patch.object(crawl, "http_get", return_value=mock.Mock(status_code=200, text="<p>점검</p>")), \
+                mock.patch.object(crawl, "log_error") as err:
+            self.assertEqual(crawl.crawl_ruliweb_hobby(), [])
+        err.assert_called_once()
+
+
 if __name__ == "__main__":
     unittest.main()
