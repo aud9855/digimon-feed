@@ -9,8 +9,9 @@ Wikimon(wikimon.net) 각 디지몬 문서의 "Evolves From" / "Evolves To" 목�
   - 프로젝트를 밝히는 User-Agent
   - 저장하는 것은 진화 연결·조건·출처 이름뿐 (문서 본문은 저장하지 않음), 화면에 "출처: Wikimon" 표시
 
-입력  public/data/dex.json (Digi-API 이름 = Wikimon 문서 제목)
+입력  public/data/dex.json (Digi-API 이름 = Wikimon 문서 제목. Digi-API 에 없는 공식 디지몬은 wiki_titles.py 로 제목을 만듦)
 출력  data/wikimon/evolutions.json   {제목: {"from": [...], "to": [...]}}
+                                     "added": 처음 전체 수집 뒤에 따로 받은 제목 (build_dex.py 가 상대 쪽에도 이어 줌)
       data/wikimon/report.md         분류 안 된 출처·템플릿 통계 (규칙 손볼 때 확인용)
 
 사용: python scraper/collect_wikimon.py [--max-requests N]            # 아직 없는 문서만
@@ -26,6 +27,7 @@ import requests
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from jsonio import load_json, write_json, write_text  # noqa: E402
+from wiki_titles import TITLES_FILE, wiki_title  # noqa: E402
 
 API = "https://wikimon.net/api.php"
 DEX_FILE = "public/data/dex.json"
@@ -273,9 +275,21 @@ def fetch_batch(session, titles, delay=DELAY):
 TIME_BUDGET = 65 * 60
 
 
-def save(out, stats, missing):
+def dex_titles(dex, manual):
+    """도감 항목들 → (문서 제목 목록, {정규화한 이름: 제목}). 이름이 겹치면 Digi-API 쪽이 우선"""
+    api = {e["api_name"] for e in dex if e.get("api_name")}
+    new = {wiki_title(e, manual) for e in dex if not e.get("api_name")} - api - {""}
+    by_norm = {norm_target(t): t for t in sorted(api)}
+    for t in sorted(new):
+        by_norm.setdefault(norm_target(t), t)
+    return sorted(api | new), by_norm
+
+
+def save(out, stats, missing, added=()):
     write_json(OUT_FILE, {"source": "https://wikimon.net (Evolves From / Evolves To)", "updated": time.strftime("%Y-%m-%d"),
-                          "digimons": dict(sorted(out.items()))}, separators=(",", ":"))
+                          "added": sorted(added), "digimons": dict(sorted(out.items()))}, separators=(",", ":"))
+    if not stats["refresh"] and os.path.exists(REPORT_FILE):
+        return  # 몇 종만 받은 통계로 전체 수집 보고를 덮지 않음 (찾지 못한 제목은 실행 기록에 나옴)
     write_text(REPORT_FILE, "".join([
         "# Wikimon 수집 보고\n\n",
         f"- 문서 {len(out)}종, 찾지 못한 제목 {len(missing)}개\n",
@@ -305,10 +319,13 @@ def process_pages(data, q_to_api, by_norm, out, stats, missing=None, deferred=No
             continue
         text = page["revisions"][0].get("slots", {}).get("main", {}).get("content", "")
         ref_defs = dict(re.findall(r"<ref\s+name\s*=\s*\"?([^\">/]+?)\"?\s*>(.*?)</ref>", text, re.S))
-        out[title] = {
+        item = {
             "from": parse_list(section(text, "Evolves From"), by_norm, ref_defs, stats),
             "to": parse_list(section(text, "Evolves To"), by_norm, ref_defs, stats),
         }
+        if out.get(title) != item:
+            out[title] = item
+            stats["changed"] += 1
 
 
 def main():
@@ -317,31 +334,39 @@ def main():
     batch_size = int(sys.argv[sys.argv.index("--batch") + 1]) if "--batch" in sys.argv else BATCH
     refresh = "--refresh" in sys.argv
     dex = load_json(DEX_FILE, {}).get("digimons", [])
-    all_titles = sorted({e["api_name"] for e in dex if e.get("api_name")})
-    if not all_titles:
+    if not any(e.get("api_name") for e in dex):
         raise SystemExit(f"{DEX_FILE} 에 Digi-API 이름이 없습니다 — 중단")
-    by_norm = {norm_target(t): t for t in all_titles}
+    all_titles, by_norm = dex_titles(dex, load_json(TITLES_FILE, {}))
     # 기존 데이터에서 시작해 받은 문서만 덮어씀 (--refresh 가 중간에 끊겨도 나머지는 기존 값 유지)
-    out = load_json(OUT_FILE, {}).get("digimons", {})
+    saved = load_json(OUT_FILE, {})
+    out, before, added = saved.get("digimons", {}), set(saved.get("digimons", {})), set(saved.get("added", []))
     titles = list(all_titles) if refresh else [t for t in all_titles if t not in out]  # 이어받기: 아직 없는 것만
     print(f"대상 {len(titles)}종 (보유 {len(out)}종{', 전체 갱신' if refresh else ''})", flush=True)
     session = requests.Session()
     session.headers["User-Agent"] = UA
-    stats, missing, deferred_titles, started = collections.Counter(), [], [], time.time()
+    stats, missing, deferred_titles, started = collections.Counter(refresh=int(refresh)), [], [], time.time()
+
+    def store():
+        if stats["changed"]:
+            # 맨 처음 전체 수집은 서로의 링크가 다 들어 있어 added 로 표시하지 않음
+            save(out, stats, missing, added | (set(out) - before if before else set()))
+
     try:
-        collect(session, titles, batch_size, max_req, delay, by_norm, out, stats, missing, deferred_titles, started)
+        collect(session, titles, batch_size, max_req, delay, by_norm, out, stats, missing, deferred_titles, started, store)
     except Blocked as e:
         # 재시도해도 소용없으므로 바로 멈춤 (받은 것까지는 이미 저장됨). Actions 에서는 경고로 표시
         print(f"::warning::Wikimon 이 요청을 막았습니다 ({e}) — 수집을 멈춥니다. 로컬 PC에서 실행해 주세요.", flush=True)
-    if not stats["batches_ok"]:
-        print("새로 받은 문서 없음 — 파일을 다시 쓰지 않음", flush=True)  # 날짜만 바뀐 커밋 방지
+    if missing:
+        print(f"::warning::Wikimon 에서 찾지 못한 제목: {', '.join(missing)} — {TITLES_FILE} 에 문서 제목을 적어 주세요.", flush=True)
+    if not stats["changed"]:
+        print("새로 받거나 바뀐 문서 없음 — 파일을 다시 쓰지 않음", flush=True)  # 날짜만 바뀐 커밋 방지
         return
 
-    save(out, stats, missing)
+    store()
     print(f"저장: {OUT_FILE} ({len(out)}종), 찾지 못함 {len(missing)}", flush=True)
 
 
-def collect(session, titles, batch_size, max_req, delay, by_norm, out, stats, missing, deferred_titles, started):
+def collect(session, titles, batch_size, max_req, delay, by_norm, out, stats, missing, deferred_titles, started, store):
     total_batches = (len(titles) + batch_size - 1) // batch_size
     for n, i in enumerate(range(0, len(titles), batch_size)):
         if n >= max_req or time.time() - started > TIME_BUDGET:
@@ -356,9 +381,8 @@ def collect(session, titles, batch_size, max_req, delay, by_norm, out, stats, mi
             print(f"  묶음 {n + 1} 실패 — 건너뜀", flush=True)
             continue
         process_pages(data, q_to_api, by_norm, out, stats, missing, deferred_titles)
-        stats["batches_ok"] += 1
         print(f"  묶음 {n + 1}/{total_batches}: 누적 {len(out)}종", flush=True)
-        save(out, stats, missing)  # 묶음마다 저장 (중간에 끊겨도 이어받기)
+        store()  # 묶음마다 저장 (중간에 끊겨도 이어받기)
 
     # 응답 크기 한도로 잘린 문서(deferred)가 있으면 소량 묶음(10개씩)으로 이어서 수집
     for i in range(0, len(deferred_titles), 10):
@@ -371,8 +395,7 @@ def collect(session, titles, batch_size, max_req, delay, by_norm, out, stats, mi
         if not data:
             continue
         process_pages(data, q_to_api, by_norm, out, stats)
-        stats["batches_ok"] += 1
-        save(out, stats, missing)
+        store()
 
 
 if __name__ == "__main__":

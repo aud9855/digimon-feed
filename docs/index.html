@@ -193,17 +193,17 @@
 
       <!-- Filter Bar: Site/Platform Chips (Intuitive Site Filters) -->
       <div class="flex items-center gap-1.5 overflow-x-auto pb-1 no-scrollbar text-xs font-bold">
-        <button onclick="setCategory('all')" class="cat-chip touch-press px-3.5 py-2 rounded-xl transition bg-[#004ce8] text-white shrink-0 shadow-md shadow-blue-600/30 border border-blue-400/40" data-cat="all">전체</button>
-        <button onclick="setCategory('site_dweb')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_dweb">🌐 공식 (디지몬웹)</button>
-        <button onclick="setCategory('site_card')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_card">🃏 디지카 (TCG)</button>
-        <button onclick="setCategory('site_wiki')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_wiki">📖 위키몬</button>
-        <button onclick="setCategory('site_hobby')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_hobby">🧸 루리웹/하비</button>
-        <button onclick="setCategory('site_game')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_game">🎮 게임/애니</button>
-        <button onclick="setCategory('site_community')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_community">💬 커뮤니티 (디시/아카)</button>
-        <button onclick="setCategory('site_x')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_x">🐦 X (트위터)</button>
-        <button onclick="setCategory('site_insta')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_insta">📸 인스타</button>
-        <button onclick="setCategory('site_youtube')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_youtube">▶️ 유튜브</button>
-        <button onclick="setCategory('site_news')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_news">📰 뉴스/웹진</button>
+        <button onclick="setCategory('all')" class="cat-chip touch-press px-3.5 py-2 rounded-xl transition bg-[#004ce8] text-white shrink-0 shadow-md shadow-blue-600/30 border border-blue-400/40" data-cat="all">전체<span class="cat-count ml-1 font-semibold opacity-70"></span></button>
+        <button onclick="setCategory('site_dweb')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_dweb">🌐 공식 (디지몬웹)<span class="cat-count ml-1 font-semibold opacity-70"></span></button>
+        <button onclick="setCategory('site_card')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_card">🃏 디지카 (TCG)<span class="cat-count ml-1 font-semibold opacity-70"></span></button>
+        <button onclick="setCategory('site_wiki')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_wiki">📖 위키몬<span class="cat-count ml-1 font-semibold opacity-70"></span></button>
+        <button onclick="setCategory('site_figure')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_figure">🧸 피규어/굿즈<span class="cat-count ml-1 font-semibold opacity-70"></span></button>
+        <button onclick="setCategory('site_game')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_game">🎮 게임/애니<span class="cat-count ml-1 font-semibold opacity-70"></span></button>
+        <button onclick="setCategory('site_community')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_community">💬 커뮤니티 (디시/아카)<span class="cat-count ml-1 font-semibold opacity-70"></span></button>
+        <button onclick="setCategory('site_x')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_x">🐦 X (트위터)<span class="cat-count ml-1 font-semibold opacity-70"></span></button>
+        <button onclick="setCategory('site_insta')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_insta">📸 인스타<span class="cat-count ml-1 font-semibold opacity-70"></span></button>
+        <button onclick="setCategory('site_youtube')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_youtube">▶️ 유튜브<span class="cat-count ml-1 font-semibold opacity-70"></span></button>
+        <button onclick="setCategory('site_news')" class="cat-chip touch-press px-3 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs" data-cat="site_news">📰 뉴스/웹진<span class="cat-count ml-1 font-semibold opacity-70"></span></button>
         <button onclick="toggleBookmarkFilter()" id="bookmark-filter-btn" class="cat-chip touch-press px-3.5 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 shrink-0 flex items-center gap-1 ml-auto shadow-xs">
           <span class="text-amber-400">★</span>
           <span>스크랩</span>
@@ -224,13 +224,43 @@
         </div>
       </div>
 
+      <!-- 다가오는 발매 (공식 상품). 예정 상품이 없으면 숨김 -->
+      <section id="release-section" aria-labelledby="release-heading" class="hidden bg-white/90 dark:bg-[#070e22]/90 rounded-2xl border border-blue-200 dark:border-blue-900/60 shadow-xs overflow-hidden">
+        <div class="flex items-center justify-between px-3 pt-2.5 pb-1">
+          <h2 id="release-heading" class="text-xs font-black text-[#004ce8] dark:text-blue-400">📅 다가오는 발매</h2>
+          <button id="release-more-btn" onclick="toggleReleases()" aria-controls="release-list" class="touch-press px-2 py-1 -my-1 -mr-1 text-[11px] font-bold text-slate-500 dark:text-slate-400 hover:text-[#004ce8] dark:hover:text-blue-300"></button>
+        </div>
+        <ul id="release-list" class="pb-1.5"></ul>
+      </section>
+
       <!-- Status Info Bar -->
       <div class="flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400 px-1 pt-0.5">
         <div class="flex items-center gap-1.5 font-medium">
           <span class="text-blue-500 font-mono">SYS //</span>
-          <span id="last-updated-text">최신순 정렬됨</span>
+          <button id="source-status-btn" onclick="toggleSourceStatus()" aria-expanded="false" aria-controls="source-status" title="소스별 수집 결과 보기" class="touch-press inline-flex items-center gap-1 min-h-[28px] -my-1 text-left hover:text-[#004ce8] dark:hover:text-blue-300">
+            <span id="last-updated-text">최신순 정렬됨</span>
+            <span aria-hidden="true" class="text-[9px]">▾</span>
+          </button>
         </div>
         <div id="item-count-text" class="font-bold text-[#004ce8] dark:text-blue-400 font-mono">0 ENTRIES</div>
+      </div>
+
+      <!-- 마지막 수집 뒤 STALE_HOURS 넘게 지났을 때만 보임 -->
+      <button id="stale-bar" onclick="toggleSourceStatus()" aria-expanded="false" aria-controls="source-status" class="hidden touch-press w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-left bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-900/60">
+        <span id="stale-bar-text" class="text-xs font-black text-amber-700 dark:text-amber-300"></span>
+        <span class="shrink-0 text-[11px] font-bold text-amber-700 dark:text-amber-300">소스별 결과</span>
+      </button>
+
+      <!-- 소스별 수집 결과 (digimon_feeds.json 의 sources). 갱신 시각을 누르면 열림 -->
+      <section id="source-status" aria-label="소스별 수집 결과" class="hidden bg-white/90 dark:bg-[#070e22]/90 rounded-2xl border border-blue-200 dark:border-blue-900/60 shadow-xs px-3 py-2.5 space-y-1.5">
+        <p id="source-status-summary" class="text-xs font-bold text-slate-600 dark:text-slate-300"></p>
+        <ul id="source-status-list" class="text-[11px] divide-y divide-slate-100 dark:divide-slate-800"></ul>
+      </section>
+
+      <!-- 지난번 이후 새 글. 새 글이 없거나 첫 방문이면 숨김 -->
+      <div id="new-bar" class="hidden flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-red-50 dark:bg-red-950/40 border border-red-200 dark:border-red-900/60">
+        <span id="new-bar-text" role="status" class="text-xs font-black text-red-600 dark:text-red-400"></span>
+        <button id="new-only-btn" onclick="toggleOnlyNew()" aria-pressed="false" class="touch-press min-h-[32px] px-2.5 -my-1 -mr-1 rounded-lg text-[11px] font-bold text-red-700 dark:text-red-300 hover:bg-red-100 dark:hover:bg-red-900/40"></button>
       </div>
 
       <!-- Feeds List: Actual 'Blue Card' Form-Factor Cards -->
@@ -260,8 +290,11 @@
 
         <div id="dex-level-chips" class="flex items-center gap-1.5 overflow-x-auto pb-1 no-scrollbar"></div>
 
-        <div class="flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400 px-1">
+        <div id="dex-newest" class="hidden"></div>
+
+        <div class="flex items-center justify-between gap-2 text-[11px] text-slate-500 dark:text-slate-400 px-1">
           <span id="dex-count-text" class="font-bold text-[#004ce8] dark:text-blue-400 font-mono">LOADING…</span>
+          <button id="dex-sort-btn" onclick="toggleDexSort()" class="hidden touch-press ml-auto px-2 py-1 rounded-lg font-bold text-blue-600 dark:text-blue-400 border border-blue-200 dark:border-blue-900/60"></button>
           <label class="flex items-center gap-1.5 cursor-pointer select-none">
             <input id="dex-include-ex" type="checkbox" onchange="onDexIncludeEx(this.checked)" class="accent-[#004ce8]">
             <span>공식 외 디지몬(EX) 포함</span>
@@ -393,6 +426,7 @@
       return escapeHtml(JSON.stringify(v ?? null));
     }
     function safeUrl(u) {
+      if (!u) return ''; // new URL(null, …) 은 '…/null' 이라는 멀쩡한 주소가 되어 없는 그림을 요청하게 됨
       try {
         const url = new URL(u, location.href);
         return (url.protocol === 'http:' || url.protocol === 'https:') ? url.href : '';
@@ -441,20 +475,110 @@
       return dateStr ? dateStr.split(' ')[0] : `${Math.floor(diff / 86400)}일 전`;
     }
 
-    // Title Cleaner
+    // Title Cleaner: 수집기가 붙인 말머리 제거 (같은 말이 배지에 있음). 목록은 crawl.py 의 SOURCE_PREFIXES 와 맞출 것
     function cleanTitle(rawTitle) {
       if (!rawTitle) return '';
+      // 제목 앞의 【한정 판매】·【디지몬 UP】 같은 말은 배지에 없는 정보라 남김
       return rawTitle
-        .replace(/^\[(r\/digimon|r\/디지카|트윗|인스타|영상|해외공식|국내공식|뉴스|공식|공식 상품)\]\s*/i, '')
-        .replace(/^【[^】]+】\s*/, '')
+        .replace(/^\[(r\/digimon|r\/디지카|트윗|인스타|영상|해외공식|국내공식|뉴스|공식|공식 상품|해외뉴스|일본뉴스|하비뉴스|애니뉴스|디지카|위키몬 신규|루리웹|아카라이브|네이버)\]\s*/i, '')
         .trim();
+    }
+
+    // 수집기가 요약이 없을 때 넣는 고정 문구 (crawl.py 의 snippet=). 배지·출처와 같은 말이라 보여 주지 않음
+    const FIXED_SNIPPET_RE = new RegExp('^(?:(?:' + [
+      '인스타그램 디지몬 관련 공개 게시물',
+      'X\\(트위터\\) 디지몬 공식/굿즈 속보 트윗',
+      'YouTube 최신 디지몬 공식/인기 영상',
+      '루리웹 피규어/프라모델/굿즈 정보 게시판 소식',
+      '디시인사이드 .{1,20} 갤러리 추천 개념글',
+      'WithTheWill 글로벌 디지몬 최신 뉴스',
+      'Wikimon에 새로 등록된 공식 신규 문서 \\(.*\\)',
+      '.{1,30} 디지몬 (?:최신 소식|관련 소식|카드게임 소식|하비/완구 소식|글로벌 보도)',
+    ].join('|') + ')입니다\\.|.{1,40} 보도자료|디지몬 공식 사이트 (?:ニュース|商品情報|뉴스|상품 정보))$');
+
+    const plainText = v => String(v || '').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+
+    // 카드에 보여 줄 요약. 새로 알려 주는 것이 없으면 ''
+    function cleanSnippet(item) {
+      const text = String(item.snippet || '').replace(/\u200b/g, '').replace(/\s*\.\.\.\s*Read more$/, '…').replace(/\s+/g, ' ').trim();
+      const plain = plainText(text);
+      if (!plain || FIXED_SNIPPET_RE.test(text)) return '';
+      const isGoogleNews = String(item.link || '').startsWith('https://news.google.com/');
+      const repeatsTitle = [item.title_orig, item.title, cleanTitle(item.title)].map(plainText).some(t =>
+        // 구글 뉴스의 요약은 늘 '제목 + 언론사'. 긴 제목은 요약 쪽이 120자에서 잘림
+        t && (t.startsWith(plain) || (isGoogleNews && plain.startsWith(t))));
+      return repeatsTitle ? '' : text;
+    }
+
+    // 탭(위쪽 칩)마다 어떤 글을 보여 줄지. 분류(category)는 수집기가 원제와 번역 제목을 함께 보고 정함
+    const NEWS_BADGES = ['뉴스', '해외뉴스', '일본뉴스', '애니뉴스', '글로벌뉴스', '공식/글로벌'];
+    function matchesTab(item, tab) {
+      const sbadge = item.source_badge || '';
+      const cat = item.category || '';
+      switch (tab) {
+        case 'all': return true;
+        case 'site_dweb': return sbadge === '디지몬웹';
+        case 'site_card': return sbadge === '디지카' || cat === 'card';
+        case 'site_wiki': return sbadge === '위키몬' || sbadge === '위키몬 신규';
+        case 'site_figure': return cat === 'figure';   // 출처와 상관없이 피규어·굿즈 글 모두
+        case 'site_game': return cat === 'game';
+        case 'site_community': return ['디시', '아카라이브'].includes(sbadge);
+        case 'site_x': return sbadge === 'X(트위터)';
+        case 'site_insta': return sbadge === '인스타그램';
+        case 'site_youtube': return sbadge === '유튜브';
+        case 'site_news': return NEWS_BADGES.includes(sbadge);
+        default: return cat === tab;
+      }
+    }
+
+    // 탭마다 보일 카드 수 (기간 안, 묶음은 한 장으로 — 스크랩 보기는 묶지 않으므로 grouped=false). 검색어는 세지 않음
+    function tabCounts(items, tabs, grouped = true) {
+      const counts = {};
+      tabs.forEach(tab => {
+        const list = items.filter(item => matchesTab(item, tab));
+        counts[tab] = grouped ? groupCards(list).length : list.length;
+      });
+      return counts;
+    }
+
+    // 같은 소식 묶기: 수집기(crawl.py 의 group_feeds)가 group 에 대표 글의 id 를 넣음. 없는 옛 데이터에서는 한 장씩 그대로.
+    // 대표가 기간·검색에서 빠졌으면 남은 글 중 가장 먼저 올라온 글이 대신함. 결과는 대표 글의 최신순
+    function groupCards(items) {
+      const groups = new Map();
+      items.forEach(item => {
+        const key = item.group || item.id;
+        if (groups.has(key)) groups.get(key).push(item);
+        else groups.set(key, [item]);
+      });
+      return [...groups].map(([key, list]) => {
+        const lead = list.find(x => x.id === key) || list.reduce((a, b) => ((b.timestamp || 0) < (a.timestamp || 0) ? b : a));
+        return { key, lead, others: list.filter(x => x !== lead) };
+      }).sort((a, b) => (b.lead.timestamp || 0) - (a.lead.timestamp || 0));
+    }
+
+    // 새 글: 수집기(crawl.py 의 merge_feeds)가 글을 처음 받은 시각을 first_seen(초)에 넣음.
+    // 기준(since)이 0이면 첫 방문이라 새 글 없음. first_seen 이 없는 옛 데이터도 새 글이 아님
+    function isNewItem(item, since) {
+      return since > 0 && Number(item.first_seen || 0) > since;
+    }
+    // 묶음은 접힌 글 중 하나만 새 글이어도 새 카드
+    function isNewCard(card, since) {
+      return isNewItem(card.lead, since) || card.others.some(x => isNewItem(x, since));
+    }
+    function latestFirstSeen(items) {
+      return items.reduce((m, x) => Math.max(m, Number(x.first_seen) || 0), 0);
+    }
+    // 이번 방문의 기준과 다음 방문을 위해 저장할 값. stored: 지난번에 저장한 값(없으면 0), session: 이 탭에서 이미 정한 기준(없으면 null)
+    function nextSeenMark(stored, session, items) {
+      const since = session ?? stored;
+      return { since, save: Math.max(stored, latestFirstSeen(items)) };
     }
 
     // Bookmarks (스크랩)
     // 카드에 필요한 필드를 복사해 저장 → 피드에서 지워진 뒤(90일 경과)에도 스크랩이 남음
     // 저장 형식: [{ id, title, ... }]. 예전 형식(id 문자열 배열)도 읽고, 피드를 받은 뒤 내용을 채움
     const BOOKMARK_KEY = 'digi_bookmarks';
-    const BOOKMARK_FIELDS = ['id', 'title', 'snippet', 'source', 'source_badge', 'category', 'category_name', 'link', 'image', 'timestamp', 'created_at'];
+    const BOOKMARK_FIELDS = ['id', 'title', 'title_orig', 'snippet', 'source', 'source_badge', 'category', 'category_name', 'link', 'image', 'timestamp', 'created_at'];
     let bookmarksMem = null; // 저장소가 막혀 있거나 저장에 실패해도 이번 세션 동안은 유지
 
     function snapshotItem(item) {
@@ -528,6 +652,7 @@
       selectedPeriodDays = days;
       lsSet('digi_period', String(days));
       updatePeriodButtons();
+      resetPaging();
       renderCards();
     }
 
@@ -542,6 +667,55 @@
       });
     }
 
+    // 지난번 이후 새 글. 기준은 탭을 처음 연 순간 정하고 sessionStorage 에 둠 → 새로고침해도 NEW 가 사라지지 않음.
+    // 저장소가 막혀 있으면 기준 0(NEW 없음)으로 그대로 동작
+    const LAST_SEEN_KEY = 'digi_last_seen';
+    let newSince = 0;
+    let showOnlyNew = false;
+
+    // 휴대폰·설치 앱처럼 탭을 오래 열어 두면 기준이 며칠씩 묵어 이미 본 글까지 NEW 로 남음 → 이 시간이 지나면 새 방문으로 봄
+    const SEEN_MARK_TTL = 3 * 3600 * 1000;
+    let memMark = null; // sessionStorage 가 막혀도 이 페이지 안에서는 기준 유지 { since, at }
+
+    function updateSeenMark() {
+      let mark = memMark;
+      try {
+        const v = JSON.parse(sessionStorage.getItem(LAST_SEEN_KEY) || 'null');
+        if (v && typeof v.since === 'number' && typeof v.at === 'number') mark = v;
+      } catch (_) {}
+      const now = Date.now();
+      const fresh = mark && now - mark.at >= 0 && now - mark.at < SEEN_MARK_TTL;
+      const stored = parseInt(lsGet(LAST_SEEN_KEY, '0'), 10) || 0;
+      const next = nextSeenMark(stored, fresh ? mark.since : null, feeds);
+      newSince = next.since;
+      memMark = fresh ? mark : { since: newSince, at: now };
+      try { sessionStorage.setItem(LAST_SEEN_KEY, JSON.stringify(memMark)); } catch (_) {}
+      if (next.save > stored) lsSet(LAST_SEEN_KEY, String(next.save));
+    }
+
+    function toggleOnlyNew() {
+      showOnlyNew = !showOnlyNew;
+      resetPaging();
+      renderCards();
+    }
+
+    // 목록은 PAGE_SIZE 장씩 그림. 탭·검색·기간이 바뀌면 처음으로, 스크랩·새로고침으로 다시 그릴 때는 유지
+    const PAGE_SIZE = 60;
+    let shownCount = PAGE_SIZE;
+    function resetPaging() {
+      shownCount = PAGE_SIZE;
+    }
+    function showMore() {
+      shownCount += PAGE_SIZE;
+      renderCards();
+    }
+    // '더 보기'가 화면 가까이 오면 저절로 다음 장을 그림 (지원하지 않는 브라우저는 단추로)
+    const moreObserver = 'IntersectionObserver' in window
+      ? new IntersectionObserver(entries => {
+          if (entries.some(e => e.isIntersecting)) showMore();
+        }, { rootMargin: '600px 0px' })
+      : null;
+
     // Fetch Feeds
     async function fetchFeeds(isManual = false) {
       const icon = document.getElementById('refresh-icon');
@@ -554,11 +728,14 @@
         const data = await res.json();
 
         feeds = (data.feeds || []).sort((a, b) => (b.timestamp || 0) - (a.timestamp || 0));
+        updateSeenMark();
         feedsLoaded = true;
         feedLoadError = false;
         migrateBookmarks();
 
         document.getElementById('last-updated-text').textContent = `최근 갱신: ${data.last_updated || '방금 전'}`;
+        feedMeta = { lastUpdated: data.last_updated || '', sources: data.sources || null };
+        renderSourceStatus();
         renderCards();
       } catch (err) {
         console.error(err);
@@ -573,8 +750,187 @@
       }
     }
 
+    // 다가오는 발매: 공식 상품 중 발매 기간이 아직 안 지난 것을 가까운 순으로.
+    // release_date/release_until 은 수집기(crawl.py)가 넣음. 없는 옛 데이터에서는 줄이 숨겨짐
+    const RELEASE_PREVIEW = 3;
+    let releasesOpen = false;
+
+    // 한국 날짜 'YYYY-MM-DD' (보는 사람의 시간대와 무관)
+    function todayKst() {
+      return new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+    }
+
+    // Source Status: 수집 상태 (갱신 시각 경과, 소스별 건수·오류)
+    const STALE_HOURS = 12;
+
+    // 'YYYY-MM-DD HH:MM:SS'(한국 시각) → 지금까지 지난 시간. 읽을 수 없으면 null
+    function feedAgeHours(lastUpdated, nowMs) {
+      const m = /^(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2})(?::(\d{2}))?$/.exec(lastUpdated || '');
+      if (!m) return null;
+      const ms = Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4] - 9, +m[5], +(m[6] || 0));
+      return Math.max(0, (nowMs - ms) / 3600000);
+    }
+
+    // 소스 목록 → 화면에 쓸 요약. 순서는 JSON 그대로, 숫자도 JSON 그대로
+    function summarizeSources(sources) {
+      const rows = (Array.isArray(sources) ? sources : []).filter(s => s && s.name).map(s => ({
+        name: String(s.name),
+        count: Number(s.count) || 0,
+        errors: Number(s.errors) || 0,
+        lastError: s.last_error ? String(s.last_error) : '',
+      }));
+      return {
+        rows,
+        total: rows.reduce((n, r) => n + r.count, 0),
+        empty: rows.filter(r => r.count === 0).length,
+        failed: rows.filter(r => r.errors > 0).length,
+      };
+    }
+    // End Source Status
+
+    let feedMeta = { lastUpdated: '', sources: null };
+
+    function renderSourceStatus() {
+      const hours = feedAgeHours(feedMeta.lastUpdated, Date.now());
+      const stale = hours !== null && hours >= STALE_HOURS;
+      document.getElementById('stale-bar-text').textContent = stale ? `⚠ ${Math.floor(hours)}시간째 새로 수집되지 않았습니다` : '';
+      document.getElementById('stale-bar').classList.toggle('hidden', !stale);
+
+      const summary = summarizeSources(feedMeta.sources);
+      const summaryEl = document.getElementById('source-status-summary');
+      const list = document.getElementById('source-status-list');
+      if (!summary.rows.length) {
+        summaryEl.textContent = '이 데이터에는 소스별 기록이 없습니다.';
+        list.innerHTML = '';
+        return;
+      }
+      const parts = [`소스 ${summary.rows.length}곳에서 ${summary.total}건`];
+      if (summary.empty) parts.push(`0건 ${summary.empty}곳`);
+      if (summary.failed) parts.push(`오류 ${summary.failed}곳`);
+      summaryEl.textContent = (stale ? `⚠ 마지막 수집 뒤 ${Math.floor(hours)}시간이 지났습니다. ` : '') + `이번 수집: ${parts.join(' · ')}`;
+      list.innerHTML = summary.rows.map(r => {
+        const bad = r.count === 0;
+        const err = r.errors ? `<span class="text-amber-600 dark:text-amber-400"${r.lastError ? ` title="${escapeHtml(r.lastError)}"` : ''}>오류 ${r.errors}회</span>` : '';
+        return `<li class="flex items-center justify-between gap-2 py-1">
+          <span class="truncate ${bad ? 'text-red-600 dark:text-red-400 font-bold' : 'text-slate-600 dark:text-slate-300'}">${escapeHtml(r.name)}</span>
+          <span class="shrink-0 flex gap-2 font-mono">${err}<span class="${bad ? 'text-red-600 dark:text-red-400 font-bold' : 'text-slate-500 dark:text-slate-400'}">${r.count}건</span></span>
+        </li>`;
+      }).join('');
+    }
+
+    // 탭을 오래 열어 둔 뒤 돌아왔을 때 경과 시간을 다시 계산
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden && feedMeta.lastUpdated) renderSourceStatus();
+    });
+
+    function toggleSourceStatus() {
+      const panel = document.getElementById('source-status');
+      const open = panel.classList.toggle('hidden') === false;
+      for (const id of ['source-status-btn', 'stale-bar']) document.getElementById(id).setAttribute('aria-expanded', String(open));
+      if (open) renderSourceStatus();
+    }
+
+    function upcomingReleases(items, today) {
+      const seen = new Set();
+      return items
+        .filter(f => f.release_date && f.release_until)
+        .filter(f => {
+          // 같은 상품이 id 두 개로 저장돼 있기도 함. 발매가 연기되면 나중 것만 갱신되므로 최신(앞쪽) 하나만 남김
+          const key = f.title_orig || cleanTitle(f.title);
+          return !seen.has(key) && seen.add(key);
+        })
+        .filter(f => f.release_until >= today)
+        .sort((a, b) => a.release_until.localeCompare(b.release_until) || a.release_date.localeCompare(b.release_date));
+    }
+
+    // 날짜가 정해졌으면 D-day, '12월 중순'처럼 기간이면 그 달
+    function releaseBadge(item, today) {
+      if (item.release_date === item.release_until) {
+        const days = Math.round((Date.parse(item.release_date) - Date.parse(today)) / 86400000);
+        return days === 0 ? '오늘' : `D-${days}`;
+      }
+      const [y, m] = item.release_until.split('-');
+      return (y === today.slice(0, 4) ? '' : `${y.slice(2)}년 `) + `${Number(m)}월`;
+    }
+
+    function toggleReleases() {
+      releasesOpen = !releasesOpen;
+      renderReleases();
+    }
+
+    function renderReleases() {
+      const today = todayKst();
+      // 검색·스크랩·다른 탭에서는 결과를 가리지 않도록 숨김
+      const visible = !showOnlyBookmarks && !searchQuery && ['all', 'site_dweb'].includes(currentCategory);
+      const list = visible ? upcomingReleases(feeds, today) : [];
+      document.getElementById('release-section').classList.toggle('hidden', list.length === 0);
+
+      const btn = document.getElementById('release-more-btn');
+      btn.classList.toggle('hidden', list.length <= RELEASE_PREVIEW);
+      btn.textContent = releasesOpen ? '접기' : `${list.length}개 모두 보기`;
+      btn.setAttribute('aria-expanded', String(releasesOpen));
+
+      document.getElementById('release-list').innerHTML = (releasesOpen ? list : list.slice(0, RELEASE_PREVIEW)).map(item => {
+        const link = safeUrl(item.link);
+        const fixed = item.release_date === item.release_until;
+        const body = `
+          <span class="w-14 shrink-0 text-center text-[11px] font-black py-1 rounded-md border ${fixed
+            ? 'bg-amber-400 text-slate-950 border-amber-300'
+            : 'bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 border-blue-200 dark:border-blue-800'}">${escapeHtml(releaseBadge(item, today))}</span>
+          <span class="min-w-0">
+            <span class="block truncate text-[13px] font-bold text-slate-800 dark:text-slate-200">${escapeHtml(cleanTitle(item.title))}</span>
+            <span class="block truncate text-[11px] text-slate-500 dark:text-slate-400">${escapeHtml(item.snippet || '')}</span>
+          </span>`;
+        const cls = 'flex items-center gap-2.5 px-3 py-1.5';
+        return `<li>${link
+          ? `<a href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer" class="${cls} touch-press hover:bg-blue-50 dark:hover:bg-blue-950/40">${body}</a>`
+          : `<div class="${cls}">${body}</div>`}</li>`;
+      }).join('');
+    }
+
+    // 묶음 펼치기. 다시 그려도(스크랩 등) 펼친 상태가 남도록 묶음의 id 를 기억
+    const openGroups = new Set();
+
+    function toggleGroup(key, btn) {
+      const open = !openGroups.has(key);
+      if (open) openGroups.add(key);
+      else openGroups.delete(key);
+      btn.setAttribute('aria-expanded', String(open));
+      btn.querySelector('[data-arrow]').textContent = open ? '▲' : '▼';
+      btn.nextElementSibling.classList.toggle('hidden', !open);
+    }
+
+    function renderGroup(key, lead, others, bkIds) {
+      if (!others.length) return '';
+      const open = openGroups.has(key);
+      const label = lead.source_badge === '위키몬' ? '같은 날 등록된 카드 문서' : '같은 소식';
+      // relative z-10: 카드 전체를 덮는 제목 링크보다 위에 있어야 눌림
+      return `
+        <div class="relative z-10 mt-2.5">
+          <button onclick="toggleGroup(${jsArg(key)}, this)" aria-expanded="${open}" class="w-full min-h-[40px] flex items-center justify-between px-3 rounded-xl bg-blue-50 dark:bg-blue-950/50 border border-blue-200 dark:border-blue-900/60 text-xs font-bold text-blue-700 dark:text-blue-300 hover:border-blue-400">
+            <span>${label} ${others.length}건 더</span>
+            <span data-arrow class="text-[10px]" aria-hidden="true">${open ? '▲' : '▼'}</span>
+          </button>
+          <ul class="${open ? '' : 'hidden'} mt-1 divide-y divide-blue-100 dark:divide-blue-900/40">${others.map(item => {
+            const link = safeUrl(item.link);
+            const isBked = bkIds.has(item.id);
+            const body = `
+              <span class="text-[13px] font-bold leading-snug line-clamp-2 text-slate-800 dark:text-slate-200">${isNewItem(item, newSince) ? '<span class="text-[10px] font-black text-red-500 font-mono">NEW</span> ' : ''}${escapeHtml(cleanTitle(item.title))}</span>
+              <span class="block truncate text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">${escapeHtml(item.source || item.source_badge || '')} · ${escapeHtml(formatRelativeTime(item.timestamp, item.created_at))}</span>`;
+            return `
+              <li class="flex items-center gap-1">
+                ${link
+                  ? `<a href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer" class="flex-1 min-w-0 px-1 py-2">${body}</a>`
+                  : `<div class="flex-1 min-w-0 px-1 py-2">${body}</div>`}
+                <button onclick="toggleBookmark(${jsArg(item.id)}, event)" title="${isBked ? '스크랩 해제' : '스크랩 저장'}" aria-label="${isBked ? '스크랩 해제' : '스크랩 저장'}: ${escapeHtml(cleanTitle(item.title))}" aria-pressed="${isBked}" class="shrink-0 w-10 h-10 text-lg text-slate-300 dark:text-slate-600 hover:text-amber-400">${isBked ? '<span class="text-amber-400">★</span>' : '☆'}</button>
+              </li>`;
+          }).join('')}</ul>
+        </div>`;
+    }
+
     // Render Cards: 'Real Blue Card' Form Factor
     function renderCards() {
+      renderReleases();
       const container = document.getElementById('cards-container');
       const bks = getBookmarks();
       const bkIds = new Set(bks.map(b => b.id));
@@ -605,66 +961,52 @@
       }
       const q = searchQuery.toLowerCase();
 
-      const filtered = source.filter(item => {
-        // 스크랩 보기에서는 보관 기간 제한을 적용하지 않음
-        if (!showOnlyBookmarks && item.timestamp && (nowTs - item.timestamp > periodSeconds)) {
-          return false;
-        }
+      // 스크랩 보기에서는 보관 기간 제한을 적용하지 않음
+      const inPeriod = showOnlyBookmarks ? source
+        : source.filter(item => !(item.timestamp && (nowTs - item.timestamp > periodSeconds)));
+      updateTabCounts(inPeriod);
 
-        let matchesCat = false;
-        const sbadge = item.source_badge || '';
-        const cat = item.category || '';
-
-        if (currentCategory === 'all') {
-          matchesCat = true;
-        } else if (currentCategory === 'site_dweb') {
-          matchesCat = sbadge === '디지몬웹';
-        } else if (currentCategory === 'site_card') {
-          matchesCat = sbadge === '디지카' || cat === 'card';
-        } else if (currentCategory === 'site_wiki') {
-          matchesCat = sbadge === '위키몬' || sbadge === '위키몬 신규';
-        } else if (currentCategory === 'site_hobby') {
-          matchesCat = ['루리웹', '하비뉴스', '프반/하비'].includes(sbadge) && cat === 'figure';
-        } else if (currentCategory === 'site_game') {
-          matchesCat = (['루리웹', '네이버'].includes(sbadge) && cat === 'game') || cat === 'game';
-        } else if (currentCategory === 'site_community') {
-          matchesCat = ['디시', '아카라이브'].includes(sbadge);
-        } else if (currentCategory === 'site_x') {
-          matchesCat = sbadge === 'X(트위터)';
-        } else if (currentCategory === 'site_insta') {
-          matchesCat = sbadge === '인스타그램';
-        } else if (currentCategory === 'site_youtube') {
-          matchesCat = sbadge === '유튜브';
-        } else if (currentCategory === 'site_news') {
-          matchesCat = ['뉴스', '해외뉴스', '일본뉴스', '애니뉴스', '글로벌뉴스', '공식/글로벌'].includes(sbadge);
-        } else {
-          matchesCat = cat === currentCategory;
-        }
-
+      const filtered = inPeriod.filter(item => {
         const matchesSearch = !q ||
                               String(item.title || '').toLowerCase().includes(q) ||
                               (item.snippet && String(item.snippet).toLowerCase().includes(q));
-
-        return matchesCat && matchesSearch;
+        return matchesTab(item, currentCategory) && matchesSearch;
       });
 
-      document.getElementById('item-count-text').textContent = `${filtered.length} ENTRIES`;
+      // 스크랩 보기에서는 묶지 않음 (저장한 글이 접힌 채 숨지 않도록)
+      const allCards = showOnlyBookmarks ? filtered.map(lead => ({ key: lead.id, lead, others: [] })) : groupCards(filtered);
 
-      if (filtered.length === 0) {
+      // 지금 탭·검색 안의 새 카드 수. 스크랩 보기에서는 띠를 숨기고 '새 글만'도 풀어 둠
+      const newCount = allCards.filter(card => isNewCard(card, newSince)).length;
+      const onlyNew = showOnlyNew && !showOnlyBookmarks;
+      document.getElementById('new-bar').classList.toggle('hidden', showOnlyBookmarks || (newCount === 0 && !onlyNew));
+      document.getElementById('new-bar-text').textContent = `🆕 지난번 이후 새 글 ${newCount.toLocaleString()}개`;
+      const onlyBtn = document.getElementById('new-only-btn');
+      onlyBtn.textContent = onlyNew ? '전체 보기' : '새 글만 보기';
+      onlyBtn.setAttribute('aria-pressed', String(onlyNew));
+
+      const cards = onlyNew ? allCards.filter(card => isNewCard(card, newSince)) : allCards;
+      document.getElementById('item-count-text').textContent = `${cards.length} ENTRIES`;
+
+      if (moreObserver) moreObserver.disconnect();
+      if (cards.length === 0) {
         container.innerHTML = `
           <div class="py-16 text-center text-slate-500 bg-white/80 dark:bg-[#070e22]/80 backdrop-blur rounded-2xl border border-blue-200 dark:border-blue-900/60 p-6 shadow-sm">
             <div class="text-4xl mb-2">🃏</div>
-            <p class="font-extrabold text-sm text-slate-800 dark:text-slate-200">${showOnlyBookmarks ? '스크랩한 글이 없습니다.' : '데이터가 없습니다.'}</p>
-            <p class="text-xs mt-1 text-slate-500">${showOnlyBookmarks ? '카드의 ☆ 버튼을 눌러 스크랩해 보세요.' : '기간을 더 늘려보거나 다른 탭을 눌러보세요.'}</p>
+            <p class="font-extrabold text-sm text-slate-800 dark:text-slate-200">${showOnlyBookmarks ? '스크랩한 글이 없습니다.' : onlyNew ? '이 탭에는 새 글이 없습니다.' : '데이터가 없습니다.'}</p>
+            <p class="text-xs mt-1 text-slate-500">${showOnlyBookmarks ? '카드의 ☆ 버튼을 눌러 스크랩해 보세요.' : onlyNew ? '위의 \'전체 보기\'를 누르면 모든 글이 보입니다.' : '기간을 더 늘려보거나 다른 탭을 눌러보세요.'}</p>
           </div>
         `;
         return;
       }
 
-      container.innerHTML = filtered.map(item => {
+      const rest = cards.length - shownCount;
+      container.innerHTML = cards.slice(0, shownCount).map(({ key, lead: item, others }) => {
         const isBked = bkIds.has(item.id);
+        const isNew = isNewCard({ lead: item, others }, newSince);
         const relativeTime = formatRelativeTime(item.timestamp, item.created_at);
         const displayTitle = escapeHtml(cleanTitle(item.title));
+        const snippet = cleanSnippet(item);
         const link = safeUrl(item.link);
 
         const badgeStyle = item.source_badge === '루리웹' 
@@ -715,6 +1057,7 @@
               <!-- Card Header -->
               <div class="flex items-center justify-between gap-2 mb-2">
                 <div class="flex items-center gap-2 flex-wrap">
+                  ${isNew ? '<span class="text-[10px] font-black px-1.5 py-0.5 rounded-md bg-red-500 text-white tracking-wider font-mono">NEW</span>' : ''}
                   <span class="text-[10px] font-black px-2 py-0.5 rounded-md border ${badgeStyle} tracking-wider font-mono">${escapeHtml(item.source_badge || item.source)}</span>
                   <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">${escapeHtml(item.source || '')}</span>
                   <span class="text-blue-400/40">·</span>
@@ -747,11 +1090,13 @@
               ` : ''}
 
               <!-- Snippet Text -->
-              ${item.snippet ? `
+              ${snippet ? `
                 <p class="text-[13px] sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed line-clamp-2 my-1 font-medium">
-                  ${escapeHtml(item.snippet)}
+                  ${escapeHtml(snippet)}
                 </p>
               ` : ''}
+
+              ${renderGroup(key, item, others, bkIds)}
 
               <!-- Card Footer: Category & Slash Link -->
               <div class="mt-3.5 pt-2.5 border-t border-blue-100 dark:border-blue-900/40 flex items-center justify-between text-xs text-slate-400 font-mono">
@@ -764,7 +1109,23 @@
             </div>
           </article>
         `;
-      }).join('');
+      }).join('') + (rest > 0 ? `
+        <button id="more-cards-btn" onclick="showMore()" class="touch-press w-full min-h-[44px] rounded-2xl bg-white/90 dark:bg-[#070e22]/90 border-2 border-blue-200 dark:border-blue-900/60 hover:border-[#004ce8] text-sm font-black text-[#004ce8] dark:text-blue-400">더 보기 (남은 ${rest.toLocaleString()}개)</button>
+      ` : '');
+      const moreBtn = document.getElementById('more-cards-btn');
+      if (moreBtn && moreObserver) moreObserver.observe(moreBtn);
+    }
+
+    // 탭 칩에 글 수를 붙이고, 0건인 탭은 숨김 (전체와 지금 고른 탭은 남김)
+    function updateTabCounts(items) {
+      const chips = [...document.querySelectorAll('.cat-chip[data-cat]')];
+      const counts = tabCounts(items, chips.map(btn => btn.getAttribute('data-cat')), !showOnlyBookmarks);
+      chips.forEach(btn => {
+        const tab = btn.getAttribute('data-cat');
+        const label = btn.querySelector('.cat-count');
+        if (label) label.textContent = counts[tab].toLocaleString();
+        btn.hidden = counts[tab] === 0 && tab !== 'all' && tab !== currentCategory;
+      });
     }
 
     function setCategory(cat) {
@@ -776,6 +1137,7 @@
           btn.className = "cat-chip touch-press px-3.5 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 hover:border-blue-400 shrink-0 shadow-xs";
         }
       });
+      resetPaging();
       renderCards();
     }
 
@@ -790,6 +1152,8 @@
         clearBtn.classList.add('hidden');
       }
       clearTimeout(feedSearchTimer);
+      resetPaging();
+      if (moreObserver) moreObserver.disconnect(); // 다시 그리기 전(150ms)에 옛 '더 보기'가 다음 장을 부르지 않도록
       if (immediate) renderCards();
       else feedSearchTimer = setTimeout(renderCards, 150);
     }
@@ -803,6 +1167,7 @@
 
     // Go Home: Reset category, search, bookmark filter, switch to feed and scroll to top
     function goHome() {
+      showOnlyNew = false;
       switchView('feed');
       setCategory('all');
       const input = document.getElementById('search-input');
@@ -827,6 +1192,7 @@
         btn.className = "cat-chip touch-press px-3.5 py-2 rounded-xl transition bg-white/90 dark:bg-[#070e22]/90 text-slate-700 dark:text-slate-300 border border-blue-200 dark:border-blue-900/60 shrink-0 flex items-center gap-1 ml-auto shadow-xs";
         btn.innerHTML = "<span class='text-amber-400'>★</span><span>스크랩</span>";
       }
+      resetPaging();
       renderCards();
     }
 
@@ -860,7 +1226,7 @@
       // 이미 SW가 있던 상태에서 새 버전으로 바뀔 때만 한 번 새로고침.
       const hadController = !!navigator.serviceWorker.controller;
       window.addEventListener('load', () => {
-        navigator.serviceWorker.register('sw.js?v=20').then((reg) => {
+        navigator.serviceWorker.register('sw.js?v=27').then((reg) => {
           reg.update();
         }).catch(console.error);
 
@@ -918,6 +1284,9 @@
     const dexState = { kind: 'digimon', query: '', level: '전체', includeEx: false, shown: 0, selected: null, listScroll: 0, evoFilter: 'all', evoMore: {} };
     let appmonList = [];
     const DEX_PAGE = 60;
+    const DEX_NEWEST = 12;
+    const DEX_SORT_KEY = 'digi_dex_sort';
+    dexState.sort = lsGet(DEX_SORT_KEY) === 'new' ? 'new' : 'no';
     const DEX_LEVELS = ['전체', '유년기 I', '유년기 II', '성장기', '성숙기', '완전체', '궁극체', '아머체', '하이브리드체', '기타'];
     const DEX_MAIN_LEVELS = new Set(DEX_LEVELS.slice(1, -1));
 
@@ -1073,14 +1442,84 @@
       `).join('');
     }
 
-    function dexThumb(d, size) {
-      return d.image
-        ? `<img src="${escapeHtml(d.image)}" alt="" loading="lazy" class="${size} object-contain shrink-0" onerror="this.style.visibility='hidden'">`
-        : `<span class="${size} shrink-0 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-[10px] text-slate-400">?</span>`;
+    // 그림이 없을 때의 안내. 아프몬은 그림 자료가 아예 없어 '준비 중'이라고 하지 않음
+    function noImageText(d) {
+      return d.kind === 'appmon' ? '그림 없음' : '그림 준비 중';
+    }
+
+    // 틀의 aria-label 이 안쪽 글을 덮으므로, 그림이 없다는 안내도 여기에 넣음
+    function viewerLabel(d, noImage) {
+      return (noImage ? noImageText(d) + '. ' : '') + '일러스트/도트/TCG 이미지 전환';
+    }
+
+    // withText: 글자가 들어갈 만큼 큰 자리(목록). 작은 자리(진화·관련 칸)는 알 모양만
+    function dexThumb(d, size, withText = false) {
+      if (d.image) return `<img src="${escapeHtml(d.image)}" alt="" loading="lazy" class="${size} object-contain shrink-0" onerror="this.style.visibility='hidden'">`;
+      const label = noImageText(d);
+      return `<span role="img" aria-label="${label}" title="${label}" class="${size} shrink-0 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-center text-[8px] leading-[1.15] font-bold text-slate-500 dark:text-slate-400">${withText
+        ? label.replace(' ', '<br>')
+        : '<svg class="w-1/2 h-1/2 opacity-60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3c4 0 7 6 7 10.5a7 7 0 0 1-14 0C5 9 8 3 12 3z"/></svg>'}</span>`;
     }
 
     function dexNoLabel(d) {
       return d.official && d.kind !== 'appmon' ? `No.${d.no}` : d.no;
+    }
+
+    // Dex Order
+    // 공식 번호는 등록된 순서라 큰 번호가 최신. 공식 외(EX) 디지몬은 등록 시점을 알 수 없어 최신순에서도 뒤에 그대로 둠
+    function sortDex(items, sort) {
+      if (sort !== 'new') return items;
+      return [...items.filter(d => d.official).reverse(), ...items.filter(d => !d.official)];
+    }
+
+    function newestDex(list, n) {
+      return sortDex(list, 'new').filter(d => d.official).slice(0, n);
+    }
+
+    // 진화 조각 파일과 그 안의 열쇠 (scraper/build_dex.py 의 evo_slot 과 같아야 함)
+    function evoSlot(d) {
+      if (d.api_id) return [String(Math.floor(d.api_id / 100)), String(d.api_id)];
+      return ['n' + Math.floor(parseInt(d.no, 10) / 100), d.no];
+    }
+
+    function wikimonPageName(d, evo) {
+      if (evo && evo.wiki) return evo.wiki.replace(/ /g, '_');
+      if (!d.api_name) { // 공식 영문 표기는 전부 대문자라 그대로는 문서가 안 열림
+        const en = d.name_en || '';
+        return (en.charAt(0) + en.slice(1).toLowerCase()).replace(/ /g, '_');
+      }
+      const raw = d.api_name === 'Hackmon' ? 'Huckmon' : d.api_name;
+      return raw.replace(/^([^(]*[^\s(])\((.+)\)$/, '$1: $2').replace(/ /g, '_');
+    }
+    // End Dex Order
+
+    function toggleDexSort() {
+      dexState.sort = dexState.sort === 'new' ? 'no' : 'new';
+      lsSet(DEX_SORT_KEY, dexState.sort);
+      renderDexList(true);
+    }
+
+    // 목록 위 '새로 등록된 디지몬' 줄: 아무것도 고르지 않은 첫 화면에서만 (최신순에서는 목록과 겹치므로 숨김)
+    function renderDexNewest() {
+      const box = document.getElementById('dex-newest');
+      const btn = document.getElementById('dex-sort-btn');
+      const isDigimon = dexState.kind !== 'appmon';
+      btn.classList.toggle('hidden', !isDigimon);
+      btn.textContent = dexState.sort === 'new' ? '↓ 최신순' : '↑ 번호순';
+      btn.setAttribute('aria-label', dexState.sort === 'new' ? '지금 최신순. 누르면 번호순으로' : '지금 번호순. 누르면 최신순으로');
+      const show = isDigimon && dexState.sort !== 'new' && !dexState.query && dexState.level === '전체';
+      box.classList.toggle('hidden', !show);
+      if (!show || box.innerHTML) return;
+      box.innerHTML = `
+        <p class="text-[11px] font-bold text-slate-500 dark:text-slate-400 px-1 pb-1.5">🆕 새로 등록된 디지몬 <span class="font-normal text-slate-400">· 공식 도감 최신 ${DEX_NEWEST}종</span></p>
+        <div class="flex gap-1.5 overflow-x-auto pb-1 no-scrollbar">
+          ${newestDex(dexList, DEX_NEWEST).map(d => `
+            <div onclick="openDexDetail(${jsArg(d.no)})" role="button" tabindex="0" class="touch-press cursor-pointer shrink-0 w-[84px] p-2 rounded-xl bg-white/95 dark:bg-[#070e22]/95 border border-blue-200/80 dark:border-blue-900/60 hover:border-[#004ce8] flex flex-col items-center gap-1 text-center transition">
+              ${dexThumb(d, 'w-11 h-11', true)}
+              <span class="w-full text-[11px] font-black text-slate-900 dark:text-slate-100 leading-tight truncate" title="${escapeHtml(d.name)}">${escapeHtml(d.name)}</span>
+              <span class="text-[9px] text-slate-400">${escapeHtml(d.level)}</span>
+            </div>`).join('')}
+        </div>`;
     }
 
     function renderDexList(reset) {
@@ -1090,15 +1529,17 @@
         renderDexLoadState(); // 로딩 중/실패 안내를 '조건에 맞는 디지몬이 없습니다'로 덮어쓰지 않음
         return;
       }
-      const items = currentDexSource().filter(dexMatches);
+      const matched = currentDexSource().filter(dexMatches);
+      const items = dexState.kind === 'appmon' ? matched : sortDex(matched, dexState.sort);
       if (reset) {
+        renderDexNewest();
         dexState.shown = 0;
         box.innerHTML = '';
       }
       const next = items.slice(dexState.shown, dexState.shown + DEX_PAGE);
       box.insertAdjacentHTML('beforeend', next.map(d => `
         <div onclick="openDexDetail(${jsArg(d.no)})" role="button" tabindex="0" class="touch-press cursor-pointer p-2 sm:p-2.5 rounded-xl bg-white/95 dark:bg-[#070e22]/95 border border-blue-200/80 dark:border-blue-900/60 hover:border-[#004ce8] flex items-center gap-2 sm:gap-2.5 transition">
-          ${dexThumb(d, 'w-9 h-9 sm:w-11 sm:h-11')}
+          ${dexThumb(d, 'w-9 h-9 sm:w-11 sm:h-11', true)}
           <div class="min-w-0 flex-1">
             <p class="text-[9.5px] sm:text-[10px] font-bold font-mono ${d.official ? 'text-blue-600 dark:text-blue-400' : 'text-slate-400'}">${escapeHtml(dexNoLabel(d))}</p>
             <p class="text-xs sm:text-sm font-black text-slate-900 dark:text-slate-100 leading-tight break-keep truncate">${escapeHtml(d.name)}${d.name_dub ? ` <span class="text-[10px] sm:text-[11px] font-bold text-slate-400">(${escapeHtml(d.name_dub)})</span>` : ''}</p>
@@ -1284,12 +1725,12 @@
     const EVO_ICON = Object.fromEntries(EVO_CATS.map(([k, , i]) => [k, i]));
     const EVO_PAGE = 12;
 
-    async function loadEvoBucket(apiId) {
-      const bucket = Math.floor(apiId / 100), key = 'evo:' + bucket;
+    async function loadEvoBucket(d) {
+      const [bucket, id] = evoSlot(d), key = 'evo:' + bucket;
       if (!(key in dexExtraCache)) {
         dexExtraCache[key] = fetch(`data/evo/${bucket}.json`).then(r => r.ok ? r.json() : {}).catch(() => ({}));
       }
-      return (await dexExtraCache[key])[String(apiId)] || null;
+      return (await dexExtraCache[key])[id] || null;
     }
 
     function baseName(d) {
@@ -1305,7 +1746,7 @@
     }
 
     async function loadDexEvolution(d) {
-      const evo = d.api_id ? await loadEvoBucket(d.api_id) : null;
+      const evo = await loadEvoBucket(d);
       if (!stillShowing(d)) return;
       dexState.evoMore = {};
       renderDexEvolution(d, evo);
@@ -1314,7 +1755,7 @@
     function setEvoFilter(k) {
       dexState.evoFilter = k;
       const d = dexByNo[dexState.selected];
-      if (d && d.api_id) loadEvoBucket(d.api_id).then(evo => stillShowing(d) && renderDexEvolution(d, evo));
+      if (d) loadEvoBucket(d).then(evo => stillShowing(d) && renderDexEvolution(d, evo));
     }
 
     function showMoreEvo(side) {
@@ -1362,11 +1803,6 @@
         </div>`;
     }
 
-    function wikimonPageName(d) {
-      const raw = d.api_name === 'Hackmon' ? 'Huckmon' : (d.api_name || d.name_en || '');
-      return raw.replace(/^([^(]*[^\s(])\((.+)\)$/, '$1: $2').replace(/ /g, '_');
-    }
-
     function renderDexEvolution(d, evo) {
       const box = document.getElementById('dex-evo');
       if (!box) return;
@@ -1375,9 +1811,9 @@
         <h3 class="flex items-baseline gap-2">
           <span class="text-sm font-black text-slate-900 dark:text-white">🧬 진화</span>
           <span class="text-[10px] font-bold tracking-widest text-blue-600/70 dark:text-blue-400/70 font-mono">EVOLUTION</span>
-          <a href="https://wikimon.net/${encodeURIComponent(wikimonPageName(d))}" target="_blank" rel="noopener" class="ml-auto text-[10px] font-medium text-slate-400 underline">출처: Wikimon</a>
+          <a href="https://wikimon.net/${encodeURIComponent(wikimonPageName(d, evo))}" target="_blank" rel="noopener" class="ml-auto text-[10px] font-medium text-slate-400 underline">출처: Wikimon</a>
         </h3>`;
-      if (!evo) {
+      if (!evo || !(evo.f || evo.t)) {
         box.innerHTML = head + '<p class="text-xs text-slate-400">진화 정보가 없습니다.</p>';
         return;
       }
@@ -1754,6 +2190,12 @@
       }
 
       img.style.visibility = 'visible';
+      const noImage = !d.image && !(mode === 'dot' && d.dot_image) && !(mode === 'tcg' && hasTcg);
+      const noImageBox = document.getElementById('dex-no-image');
+      if (noImageBox) noImageBox.classList.toggle('hidden', !noImage);
+      frame.setAttribute('aria-label', viewerLabel(d, noImage));
+      const badge = document.getElementById('dex-viewer-badge');
+      if (badge) badge.classList.toggle('hidden', noImage);
 
       if (mode === 'dot' && d.dot_image) {
         frame.className = 'lcd-screen w-full h-64 sm:h-80 rounded-2xl flex items-center justify-center p-4 border-2 border-emerald-500/40 shadow-inner relative overflow-hidden cursor-pointer select-none group touch-press transition-all duration-300';
@@ -1801,12 +2243,14 @@
         frame.className = 'bg-gradient-to-b from-blue-50 to-slate-100 dark:from-[#08122c] dark:to-[#050b1a] w-full h-64 sm:h-80 rounded-2xl flex items-center justify-center p-4 border border-blue-200/60 dark:border-blue-900/60 shadow-inner relative overflow-hidden cursor-pointer select-none group touch-press transition-all duration-300';
         img.className = 'max-w-full max-h-full object-contain filter drop-shadow-xl group-hover:scale-105 transition duration-300 select-none';
         img.style.imageRendering = 'auto';
-        img.src = d.image || '';
+        if (d.image) img.src = d.image;
+        else img.removeAttribute('src');
         if (badgeIcon) badgeIcon.textContent = '🎨';
-        if (badgeText) badgeText.textContent = '공식 일러스트';
+        if (badgeText) badgeText.textContent = '일러스트';
         const bar = document.getElementById('dex-tcg-rarity-bar');
         if (bar) bar.classList.add('hidden');
       }
+      img.classList.toggle('hidden', noImage); // 위에서 className 을 다시 쓰므로 맨 끝에서
     }
 
     function renderDexDetail(d) {
@@ -1844,21 +2288,25 @@
                 onclick="cycleDexViewerMode()"
                 role="button"
                 tabindex="0"
-                aria-label="일러스트/도트/TCG 이미지 전환"
+                aria-label="${viewerLabel(d, !d.image)}"
                 class="bg-gradient-to-b from-blue-50 to-slate-100 dark:from-[#08122c] dark:to-[#050b1a] w-full h-64 sm:h-80 rounded-2xl flex items-center justify-center p-4 border border-blue-200/60 dark:border-blue-900/60 shadow-inner relative overflow-hidden cursor-pointer select-none group touch-press transition-all duration-300"
                 title="클릭하여 일러스트/도트/TCG 전환"
               >
                 <img 
                   id="dex-viewer-img" 
-                  src="${escapeHtml(d.image || '')}" 
+                  ${d.image ? `src="${escapeHtml(d.image)}"` : ''} 
                   alt="${escapeHtml(d.name)}" 
                   referrerpolicy="no-referrer"
-                  class="max-w-full max-h-full object-contain filter drop-shadow-xl group-hover:scale-105 transition duration-300 select-none"
+                  class="${d.image ? '' : 'hidden '}max-w-full max-h-full object-contain filter drop-shadow-xl group-hover:scale-105 transition duration-300 select-none"
                   onerror="this.style.visibility='hidden'"
                 >
-                <div class="absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-lg bg-black/60 backdrop-blur text-[10px] text-white font-bold flex items-center gap-1.5 pointer-events-none shadow-xs">
+                <div id="dex-no-image" class="${d.image ? 'hidden ' : ''}text-center space-y-1">
+                  <p class="text-sm font-black text-slate-500 dark:text-slate-400">${noImageText(d)}</p>
+                  ${d.url ? '<p class="text-[11px] text-slate-500 dark:text-slate-400">공식 도감에서 볼 수 있습니다</p>' : ''}
+                </div>
+                <div id="dex-viewer-badge" class="${d.image ? '' : 'hidden '}absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-lg bg-black/60 backdrop-blur text-[10px] text-white font-bold flex items-center gap-1.5 pointer-events-none shadow-xs">
                   <span id="dex-viewer-mode-icon">🎨</span>
-                  <span id="dex-viewer-mode-badge">공식 일러스트</span>
+                  <span id="dex-viewer-mode-badge">일러스트</span>
                 </div>
               </div>
 

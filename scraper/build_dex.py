@@ -10,6 +10,7 @@
 출력
   public/data/dex.json, docs/data/dex.json   앱이 읽는 도감 데이터
   public|docs/data/evo/<n>.json               Wikimon 진화 (api_id // 100 단위 조각, 항목이 없어진 조각은 지움)
+  public|docs/data/evo/n<n>.json              같은 것, Digi-API 에 없는 공식 디지몬 (도감 번호 // 100 단위, 열쇠는 도감 번호)
   data/official/ex_numbers.json               EX 번호 원장 {api_id: 번호} — 한 번 매긴 EX 번호는 고정
   data/official/match_report.md               Digi-API 연결 결과 (확인용)
 
@@ -27,6 +28,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from jsonio import load_json as load, write_json, write_text  # noqa: E402
+from wiki_titles import TITLES_FILE, wiki_title  # noqa: E402
 
 REF_FILE = "data/official/reference.json"
 INDEX_FILE = "public/data/digimon_all_index.json"
@@ -85,22 +87,65 @@ def cat_rank(c):
     return CAT_ORDER.index(c) if c in CAT_ORDER else len(CAT_ORDER)
 
 
+def reverse_links(wk, added, no_by_name):
+    """나중에 받은 문서(added)에만 적힌 진화를 상대 쪽에도 보이게 뒤집음 → {상대 번호: {"from": [...], "to": [...]}}
+
+    예전에 받은 문서에는 그때 도감에 없던 새 디지몬이 빠져 있다. 전체를 다시 받지 않아도 양쪽이 이어진다.
+    """
+    out = {}
+    for title in added:
+        for key, back in (("from", "to"), ("to", "from")):
+            for it in wk.get(title, {}).get(key, []):
+                if it["t"] in no_by_name:
+                    out.setdefault(no_by_name[it["t"]], {"from": [], "to": []})[back].append({**it, "t": title})
+    return out
+
+
+def link_titles(entries, wk, manual):
+    """도감 항목과 Wikimon 문서를 이음 → ({번호: 문서 제목}, {제목: 번호})
+
+    Digi-API 에 없던 디지몬은 만든 제목으로 받아 둔다. 나중에 Digi-API 에 다른 표기로 추가돼도
+    (Ex Maquinamon ↔ ExMaquinamon) 받아 둔 문서와 상대 문서의 링크가 끊기지 않도록 두 제목을 모두 이 번호로 본다.
+    """
+    no_by_name = {e["api_name"]: e["no"] for e in entries if e.get("api_name")}
+    page = {}
+    for e in entries:
+        titles = [wiki_title(e, manual)]
+        if e.get("official"):
+            titles.append(wiki_title({**e, "api_name": None}, manual))
+        titles = [t for t in titles if t and no_by_name.setdefault(t, e["no"]) == e["no"]]
+        page[e["no"]] = next((t for t in titles if t in wk), None)
+    return page, no_by_name
+
+
+def evo_slot(entry):
+    """진화 조각 파일 이름과 그 안의 열쇠. 화면(index.html 의 evoSlot)과 같아야 함"""
+    if entry.get("api_id"):
+        return str(entry["api_id"] // 100), str(entry["api_id"])
+    return f"n{int(entry['no']) // 100}", entry["no"]
+
+
 def build_wikimon_buckets(entries):
-    """{bucket: {api_id: {"f": [진화 전...], "t": [진화 후...]}}}, 각 항목 {"n": 도감번호, "c": [분류], "w": [작품], "p": [함께 진화 번호], "x": 조건}"""
-    wk = load(WIKIMON_FILE, {}).get("digimons", {})
+    """{bucket: {열쇠: {"f": [진화 전...], "t": [진화 후...]}}}, 각 항목 {"n": 도감번호, "c": [분류], "w": [작품], "p": [함께 진화 번호], "x": 조건}
+    Digi-API 에 없는 디지몬은 화면의 출처 링크에 쓸 문서 제목 "wiki" 도 넣음"""
+    saved = load(WIKIMON_FILE, {})
+    wk = saved.get("digimons", {})
     if not wk:
         # 진화 데이터가 비었는데 그대로 진행하면 진화 화면이 통째로 비거나 예전 조각이 남음 → 중단
         raise SystemExit(f"{WIKIMON_FILE} 가 없거나 비어 있습니다 — 저장하지 않고 중단")
-    no_by_name = {e["api_name"]: e["no"] for e in entries if e.get("api_name")}
+    page, no_by_name = link_titles(entries, wk, load(TITLES_FILE, {}))
+    reverse = reverse_links(wk, saved.get("added", []), no_by_name)
     buckets, count = {}, 0
     for e in entries:
-        w = wk.get(e.get("api_name") or "")
-        if not w:
+        title = page[e["no"]]
+        w, rev = wk.get(title) or {}, reverse.get(e["no"]) or {}
+        if not w and not rev:
             continue
         item = {}
         for key, short in (("from", "f"), ("to", "t")):
             by_no = {}
-            for it in w.get(key, []):
+            own = {no_by_name.get(it.get("t")) for it in w.get(key, [])}  # 문서에 이미 있는 진화는 그 문서의 것을 씀
+            for it in w.get(key, []) + [r for r in rev.get(key, []) if no_by_name.get(r["t"]) not in own]:
                 no = no_by_name.get(it.get("t"))
                 if not no or no == e["no"]:
                     continue
@@ -134,8 +179,12 @@ def build_wikimon_buckets(entries):
             if rows:
                 item[short] = rows
         if item:
-            buckets.setdefault(e["api_id"] // 100, {})[str(e["api_id"])] = item
             count += 1
+        if not e.get("api_id") and w:
+            item["wiki"] = title  # 진화가 없는 문서도 출처 링크는 맞게
+        if item:
+            bucket, key = evo_slot(e)
+            buckets.setdefault(bucket, {})[key] = item
     if not count:
         raise SystemExit("Wikimon 진화가 도감과 하나도 연결되지 않음 — 저장하지 않고 중단")
     print(f"Wikimon 진화: {count}종")
@@ -149,8 +198,8 @@ def write_evo_buckets(buckets):
         for n, items in buckets.items():
             write_json(os.path.join(d, f"{n}.json"), items, separators=(",", ":"))
         for fn in os.listdir(d):
-            m = re.fullmatch(r"(\d+)\.json", fn)
-            if m and int(m.group(1)) not in buckets:
+            m = re.fullmatch(r"(n?\d+)\.json", fn)
+            if m and m.group(1) not in buckets:
                 os.remove(os.path.join(d, fn))
                 print(f"  오래된 진화 조각 삭제: {d}/{fn}")
 

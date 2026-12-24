@@ -1,3 +1,4 @@
+import calendar
 import os
 import sys
 import json
@@ -5,9 +6,11 @@ import time
 import hashlib
 import re
 import html
+import difflib
 import tempfile
 import email.utils
 import threading
+import unicodedata
 from concurrent.futures import ThreadPoolExecutor
 from functools import partial
 from datetime import datetime, timedelta, timezone
@@ -178,7 +181,7 @@ def clean_text(text) -> str:
 
 
 def strip_query(url: str) -> str:
-    """쿼리스트링·# 제거 (루리웹 검색 결과 링크의 search_key 때문에 같은 글이 검색어마다 다른 id 가 되는 문제)"""
+    """쿼리스트링·# 제거 (루리웹 목록 링크의 쿼리 때문에 같은 글이 다른 id 가 되는 문제)"""
     try:
         p = urlsplit(url)
         return urlunsplit((p.scheme, p.netloc, p.path, "", ""))
@@ -382,6 +385,9 @@ def has_kw(text: str, kws) -> bool:
 
 # 카드 세트 코드 (BT18, EX-07 …) — 'bt'/'ex' 를 부분 문자열로 찾으면 'next'·'debt' 등이 걸림
 SET_CODE_RE = re.compile(r"(?<![a-z0-9])(bt|ex)-?\d{1,2}(?!\d)")
+# '카드'가 다른 낱말 안에 든 것: 와일드 카드, 교통카드·이즐카드(굿즈), '덱'으로 시작하는 디지몬 이름
+CARD_WORD_RE = re.compile(r"(?<!와일드 )(?<!와일드)(?<!교통)(?<!이즐)카드")
+DECK_RE = re.compile(r"덱(?![스시])")
 
 # 신작/속보 무누락 휴리스틱 트리거 (New Project Zero-Miss Triggers)
 NEW_PROJECT_TRIGGERS = kw_list(
@@ -394,29 +400,58 @@ NEW_PROJECT_TRIGGERS = kw_list(
     # 일본어
     "新作", "新プロジェクト", "新シリーズ", "制作決定", "発表", "解禁", "アニメ化", "ゲーム化", "25周年"
 )
-NEW_CARD_KWS = kw_list("카드", "tcg", "digimontcg", "디지카", "부스터", "덱")
-NEW_GOODS_KWS = kw_list("피규어", "프라모델", "쿠지", "완구", "디지바이스", "굿즈")
+NEW_CARD_KWS = kw_list(CARD_WORD_RE, "tcg", "digimontcg", "디지카", "부스터", DECK_RE, "알리시온", "alysion", "리버레이터", "liberator")
+NEW_GOODS_KWS = kw_list("피규어", "프라모델", "쿠지", "완구", "디지바이스", "굿즈", "팝업", "다마고치",
+                        "フィギュア", "グッズ", "一番くじ", "たまごっち", "ポップアップ", "pop-up", "pop up",
+                        "figure", "tamagotchi", "merch")
 SNS_KWS = kw_list(
     "butter-fly", "butterfly", "brave heart", "커버", "cover", "tula",
-    "노래", "ost", "음악", "라이브", "불러보았다", "mr", "target", "an endless tale"
+    "노래", "ost", "음악", re.compile(r"(?<!드)라이브(?! 방송)"), "불러보았다",   # '앱드라이브'·'라이브 방송'은 빼고 "mr", "target", "an endless tale"
 )
 YOUTUBE_OFFICIAL_KWS = kw_list("공식", "pv", "트레일러", "발매", "신작")
-FIGURE_KWS = kw_list(
-    "피규어", "프라모델", "굿즈", "쿠지", "이치방쿠지", "반다이", "figurerise",
-    "shf", "스탠다드", "예약", "발매", "디지바이스", "완구", "아크릴", "인형",
-    "가챠", "캡슐", "스피릿", "프론티어", "아머체", "d-arts", "g.e.m", "gem",
-    "프레임", "스탠드", "펜들럼", "바이탈 브레스", "vital bracelet", "バイタルブレス", "컬러", "디지몬 컬러"
+# 게임 공략·평가 글. '디지바이스 사용법'·'캠프 워즈 코인 획득 방법' 같은 글이 굿즈·카드로 가지 않게 먼저 봄
+GUIDE_KWS = kw_list(
+    "공략", "사용법", "획득 방법", "올리는 법", "디지몬 up", "デジモンup", "평가와 성능", "뽑아야", "리세마라", "티어표", "실황",
+    "攻略", "評価と性能", "引くべき", "walkthrough", "tier list", "beginner's guide", "start guide",
 )
+FIGURE_KWS = kw_list(
+    "피규어", "프라모델", "굿즈", "쿠지", "이치방쿠지", "제일복권", "figurerise", "팝업", "pop-up", "pop up", "ポップアップ",
+    "소프비", "ソフビ", "룩업", "게임기", "모자", "메가하우스", "メガハウス",
+    "shf", "스탠다드", "디지바이스", "완구", "아크릴", "인형", "봉제",
+    "가챠", "가샤폰", "캡슐", "아머체", "d-arts", "g.e.m", "gem",
+    "프레임", "스탠드", "펜들럼", "바이탈 브레스", "vital bracelet", "バイタルブレス", "디지몬 컬러", "몬스터 color", "monster color", "モンスターcolor",
+    "액세서리", "키홀더", "키링", "교통카드", "티셔츠", "셔츠", "シャツ", "t-shirt", "의류", "다마고치", "기념 상품", "콜라보 상품",
+    "フィギュア", "グッズ", "プラモ", "ガシャポン", "ガチャ", "一番くじ", "ぬいぐるみ", "デジヴァイス", "たまごっち",
+    "figure", "figuarts", "plush", "merch", "statue", "digivice", "tamagotchi", "apparel",
+)
+# 예약은 대부분 굿즈 → 카드가 아니면 작품 이름(어드벤처·테이머즈)보다 먼저 굿즈로
+FIGURE_PREORDER_KWS = kw_list("예약", "予約", "pre-order", "preorder")
+# 굿즈 말고도 쓰는 말(게임 '발매') → 카드·게임이 아닐 때만 굿즈로
+FIGURE_WEAK_KWS = kw_list("반다이", "발매", "発売")
 CARD_KWS = kw_list(
-    "디지카", "tcg", "digimontcg", "카드", "부스터", "패러렐", "시크릿", "덱리", "덱 리스트",
+    "디지카", "tcg", "digimontcg", CARD_WORD_RE, "부스터", "패러렐", "시크릿", "덱리", "덱 리스트",
     "스타터", "챔피언십", "에이스", "디지몬카드", "시크릿 크라이시스", SET_CODE_RE,
-    "리베레이터", "liberator"
+    "리베레이터", "liberator", "알리시온", "alysion", DECK_RE, "start deck",
+    "デジカ", "カードゲーム", "アリシオン", "card game",
 )
 GAME_KWS = kw_list(
     "사이버 슬루스", "서바이브", "신작 게임", "스팀", "극장판", "애니메이션",
     "더빙", "방영", "닌텐도", "플레이스테이션", "공식 pv", "티저 pv", "시커즈", "seekers",
-    "고스트 게임", "어드벤처", "테이머즈", "세이버즈", "크로스워즈", "어플몬", "비트브레이크"
+    "고스트 게임", "어드벤처", "테이머즈", "세이버즈", "크로스워즈", "어플몬", "비트브레이크",
+    # 게임
+    "게임", "타임 스트레인저", "디지몬 스토리", "디지몬 월드", "마스터즈", "dlc", "트레일러",
+    "사전 등록", "스위치", "업데이트", "이벤트 퀘스트", "슈퍼럼블", "앱몬", "어플리몬", "어플리 몬스터즈", "앱 몬스터즈",
+    "blu-ray", "프론티어",
+    # 애니·방송
+    "애니", "방송", "tv", "에피소드", "성우", "声優", "voice cast", "크레스트 아줄", "crest azul", "아오노아카", "베스트 어드벤처", "라스트 에볼루션", "극장",
+    # 일본어·영어 (번역이 아직 없을 때)
+    "ゲーム", "タイムストレンジャー", "デジモンストーリー", "アニメ", "放送", "配信", "劇場",
+    "アドベンチャー", "テイマーズ", "アプリモンスターズ", "フロンティア", "appmon",
+    "game", "anime", "episode", "trailer", "time stranger", "steam", "switch",
 )
+# 분류할 때 기본값으로 쓸 출처별 분류. 여기 없고 뉴스도 아니면 지금 분류를 그대로 둠
+BADGE_DEFAULT_CATEGORY = {"뉴스": "general", "해외뉴스": "general", "일본뉴스": "general",
+                          "디지몬웹": "game", "공식/글로벌": "game"}
 
 
 def classify_category(title: str, default_cat: str = "general", source_badge: str = "") -> tuple:
@@ -434,19 +469,31 @@ def classify_category(title: str, default_cat: str = "general", source_badge: st
     if has_kw(title_lower, SNS_KWS) or (source_badge == "유튜브" and not has_kw(title_lower, YOUTUBE_OFFICIAL_KWS)):
         return "sns", "SNS/영상"
 
-    # [2순위] 피규어 / 굿즈 / 쿠지(이치방쿠지) / 완구(디지바이스, 펜들럼) / 프론티어 25주년
+    # [2순위] 게임 공략·평가 (굿즈·카드 낱말이 섞여 있어도)
+    if has_kw(title_lower, GUIDE_KWS):
+        return "game", "게임/공식애니"
+
+    # [3순위] 피규어 / 굿즈 / 쿠지(이치방쿠지) / 완구(디지바이스, 펜들럼) / 프론티어 25주년
     if has_kw(title_lower, FIGURE_KWS):
         return "figure", "피규어/굿즈"
 
-    # [3순위] 카드게임 (TCG / 디지카 / 리베레이터 연계)
+    # [4순위] 카드게임 (TCG / 디지카 / 리베레이터 연계)
     if has_kw(title_lower, CARD_KWS):
         return "card", "카드게임(TCG)"
 
-    # [4순위] 정식 게임 / 공식 극장판/애니 / 웹코믹/소설
+    # [5순위] 예약 개시 소식은 작품 이름이 들어 있어도 굿즈
+    if has_kw(title_lower, FIGURE_PREORDER_KWS):
+        return "figure", "피규어/굿즈"
+
+    # [6순위] 정식 게임 / 공식 극장판/애니 / 웹코믹/소설
     if has_kw(title_lower, GAME_KWS):
         return "game", "게임/공식애니"
 
-    # [5순위] 소스 기반 매핑
+    # [7순위] 발매·반다이만 있는 글은 굿즈 (게임·카드 발매는 위에서 걸림)
+    if has_kw(title_lower, FIGURE_WEAK_KWS):
+        return "figure", "피규어/굿즈"
+
+    # [8순위] 소스 기반 매핑
     if source_badge in ["X(트위터)", "유튜브", "인스타그램"]:
         return "sns", "SNS/해외"
     if source_badge in ["디시", "아카라이브"]:
@@ -492,6 +539,25 @@ def category_is_fixed(item: dict) -> bool:
     return item.get("source") in FIXED_CATEGORY_SOURCES or (item.get("title") or "").startswith("[공식 상품]")
 
 
+def reclassify(item: dict) -> None:
+    """원래 제목과 번역된 한국어 제목을 함께 보고 분류를 다시 정함 (수집 때 고정한 분류는 그대로).
+    낱말 목록이 대부분 한국어라 일본어·영어 원제만 보면 해외 뉴스 대부분이 '일반'이 됨"""
+    if category_is_fixed(item):
+        return
+    shown = split_prefix(item.get("title", ""))[1]
+    orig = item.get("title_orig") or ""
+    text = shown if not orig or orig == shown else f"{orig} {shown}"
+    badge = item.get("source_badge", "")
+    default = BADGE_DEFAULT_CATEGORY.get(badge) or item.get("category") or "general"
+    item["category"], item["category_name"] = classify_category(text, default, badge)
+
+
+def reclassify_feeds(items) -> None:
+    """번역 뒤에 한 번 더 — 새 글은 번역 전에 원제로만 분류됐으므로"""
+    for item in items:
+        reclassify(item)
+
+
 # ---------------------------------------------------------------------------
 # 크롤러
 # ---------------------------------------------------------------------------
@@ -521,28 +587,44 @@ def crawl_google_news_digimon():
     return items
 
 
-def _ruliweb_rows(url: str, limit: int):
-    """루리웹 게시판 목록 → (제목, 링크(쿼리 제거), 행) 목록"""
-    res = http_get(url)
-    if res.status_code != 200:
-        log_error(f"Ruliweb HTTP {res.status_code}: {url}")
-        return []
-    soup = BeautifulSoup(res.text, "html.parser")
-    out = []
-    for row in soup.select("tr.table_body")[:limit]:
-        title_elem = row.select_one("td.subject a.text_over") or row.select_one("td.subject a")
-        if not title_elem:
-            continue
-        title = clean_text(title_elem.get_text(strip=True))
-        link = title_elem.get("href", "")
-        if not link or "read/" not in link or "#cmt" in link or "notice" in row.get("class", []):
-            continue
-        if not link.startswith("http"):
-            link = "https://bbs.ruliweb.com" + link
-        # 검색 결과 링크의 ?search_type=…&search_key=… 를 떼어 같은 글은 같은 id 가 되도록
-        link = strip_query(link)
-        title = re.sub(r'\(\d+\)$', '', title).strip()
-        out.append((title, link, row))
+RULIWEB_PAGE_PAUSE = 1   # 같은 게시판의 다음 장을 받기 전에 쉬는 시간(초)
+
+
+def _ruliweb_rows(url: str, pages: int):
+    """루리웹 게시판 목록 앞쪽 pages 장 → (제목, 링크(쿼리 제거), 행) 목록
+
+    검색 주소(search_type=, search_key=)는 루리웹 robots.txt 가 막으므로 쓰지 않는다.
+    게시판을 그대로 받고, 디지몬 글은 부르는 쪽에서 제목으로 고른다.
+    """
+    out, seen = [], set()
+    for page in range(1, pages + 1):
+        if page > 1:
+            time.sleep(RULIWEB_PAGE_PAUSE)
+        page_url = url if page == 1 else f"{url}?page={page}"
+        res = http_get(page_url)
+        if res.status_code != 200:
+            log_error(f"Ruliweb HTTP {res.status_code}: {page_url}")
+            break
+        rows = BeautifulSoup(res.text, "html.parser").select("tr.table_body")
+        if not rows:   # 화면 구조가 바뀌면 조용히 0건이 되지 않게
+            log_error(f"Ruliweb 목록을 찾지 못함: {page_url}")
+            break
+        for row in rows:
+            title_elem = row.select_one("td.subject a.text_over") or row.select_one("td.subject a")
+            if not title_elem or "notice" in row.get("class", []):
+                continue
+            link = title_elem.get("href", "")
+            if "read/" not in link or "#cmt" in link:
+                continue
+            if not link.startswith("http"):
+                link = "https://bbs.ruliweb.com" + link
+            # ?page=… 등을 떼어 같은 글은 같은 id 가 되도록
+            link = strip_query(link)
+            if link in seen:   # 받는 사이 새 글이 올라와 다음 장으로 밀린 글
+                continue
+            seen.add(link)
+            title = re.sub(r'\(\d+\)$', '', clean_text(title_elem.get_text(strip=True))).strip()
+            out.append((title, link, row))
     return out
 
 
@@ -551,37 +633,34 @@ def _row_time(row) -> str:
     return time_elem.get_text(strip=True) if time_elem else ""
 
 
+def _is_digimon_hobby(title: str) -> bool:
+    """모형정보 게시판 글 중 디지몬 글인지 (제목에 '디지몬'이 없는 디지바이스·프론티어 상품 포함)"""
+    if "디지몬" in title or "디지바이스" in title:
+        return True
+    return "프론티어" in title and any(k in title for k in ("스피릿", "아그니몬", "볼프몬"))
+
+
 def crawl_ruliweb_hobby():
     items = []
-    # 디지몬, 프론티어, 쿠지, 완구/디지바이스 검색 교차 수집
-    search_keys = ["디지몬", "프론티어", "이치방쿠지 디지몬", "디지바이스"]
-    for skey in search_keys:
-        url = f"https://bbs.ruliweb.com/family/242/board/300017?search_type=subject&search_key={requests.utils.quote(skey)}"
-        try:
-            for title, link, row in _ruliweb_rows(url, 18):
-                if "board/300017/read/" not in link:
-                    continue
+    url = "https://bbs.ruliweb.com/family/242/board/300017"
+    try:
+        for title, link, row in _ruliweb_rows(url, 2):
+            if not _is_digimon_hobby(title):
+                continue
 
-                # 검색어 관련성 검증
-                title_l = title.lower()
-                if skey == "프론티어" and not any(k in title_l for k in ["디지몬", "스피릿", "아그니몬", "볼프몬"]):
-                    continue
-                if skey == "디지바이스" and not any(k in title_l for k in ["디지몬", "디지바이스", "펜들럼", "컬러"]):
-                    continue
+            img_elem = row.select_one("img.thumb")
+            img_src = img_elem.get("src") if img_elem else None
+            if img_src and img_src.startswith("//"):
+                img_src = "https:" + img_src
 
-                img_elem = row.select_one("img.thumb")
-                img_src = img_elem.get("src") if img_elem else None
-                if img_src and img_src.startswith("//"):
-                    img_src = "https:" + img_src
-
-                items.append(make_item(
-                    title=title, link=link, source="루리웹 모형정보", badge="루리웹",
-                    category=classify_category(title, "figure", "루리웹"),
-                    snippet="루리웹 피규어/프라모델/굿즈 정보 게시판 소식입니다.",
-                    image=img_src, raw_date=_row_time(row),
-                ))
-        except Exception as e:
-            log_error(f"Ruliweb ({skey}) crawling failed: {e}")
+            items.append(make_item(
+                title=title, link=link, source="루리웹 모형정보", badge="루리웹",
+                category=classify_category(title, "figure", "루리웹"),
+                snippet="루리웹 피규어/프라모델/굿즈 정보 게시판 소식입니다.",
+                image=img_src, raw_date=_row_time(row),
+            ))
+    except Exception as e:
+        log_error(f"Ruliweb board ({url}) crawling failed: {e}")
     return items
 
 
@@ -868,14 +947,16 @@ def crawl_figure_shops():
 def crawl_ruliweb_game_and_anime():
     """루리웹 콘솔/PC 게임 정보 및 애니메이션 정보 게시판"""
     items = []
-    boards = [
-        ("https://bbs.ruliweb.com/news/board/1001?search_type=subject&search_key=디지몬", "루리웹 콘솔뉴스", "game", "게임/공식애니"),
-        ("https://bbs.ruliweb.com/news/board/1003?search_type=subject&search_key=디지몬", "루리웹 PC뉴스", "game", "게임/공식애니"),
-        ("https://bbs.ruliweb.com/family/211/board/300015?search_type=subject&search_key=디지몬", "루리웹 애니정보", "game", "게임/공식애니"),
+    boards = [   # 주소, 받을 장 수 (수집 간격이 10시간까지 벌어져도 놓치지 않을 만큼), 이름, 분류
+        ("https://bbs.ruliweb.com/news/board/1001", 3, "루리웹 콘솔뉴스", "game", "게임/공식애니"),
+        ("https://bbs.ruliweb.com/news/board/1003", 2, "루리웹 PC뉴스", "game", "게임/공식애니"),
+        ("https://bbs.ruliweb.com/family/211/board/300015", 2, "루리웹 애니정보", "game", "게임/공식애니"),
     ]
-    for url, sname, cat, cat_name in boards:
+    for url, pages, sname, cat, cat_name in boards:
         try:
-            for title, link, row in _ruliweb_rows(url, 10):
+            for title, link, row in _ruliweb_rows(url, pages):
+                if "디지몬" not in title:
+                    continue
                 items.append(make_item(
                     title=f"[루리웹] {title}", link=link, source=sname, badge="루리웹",
                     category=(cat, cat_name),
@@ -907,6 +988,66 @@ def _official_date(text: str) -> str:
     """'2026/10/14' · '2026年10月03日発売' → '2026-10-14' (parse_date 가 읽는 형식)"""
     m = re.search(r"(\d{4})\D(\d{1,2})\D(\d{1,2})", text or "")
     return f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}" if m else ""
+
+
+# 초순(上旬)·중순(中旬)·하순(下旬) → (한국어, 첫날, 마지막 날). None 은 그달의 마지막 날
+_MONTH_PARTS = {"上旬": ("초순", 1, 10), "中旬": ("중순", 11, 20), "下旬": ("하순", 21, None)}
+_RELEASE_RE = re.compile(r"(\d{4})[年/.-]\s*(\d{1,2})(?:[月/.-]\s*(?:(\d{1,2})(?!\d|月)|(上旬|中旬|下旬))?)")
+
+
+def parse_release(text: str):
+    """공식 상품의 발매일 → {"text": 화면 글, "release_date": 첫날, "release_until": 마지막 날}. 읽을 수 없으면 None
+    '2026年12月19日発売' 은 하루, '12月中旬発売' 은 11~20일, '12月発送予定' 은 그달 전체.
+    '발매 2026-12-19' 는 예전 수집분의 요약에 남아 있는 형식"""
+    text = clean_text(text)
+    m = _RELEASE_RE.search(text)
+    if not m:
+        return None
+    year, month, day, part = int(m.group(1)), int(m.group(2)), m.group(3), m.group(4)
+    part_name, first_day, last_day = _MONTH_PARTS.get(part, ("", 1, None))
+    if day:
+        first_day = last_day = int(day)
+    try:
+        first = datetime(year, month, first_day)
+        last = datetime(year, month, last_day or calendar.monthrange(year, month)[1])
+    except ValueError:
+        return None
+    when = f"{first:%Y-%m-%d}" if day else f"{year}년 {month}월 {part_name}".strip()
+    return {
+        "text": f"{'발송' if '発送' in text else '발매'} {when}",
+        "release_date": f"{first:%Y-%m-%d}",
+        "release_until": f"{last:%Y-%m-%d}",
+    }
+
+
+# 공식 상품 가격에 쓰이는 일본어 → 한국어 (긴 말 먼저)
+_PRICE_WORDS = [("パッケージ通常版", "패키지 일반판"), ("パッケージ版", "패키지판"), ("ダウンロード版", "다운로드판"),
+                ("他各種アリ", " 외 여러 종"), ("自販機", "자판기"), ("パック", "팩"), ("税込み", "세금 포함"), ("税込", "세금 포함"),
+                ("税抜き", "세금 별도"), ("税抜", "세금 별도"), ("税別", "세금 별도"), ("オープン価格", "오픈 가격"), ("各", "각 "), ("円", "엔")]
+
+
+def ko_price(text: str) -> str:
+    """'4,378円(税込)' → '4,378엔(세금 포함)', '8800' → '8,800엔'. 이미 바꾼 글은 그대로"""
+    text = unicodedata.normalize("NFKC", clean_text(text))  # 전각 괄호·기호 → 반각
+    if re.fullmatch(r"[\d,]*\d", text):
+        return f"{int(text.replace(',', '')):,}엔"
+    text = re.sub(r"¥\s*([\d,]+)", r"\1엔", text)
+    for ja, ko in _PRICE_WORDS:
+        text = text.replace(ja, ko)
+    text = re.sub(r"[~〜](?!\s*\d)", "부터", text)  # '1,000円~2,000円' 같은 범위는 그대로
+    if text.count("(") == text.count(")") + 1:  # 공식 사이트 원문에 닫는 괄호가 빠진 상품이 있음
+        text += ")"
+    return text
+
+
+def release_fields(release) -> dict:
+    """피드 항목에 저장하는 발매 기간 (웹 화면의 '다가오는 발매'가 사용). 발매일을 모르면 {}"""
+    return {k: release[k] for k in ("release_date", "release_until")} if release else {}
+
+
+def _is_upcoming(release, now_ts: int) -> bool:
+    """발매 기간의 마지막 날이 오늘(KST)이거나 그 뒤인지"""
+    return bool(release) and release["release_until"] >= datetime.fromtimestamp(now_ts, KST).strftime("%Y-%m-%d")
 
 
 def _official_cards(html_text: str):
@@ -966,19 +1107,19 @@ def crawl_official_products():
         try:
             res = http_get(url, headers=OFFICIAL_HEADERS, timeout=20)
             res.raise_for_status()
-            for c in list(_official_cards(res.text))[:8]:
+            for i, c in enumerate(_official_cards(res.text)):
                 title = clean_text(c["title"])
-                if not title:
+                release = parse_release(c["release"])
+                # 앞 8건은 늘 수집하고, 그 뒤는 아직 안 나온 상품만 (발매일순이 아니라 곧 나올 상품이 뒤에 있기도 함)
+                if not title or (i >= 8 and not _is_upcoming(release, now_ts)):
                     continue
                 raw_link = requests.compat.urljoin(url, c["link"])
                 # item_type=1 은 p-bandai.jp 로 302 강제 리다이렉트되어 해외 접속 시 차단됨
                 # 차단당하지 않는 디지몬웹 해당 카테고리 공식 목록 페이지로 안전 연결 (방안 A)
                 safe_link = url if "item_type=1" in raw_link else raw_link
-                release = _official_date(c["release"])
-                release_ts = parse_date(release) if release else None
                 # 발매 예정 상품은 미래 날짜라 지금 시각으로 맞춤 (발매일은 요약에 표시)
-                ts = min(release_ts, now_ts) if release_ts is not None else now_ts
-                info = " · ".join(clean_text(x) for x in [f"발매 {release}" if release else c["release"], c["price"]] if x)
+                ts = min(parse_date(release["release_until"]), now_ts) if release else now_ts
+                info = " · ".join(clean_text(x) for x in [release["text"] if release else c["release"], ko_price(c["price"])] if x)
                 items.append(make_item(
                     title=f"[공식 상품] {title}", link=safe_link,
                     id_key=f"{raw_link}_{c['title']}",  # 기존 id 유지를 위해 원래 추출값 사용
@@ -986,6 +1127,7 @@ def crawl_official_products():
                     snippet=info or "디지몬 공식 사이트 상품 정보",
                     # 날짜는 위에서 계산한 값, 병합 때 처음 본 시각 유지
                     timestamp=ts, created_at=format_display_date(ts), keep_first_seen=True,
+                    **release_fields(release),
                 ))
         except Exception as e:
             log_error(f"Official products crawling failed ({path}): {e}")
@@ -1021,6 +1163,16 @@ SOURCES = [
     ("네이버 게임", crawl_naver_game),
 ]
 
+# 늘 0건인 소스 — 함수와 SOURCES 줄은 남기고 수집에서만 뺌. 다시 받을 수 있게 되면 여기서 지우면 됨
+# (2026-12-08~22 수집 40회 내내 0건을 보고 끔. 막힌 곳을 우회하지 않음)
+PAUSED_SOURCES = {
+    "디시 디지몬": "HTTP 403으로 막힘",
+    "디시 디지카": "HTTP 404 (갤러리 주소가 없음)",
+    "WithTheWill": "HTTP 403으로 막힘 (11-18이 마지막 수집)",
+    "아카라이브": "구글 뉴스가 arca.live 글을 싣지 않아 검색 결과가 늘 0건",
+}
+ACTIVE_SOURCES = [s for s in SOURCES if s[0] not in PAUSED_SOURCES]
+
 
 def _run_source(name, fn):
     """소스 하나 수집 → (항목 목록, 상태). 크롤러 밖으로 새어 나온 예외도 여기서 잡아 다른 소스는 계속"""
@@ -1047,8 +1199,8 @@ def _run_source(name, fn):
 
 
 def crawl_all(sources=None, workers=None):
-    """모든 소스를 동시에 수집 (네트워크 대기 위주라 스레드로 충분). 결과는 SOURCES 순서대로 이어 붙임"""
-    sources = SOURCES if sources is None else sources
+    """켜 둔 소스를 모두 동시에 수집 (네트워크 대기 위주라 스레드로 충분). 결과는 SOURCES 순서대로 이어 붙임"""
+    sources = ACTIVE_SOURCES if sources is None else sources
     workers = workers or CRAWL_WORKERS
     with _errors_lock:
         SOURCE_ERRORS.clear()
@@ -1246,16 +1398,27 @@ def normalize_existing(item: dict):
         ts = parse_to_timestamp(item.get("created_at", ""))
     item["timestamp"] = int(ts)
     item["created_at"] = format_display_date(item["timestamp"])  # KST 표기로 통일
+    fs = item.get("first_seen")
+    if not isinstance(fs, (int, float)) or isinstance(fs, bool) or fs <= 0:
+        item.pop("first_seen", None)
+    else:
+        item["first_seen"] = int(fs)
 
     # category가 리스트나 튜플 형태인 경우 문자열로 복구
     if isinstance(item.get("category"), (list, tuple)):
         item["category"] = item["category"][0] if item["category"] else "general"
 
-    # 카테고리 최신 규칙에 따라 재분류 — 출처 접두사를 뗀 원래 제목으로, 수집 때 고정한 카테고리는 유지
-    if not category_is_fixed(item):
-        orig_title = item.get("title_orig") or split_prefix(item.get("title", ""))[1]
-        item["category"], item["category_name"] = classify_category(
-            orig_title, item.get("category") or "general", item.get("source_badge", ""))
+    # 예전에 수집한 공식 상품: 요약 글에만 있는 발매일을 필드로 옮기고 가격을 한국어로
+    if (item.get("title") or "").startswith("[공식 상품]"):
+        head, sep, price = (item.get("snippet") or "").partition(" · ")
+        release = None if item.get("release_until") else parse_release(head)
+        if release:
+            head = release["text"]
+            item.update(release_fields(release))
+        item["snippet"] = head + sep + ko_price(price)
+
+    # 카테고리 최신 규칙에 따라 재분류 — 원제와 번역 제목을 함께, 수집 때 고정한 카테고리는 유지
+    reclassify(item)
 
     item.pop("keep_first_seen", None)
     return item
@@ -1275,13 +1438,21 @@ def _dedupe_key(item: dict):
 def dedupe_feeds(items):
     """같은 출처의 같은 제목(구글 뉴스 재배포 기사, 같은 제목 반복 글)은 가장 먼저 올라온 항목 하나만 남김"""
     best = {}
+    seen = {}  # 같은 제목 묶음에서 가장 이른 first_seen (없는 옛 글이 하나라도 있으면 0)
     for item in items:
         key = _dedupe_key(item)
         if key is None:
             continue
+        seen[key] = min(seen.get(key, item.get("first_seen", 0)), item.get("first_seen", 0))
         cur = best.get(key)
         if cur is None or item.get("timestamp", 0) < cur.get("timestamp", 0):
             best[key] = item
+    # 이미 있던 글과 같은 제목의 재배포 기사가 대표가 돼도 새 글로 보이지 않도록 처음 본 시각을 물려줌
+    for key, item in best.items():
+        if seen[key]:
+            item["first_seen"] = seen[key]
+        else:
+            item.pop("first_seen", None)
     keep = {id(x) for x in best.values()}
     return [x for x in items if _dedupe_key(x) is None or id(x) in keep]
 
@@ -1311,6 +1482,13 @@ def merge_feeds(existing_items, new_items, now_ts=None):
         # 발매 예정 상품·날짜 미상 글처럼 날짜가 '지금'으로 찍히는 항목은 처음 수집한 시각을 유지 (매시간 맨 위로 올라오지 않도록)
         keep_first = item.pop("keep_first_seen", False)
         prev = feed_map.get(item["id"])
+        # 처음 수집한 시각(화면의 NEW 표시용). 글의 날짜와 따로 둠 → 늦게 수집된 옛 날짜 글도 새 글로 잡힘.
+        # 이 필드가 생기기 전부터 있던 글에는 붙이지 않음 (전부 새 글로 보이지 않도록)
+        item.pop("first_seen", None)
+        if prev is None:
+            item["first_seen"] = now_ts
+        elif "first_seen" in prev:
+            item["first_seen"] = prev["first_seen"]
         if keep_first:
             sticky.add(item["id"])
             if prev:
@@ -1329,13 +1507,157 @@ def merge_feeds(existing_items, new_items, now_ts=None):
     ]
 
 
+# ---------------------------------------------------------------------------
+# 같은 소식 묶기
+# ---------------------------------------------------------------------------
+
+GROUP_WINDOW = 3 * 86400    # 묶음의 첫 글에서 이 시간 안에 올라온 글만
+GROUP_MIN_RATIO = 0.75
+GROUP_SHORT_LEN = 20        # 짧은 제목은 몇 글자만 달라도 다른 소식이라('개요 트레일러'·'진화 트레일러') 더 엄격하게
+GROUP_SHORT_RATIO = 0.88
+# 글쓴이가 여럿인 곳. 틀이 같은 글(입고 소식, 오늘의 카드)이 많아 글이 똑같을 때만 묶음
+SNS_BADGES = {"X(트위터)", "인스타그램", "유튜브"}
+# 다른 매체의 기사를 옮겨 싣는 곳 → 같은 출처라도 다른 글로 봄
+REPOST_SOURCES = {"Yahoo!ニュース", "Infoseek", "ニコニコニュース", "ｄメニューニュース"}
+# 기사에 딸린 사진 페이지: '이미지·사진 | 제목 2번째 장', '【사진·이미지 2/11장】 제목', '제목 - 이미지 목록'
+PHOTO_PAGE_RE = re.compile(
+    r"^(?:이미지·사진|사진·이미지|관련 사진)\s*\|\s*|^【사진·이미지[^】]*】\s*"
+    r"|\s*\d+(?:번째 (?:장|사진·이미지|사진|이미지)|장째)$|\s*-\s*이미지 목록$")
+TITLE_TAIL_RE = re.compile(r"\s+-\s+X$|\s*\(PR TIMES\)$|\s+-\s+PR TIMES(?:[|｜].*)?$|\s*\|\s*(?:Infoseek 뉴스|보도자료|.{1,30}의 보도자료)$")
+YAHOO_TAIL_RE = re.compile(r"\s*[(（][^()（）]{1,15}[)）]$")   # Yahoo!ニュース 제목 끝의 원래 매체 이름
+CARD_CODE_RE = re.compile(r"(?<![a-z0-9])([a-z]{2})-?(\d{1,2})(?!\d)")
+# 하나씩 나눠 올리는 글. 본 소식(트레일러 공개 등)과 제목이 비슷해도 따로 둠
+INTRO_RE = re.compile(r"(?:캐릭터|디지몬|카드)\s?소개")
+MON_NAME_RE = re.compile(r"[가-힣]+몬|[ァ-ヶー]+モン|[a-z]{2,}mon(?![a-z])")
+NOT_MON_RE = re.compile(r"(?:디지|포켓)몬$|(?:デジ|ポケ)モン$|^(?:digimon|pokemon|common|uncommon|summon|salmon|lemon)$")
+# 한쪽에만 있어도 다른 소식: '개최'와 '개최 취소', '예약'과 '2차 예약'
+TURN_RE = re.compile(r"취소|연기|종료|중단|마감|품절|\d+\s?(?:탄|차(?!원)|화(?!면)|부(?!터))")
+# 양쪽이 서로 다르면 다른 소식: '스토리 트레일러'와 '전투 트레일러', 서울 행사와 부산 행사
+KIND_RE = re.compile(r"스토리 트레일러|전투|개요|진화 트레일러|서울|홍대|부산|대구|대전|광주|인천|도쿄|오사카|나고야|후쿠오카|삿포로")
+WIKI_CARD_RE = re.compile(r"^[A-Z]{1,3}\d{0,2}-\d{2,3} \(DCG\)$")
+
+
+def _plain(text) -> str:
+    return re.sub(r"[\W_]+", "", (text or "").lower())
+
+
+def _group_info(item: dict) -> dict:
+    """묶을 때 견줄 값: 글자만 남긴 제목, 번호·카드 세트, 디지몬 이름, 출처"""
+    title = split_prefix(item.get("title", ""))[1]
+    source = "루리웹" if item.get("source_badge") == "루리웹" else item.get("source", "")
+    body = PHOTO_PAGE_RE.sub("", title)
+    is_photo = body != title
+    body = TITLE_TAIL_RE.sub("", body)
+    if source == "Yahoo!ニュース":
+        body = YAHOO_TAIL_RE.sub("", body)
+    low = body.lower()
+    return {
+        "item": item, "ts": item.get("timestamp", 0), "source": source, "photo": is_photo,
+        "intro": bool(INTRO_RE.search(body)),
+        "sns": item.get("source_badge") in SNS_BADGES,
+        "texts": (_plain(body), _plain(item.get("title_orig"))),
+        "numbers": {int(n) for n in re.findall(r"\d+", re.sub(r"(?<=\d),(?=\d{3})", "", low))}
+                   | {a + str(int(n)) for a, n in CARD_CODE_RE.findall(low)},
+        "mons": {m for m in MON_NAME_RE.findall(low) if not NOT_MON_RE.search(m)},
+        "turns": {t.replace(" ", "") for t in TURN_RE.findall(low)},
+        "kinds": set(KIND_RE.findall(low)),
+        "cut": item.get("source_badge") in SNS_BADGES or body.rstrip().endswith(("...", "…")),
+    }
+
+
+def _is_series(a: dict, b: dict) -> bool:
+    """같은 곳에서 나온 글인지. 비슷한 제목이 대개 연재라서('캐릭터 소개 ○○') 똑같은 글만 묶어야 함"""
+    if a["sns"] and b["sns"]:
+        return True
+    return a["source"] == b["source"] and a["source"] not in REPOST_SOURCES and not (a["photo"] or b["photo"])
+
+
+def _same_text(a: dict, b: dict) -> bool:
+    """제목이나 원제가 똑같은지. 뒤가 잘린 제목(SNS, '…')은 앞부분이 같으면 됨"""
+    for t, u in zip(a["texts"], b["texts"]):
+        if t and t == u:
+            return True
+    (x, short), (y, _) = sorted(((i["texts"][0], i) for i in (a, b)), key=lambda p: len(p[0]))
+    return bool(x) and short["cut"] and y.startswith(x) and len(x) >= len(y) * 0.8
+
+
+def _other_story(a: dict, b: dict) -> bool:
+    """글자가 비슷해도 한 묶음에 들어가면 안 되는 사이. 놓치는 것보다 잘못 묶는 것이 나쁨"""
+    if a["turns"] != b["turns"]:
+        return True
+    # 양쪽에 서로 없는 번호·이름이 있음 (BT27과 EX13, 파트 21과 22, 오늘의 카드)
+    if any(a[k] - b[k] and b[k] - a[k] for k in ("numbers", "mons", "kinds")):
+        return True
+    return (a["intro"] or b["intro"] or _is_series(a, b)) and not _same_text(a, b)
+
+
+def _title_len(text: str) -> float:
+    """한글 글자 수로 친 길이 (영문은 같은 뜻에 글자가 두 배쯤 듦)"""
+    return sum(0.5 if c.isascii() else 1 for c in text)
+
+
+def _similarity(a: dict, b: dict) -> float:
+    """같은 소식이면 0보다 큰 유사도, 아니면 0"""
+    if _is_series(a, b):
+        return 1 if _same_text(a, b) else 0
+    best = 0
+    for t, u in zip(a["texts"], b["texts"]):  # 같은 원문도 번역이 조금씩 달라 원제끼리도 견줌
+        if not t or not u:
+            continue
+        need = GROUP_SHORT_RATIO if min(_title_len(t), _title_len(u)) < GROUP_SHORT_LEN else GROUP_MIN_RATIO
+        m = difflib.SequenceMatcher(None, t, u, autojunk=False)
+        if m.real_quick_ratio() >= need and m.quick_ratio() >= need and m.ratio() >= need:
+            best = max(best, m.ratio())
+    return best
+
+
+def _lead_order(info: dict):
+    """묶음의 대표 순서: 공식 → 한국어 원문 → 나머지, 같으면 먼저 올라온 글. 사진 페이지는 맨 뒤"""
+    badge = info["item"].get("source_badge")
+    rank = 0 if badge in ("디지몬웹", "공식/글로벌") else 1 if badge in ("뉴스", "루리웹", "네이버") else 2
+    return info["photo"], rank, info["ts"], info["item"]["id"]
+
+
+def group_feeds(items):
+    """같은 소식인 글에 group(대표 글의 id)을 붙임. 글은 지우지 않고, 혼자인 글에는 붙이지 않음.
+    실행할 때마다 처음부터 다시 계산 (보존 기간이 지난 글이 빠져도 대표가 남도록)"""
+    groups = []
+    wiki_days = {}
+    for item in sorted(items, key=lambda x: (x.get("timestamp", 0), x["id"])):
+        item.pop("group", None)
+        info = _group_info(item)
+        if str(item.get("source_badge") or "").startswith("위키몬"):
+            # 위키몬은 카드 번호 문서만 날짜별로. 나머지 문서는 제목이 이름뿐이라 견주지 않음
+            if WIKI_CARD_RE.match(split_prefix(item.get("title", ""))[1]):
+                wiki_days.setdefault(format_display_date(info["ts"])[:10], []).append(info)
+            continue
+        best, best_group = 0, None
+        for group in groups:
+            if info["ts"] - group[0]["ts"] > GROUP_WINDOW or any(_other_story(info, other) for other in group):
+                continue
+            ratio = max(_similarity(info, other) for other in group)
+            if ratio > best:
+                best, best_group = ratio, group
+        if best_group is None:
+            groups.append([info])
+        else:
+            best_group.append(info)
+
+    for group in [*groups, *wiki_days.values()]:
+        if len(group) > 1:
+            lead = min(group, key=_lead_order)["item"]["id"]
+            for info in group:
+                info["item"]["group"] = lead
+    return items
+
+
 def main():
     print(f"[{datetime.now(KST).strftime('%Y-%m-%d %H:%M:%S')} KST] Starting Digimon feeds crawl...")
 
     # 기존 데이터를 먼저 읽음 — 손상됐으면 크롤링 전에 중단
     existing_items = load_existing_feeds()
 
-    print(f"Crawling {len(SOURCES)} sources ({CRAWL_WORKERS} workers)...")
+    print(f"Crawling {len(ACTIVE_SOURCES)} sources ({CRAWL_WORKERS} workers, {len(PAUSED_SOURCES)} paused)...")
     all_new_items, source_status = crawl_all()
     report_source_health(source_status)
 
@@ -1344,6 +1666,11 @@ def main():
     filtered_feeds = merge_feeds(existing_items, all_new_items)
 
     translate_feed_titles(filtered_feeds)
+    reclassify_feeds(filtered_feeds)  # 새 글은 번역 전에 원제로만 분류됐으므로 번역 뒤에 한 번 더
+    try:
+        group_feeds(filtered_feeds)  # 번역된 제목끼리 견주므로 번역 뒤에
+    except Exception as e:  # 묶기는 보기 좋게 하는 일이라, 실패해도 수집한 글은 저장
+        print(f"[Warn] 같은 소식 묶기 실패: {e}")
 
     # [핵심 2] 최신순 내림차순 정렬 (가장 최신글이 index 0)
     filtered_feeds.sort(key=lambda x: x.get("timestamp", 0), reverse=True)
