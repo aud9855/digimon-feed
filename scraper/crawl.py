@@ -47,6 +47,8 @@ CRAWL_WORKERS = max(1, int(os.environ.get("CRAWL_WORKERS") or 6))
 _tls = threading.local()   # 스레드별 HTTP 세션 · 지금 수집 중인 소스 이름
 _errors_lock = threading.Lock()
 SOURCE_ERRORS = {}         # 소스 이름 → 오류 메시지 목록 (수집 상태 보고용)
+PREV_SOURCES = {}          # 소스 이름 → 직전 수집의 상태 (실패 뒤 놓친 글을 거슬러 받는 데 씀)
+CATCH_UP_DEFAULT = 3 * 86400   # 직전에 실패했는데 마지막 성공 시각을 모를 때 거슬러 올라갈 시간(초)
 
 
 def _session() -> requests.Session:
@@ -588,6 +590,24 @@ def crawl_google_news_digimon():
 
 
 RULIWEB_PAGE_PAUSE = 1   # 같은 게시판의 다음 장을 받기 전에 쉬는 시간(초)
+RULIWEB_MAX_PAGES = 10   # 실패 뒤 거슬러 받을 때 게시판마다 최대 장 수 (글이 많은 콘솔 게시판에서 약 3일치)
+
+
+def _catch_up_since():
+    """지금 소스가 직전 수집에서 실패했으면 거슬러 올라갈 시각(마지막 성공), 아니면 None"""
+    prev = PREV_SOURCES.get(getattr(_tls, "source", None))
+    if not prev or not prev.get("errors"):
+        return None
+    return prev.get("last_ok") or time.time() - CATCH_UP_DEFAULT
+
+
+def _is_before(row, since) -> bool:
+    """목록의 글이 확실히 since 보다 먼저 올라왔는지. 전날까지의 글은 날짜만 나오므로 그날 끝으로 봄"""
+    raw = _row_time(row)
+    ts = parse_date(raw)
+    if ts is None:
+        return False
+    return ts + (0 if ":" in raw else 86400) <= since
 
 
 def _ruliweb_rows(url: str, pages: int):
@@ -595,13 +615,21 @@ def _ruliweb_rows(url: str, pages: int):
 
     검색 주소(search_type=, search_key=)는 루리웹 robots.txt 가 막으므로 쓰지 않는다.
     게시판을 그대로 받고, 디지몬 글은 부르는 쪽에서 제목으로 고른다.
+    검색과 달리 최근 글만 나오므로, 직전 수집이 실패했으면 마지막으로 성공한 때까지 더 받는다.
     """
     out, seen = [], set()
-    for page in range(1, pages + 1):
+    since = _catch_up_since()
+    for page in range(1, RULIWEB_MAX_PAGES + 1):
+        if page > pages and (since is None or (out and _is_before(out[-1][2], since))):
+            break
         if page > 1:
             time.sleep(RULIWEB_PAGE_PAUSE)
         page_url = url if page == 1 else f"{url}?page={page}"
-        res = http_get(page_url)
+        try:
+            res = http_get(page_url)
+        except requests.RequestException as e:   # 앞 장에서 받은 글은 살림
+            log_error(f"Ruliweb board ({page_url}) crawling failed: {e}")
+            break
         if res.status_code != 200:
             log_error(f"Ruliweb HTTP {res.status_code}: {page_url}")
             break
@@ -1195,6 +1223,9 @@ def _run_source(name, fn):
     }
     if errors:
         status["last_error"] = errors[-1]
+    last_ok = PREV_SOURCES.get(name, {}).get("last_ok") if errors else int(started)
+    if last_ok:
+        status["last_ok"] = last_ok   # 오류 없이 끝난 마지막 수집을 시작한 시각
     return items, status
 
 
@@ -1364,6 +1395,13 @@ def load_existing_feeds():
         print(f"[Fatal] 기존 피드 파일을 읽을 수 없어 중단합니다 (히스토리 보호): {FEEDS_FILE}: {e}")
         sys.exit(1)
     return [x for x in feeds if isinstance(x, dict) and x.get("id")]
+
+
+def load_previous_sources() -> dict:
+    """직전 수집의 소스별 상태 (소스 이름 → 상태). 없거나 이상하면 빈 dict — 수집은 평소대로"""
+    data = _load_json_dict(FEEDS_FILE, "직전 수집 상태") or {}
+    rows = data.get("sources")
+    return {s["name"]: s for s in rows if isinstance(s, dict) and s.get("name")} if isinstance(rows, list) else {}
 
 
 def normalize_existing(item: dict):
@@ -1656,6 +1694,7 @@ def main():
 
     # 기존 데이터를 먼저 읽음 — 손상됐으면 크롤링 전에 중단
     existing_items = load_existing_feeds()
+    PREV_SOURCES.update(load_previous_sources())
 
     print(f"Crawling {len(ACTIVE_SOURCES)} sources ({CRAWL_WORKERS} workers, {len(PAUSED_SOURCES)} paused)...")
     all_new_items, source_status = crawl_all()

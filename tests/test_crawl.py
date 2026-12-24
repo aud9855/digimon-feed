@@ -456,6 +456,46 @@ class RuliwebTest(unittest.TestCase):
         })
         self.assertEqual([(x["title"], x["source"]) for x in items], [("[루리웹] 디지몬 스토리 신규 영상", "루리웹 콘솔뉴스")])
 
+    def _run_after(self, prev, days):
+        """직전 상태 prev 로 모형정보를 수집. days: 장마다 마지막 글의 날짜. 받은 장 수와 결과·상태"""
+        calls = []
+
+        def fake_get(url, *a, **kw):
+            page = len(calls) + 1
+            calls.append(url)
+            row = self._row(100 + page, f"디지몬 {page}").replace("2026.12.23", days[min(page, len(days)) - 1])
+            return mock.Mock(status_code=200, text=f"<table>{row}</table>")
+
+        with mock.patch.object(crawl, "http_get", fake_get), mock.patch.object(crawl.time, "sleep"), \
+                mock.patch.dict(crawl.PREV_SOURCES, {"모형": prev} if prev else {}, clear=True), \
+                mock.patch.dict(crawl.SOURCE_ERRORS, {}, clear=True):
+            items, status = crawl._run_source("모형", crawl.crawl_ruliweb_hobby)
+        return len(calls), items, status
+
+    def test_catches_up_only_after_failure(self):
+        days = ["2026.12.24", "2026.12.23", "2026.12.22", "2026.12.21", "2026.12.20"]
+        last_ok = int(datetime(2026, 12, 22, 9, tzinfo=crawl.KST).timestamp())
+        self.assertEqual(self._run_after(None, days)[0], 2)
+        self.assertEqual(self._run_after({"errors": 0, "last_ok": last_ok}, days)[0], 2)
+        # 22일 글은 9시 뒤에 올라왔을 수 있으므로 21일 글이 나올 때까지
+        n, items, status = self._run_after({"errors": 1, "last_ok": last_ok}, days)
+        self.assertEqual((n, len(items)), (4, 4))
+        self.assertGreater(status["last_ok"], last_ok)
+        # 끝없이 거슬러 가지 않음
+        self.assertEqual(self._run_after({"errors": 1, "last_ok": 1}, days)[0], crawl.RULIWEB_MAX_PAGES)
+
+    def test_failure_keeps_last_ok_and_earlier_pages(self):
+        def fake_get(url, *a, **kw):
+            if "page=2" in url:
+                raise crawl.requests.ConnectTimeout("막힘")
+            return mock.Mock(status_code=200, text=f"<table>{self._row(1, '디지몬 첫 장')}</table>")
+
+        with mock.patch.object(crawl, "http_get", fake_get), mock.patch.object(crawl.time, "sleep"), \
+                mock.patch.dict(crawl.PREV_SOURCES, {"모형": {"errors": 1, "last_ok": 1000}}, clear=True), \
+                mock.patch.dict(crawl.SOURCE_ERRORS, {}, clear=True):
+            items, status = crawl._run_source("모형", crawl.crawl_ruliweb_hobby)
+        self.assertEqual((len(items), status["errors"], status["last_ok"]), (1, 1, 1000))
+
     def test_layout_change_is_reported(self):
         with mock.patch.object(crawl, "http_get", return_value=mock.Mock(status_code=200, text="<p>점검</p>")), \
                 mock.patch.object(crawl, "log_error") as err:
