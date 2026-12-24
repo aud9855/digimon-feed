@@ -1,44 +1,44 @@
 {
-  "last_updated": "2026-12-24 17:06:33",
-  "total_count": 1208,
+  "last_updated": "2026-12-24 17:13:00",
+  "total_count": 1197,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 2.0
+      "seconds": 1.4
     },
     {
       "name": "Google News (EN)",
       "count": 29,
       "errors": 0,
-      "seconds": 1.5
+      "seconds": 1.4
     },
     {
       "name": "Google News (JA)",
       "count": 34,
       "errors": 0,
-      "seconds": 4.4
+      "seconds": 1.5
     },
     {
       "name": "루리웹 모형정보",
       "count": 0,
       "errors": 1,
-      "seconds": 32.1,
-      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/242/board/300017) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7ff1e8493110>, 'Conne"
+      "seconds": 32.2,
+      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/242/board/300017) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7fa3f8e92310>, 'Conne"
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 1.5
+      "seconds": 1.0
     },
     {
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 8.9
+      "seconds": 1.1
     },
     {
       "name": "YouTube",
@@ -50,68 +50,70 @@
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.8
+      "seconds": 0.6
     },
     {
       "name": "Instagram",
       "count": 63,
       "errors": 0,
-      "seconds": 6.3
+      "seconds": 2.8
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 1.3
+      "seconds": 0.8
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 1.2
+      "seconds": 0.8
     },
     {
       "name": "공식 뉴스 (digimon.net)",
-      "count": 16,
-      "errors": 0,
-      "seconds": 1.1
+      "count": 0,
+      "errors": 1,
+      "seconds": 62.8,
+      "last_error": "Official topics crawling failed: HTTPSConnectionPool(host='digimon.net', port=443): Max retries exceeded with url: /topic/?cat=ALL (Caused by ConnectTimeoutError(<HTTPSConnection(host='digimon.net', port=443) at 0x7fa3f8e91750>, 'Connection to digimon.net timed out. (connect timeout=20)'))"
     },
     {
       "name": "공식 상품 (digimon.net)",
-      "count": 37,
-      "errors": 0,
-      "seconds": 1.5
+      "count": 0,
+      "errors": 4,
+      "seconds": 251.5,
+      "last_error": "Official products crawling failed (others): HTTPSConnectionPool(host='digimon.net', port=443): Max retries exceeded with url: /product/others/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='digimon.net', port=443) at 0x7fa3f8d20090>, 'Connection to digimon.net timed out. (connect timeout=20)'"
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 22,
       "errors": 0,
-      "seconds": 2.1
+      "seconds": 1.1
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 2.0
+      "seconds": 1.2
     },
     {
       "name": "루리웹 게임·애니",
       "count": 0,
       "errors": 3,
-      "seconds": 96.4,
-      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7ff1e84a4ad0>, 'Conne"
+      "seconds": 96.3,
+      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7fa3f8ee39d0>, 'Conne"
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.8
+      "seconds": 0.4
     }
   ],
   "feeds": [
     {
       "id": "427c9e8a00265b8556adce0ee8a40223",
-      "title": "[해외뉴스] Godzilla x Digimon Toho Kaiju Omegamon: \"G\" Fusion Mode Goes Up for Preorder—Is It Vaccine or Virus?",
+      "title": "[해외뉴스] 고질라 x 디지몬 토호 대괴수 오메가몬: \"G\" 융합 모드 예약 접수 개시—백신종인가, 아니면 바이러스종인가?",
       "snippet": "Godzilla x Digimon Toho Kaiju Omegamon: \"G\" Fusion Mode Goes Up for Preorder—Is It Vaccine or Virus? 玩具人 TOY PEOPLE",
       "source": "玩具人 TOY PEOPLE",
       "source_badge": "해외뉴스",
@@ -121,11 +123,12 @@
       "image": null,
       "timestamp": 1798091601,
       "created_at": "2026-12-24 14:53",
-      "first_seen": 1798099386
+      "first_seen": 1798099386,
+      "title_orig": "Godzilla x Digimon Toho Kaiju Omegamon: \"G\" Fusion Mode Goes Up for Preorder—Is It Vaccine or Virus?"
     },
     {
       "id": "71caf8f405351f84040555a94da31202",
-      "title": "[일본뉴스] ゴジラ×デジモン「東宝大怪獣シリーズ オメガモン：“G”融合モード」彩色見本公開！これはワクチン種？それともウイルス種!?",
+      "title": "[일본뉴스] 고질라×디지몬 「토호 대괴수 시리즈 오메가몬: “G” 융합 모드」 채색 샘플 공개! 이것은 백신종? 아니면 바이러스종!?",
       "snippet": "ゴジラ×デジモン「東宝大怪獣シリーズ オメガモン：“G”融合モード」彩色見本公開！これはワクチン種？それともウイルス種!? 玩具人 TOY PEOPLE",
       "source": "玩具人 TOY PEOPLE",
       "source_badge": "일본뉴스",
@@ -135,7 +138,9 @@
       "image": null,
       "timestamp": 1798091601,
       "created_at": "2026-12-24 14:53",
-      "first_seen": 1798099386
+      "first_seen": 1798099386,
+      "title_orig": "ゴジラ×デジモン「東宝大怪獣シリーズ オメガモン：“G”融合モード」彩色見本公開！これはワクチン種？それともウイルス種!?",
+      "title_ja": "ゴジラ×デジモン「東宝大怪獣シリーズ オメガモン：“G”融合モード」彩色見本公開！これはワクチン種？それともウイルス種!?"
     },
     {
       "id": "25895810acebd2f4008e8f0bb3573b8c",
@@ -5731,7 +5736,7 @@
     },
     {
       "id": "7525b1c55b7696c96ee10f8ef835f74a",
-      "title": "[디지카] Digimon Meta Analysis | Egman Deck Builder",
+      "title": "[디지카] 디지몬 메타 분석 | 에그맨 덱 빌더",
       "snippet": "Digimon Meta Analysis | Egman Deck Builder Egman Deck Builder",
       "source": "Egman Events",
       "source_badge": "디지카",
@@ -5741,7 +5746,8 @@
       "image": null,
       "timestamp": 1796246063,
       "created_at": "2026-12-03 06:14",
-      "first_seen": 1798099386
+      "first_seen": 1798099386,
+      "title_orig": "Digimon Meta Analysis | Egman Deck Builder"
     },
     {
       "id": "cafe2c7e6689bdc6d926f041cbc1e470",
@@ -17555,193 +17561,6 @@
       "timestamp": 1790373206,
       "created_at": "2026-09-26 06:53",
       "title_orig": "My Gundam Decks | Egman Deck Builder"
-    },
-    {
-      "id": "93cfb36216af4fc9dd9fc863dc0b10d3",
-      "title": "[공식 상품] 디지몬 카드 게임 부스터 팩 TIMELESS BONDS【BT-26】",
-      "snippet": "발매 2026-08-29 · 240엔(세금 포함)",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "card",
-      "category_name": "카드게임(TCG)",
-      "link": "https://digimon.net/product/detail.php?item_type=0&jan_cd=4582769982811000",
-      "image": null,
-      "timestamp": 1787929200,
-      "created_at": "2026-08-29 00:00",
-      "release_date": "2026-08-29",
-      "release_until": "2026-08-29",
-      "title_orig": "デジモンカードゲーム ブースターパック TIMELESS BONDS【BT-26】",
-      "title_ja": "デジモンカードゲーム ブースターパック TIMELESS BONDS【BT-26】"
-    },
-    {
-      "id": "b26050e3212d6cf67d75863741532b72",
-      "title": "[공식 상품] 디지몬 스토리 타임 스트레인저 (Nintendo Switch™ 2 / Nintendo Switch™ 판)",
-      "snippet": "발매 2026-07-09 · 패키지 일반판 7,200엔(세금 별도) 외 여러 종",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://digimon.net/product/game/",
-      "image": null,
-      "timestamp": 1783522800,
-      "created_at": "2026-07-09 00:00",
-      "release_date": "2026-07-09",
-      "release_until": "2026-07-09",
-      "title_orig": "デジモンストーリー タイムストレンジャー（Nintendo Switch™ 2 / Nintendo Switch™ 版）",
-      "title_ja": "デジモンストーリー タイムストレンジャー（Nintendo Switch™ 2 / Nintendo Switch™ 版）"
-    },
-    {
-      "id": "70cca4d17c118972ea3abb73716d58c0",
-      "title": "[공식 상품] 디지몬 카드 게임 공식 카드 슬리브 03",
-      "snippet": "발매 2026-07-04 · 880엔(세금 포함)",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "card",
-      "category_name": "카드게임(TCG)",
-      "link": "https://digimon.net/product/detail.php?item_type=0&jan_cd=4582769982835000",
-      "image": null,
-      "timestamp": 1783090800,
-      "created_at": "2026-07-04 00:00",
-      "release_date": "2026-07-04",
-      "release_until": "2026-07-04",
-      "title_orig": "デジモンカードゲーム オフィシャルカードスリーブ03",
-      "title_ja": "デジモンカードゲーム オフィシャルカードスリーブ03"
-    },
-    {
-      "id": "733e355aedb4e9b7f2d02324a1965037",
-      "title": "[공식 상품] 디지몬 카드 게임 엑스트라 부스터 DIGITAL WORLD SHAMBALA 【EX-12】",
-      "snippet": "발매 2026-07-04 · 220엔(세금 포함)",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "card",
-      "category_name": "카드게임(TCG)",
-      "link": "https://digimon.net/product/detail.php?item_type=0&jan_cd=4582769982033000",
-      "image": null,
-      "timestamp": 1783090800,
-      "created_at": "2026-07-04 00:00",
-      "release_date": "2026-07-04",
-      "release_until": "2026-07-04",
-      "title_orig": "デジモンカードゲーム エクストラブースターDIGITAL WORLD SHAMBALA 【EX-12】",
-      "title_ja": "デジモンカードゲーム エクストラブースターDIGITAL WORLD SHAMBALA 【EX-12】"
-    },
-    {
-      "id": "4f78df197777cdbfd745c220c803bc82",
-      "title": "[공식 상품] 디지몬 카드 게임 부스터 팩 DUAL REVOLUTION【BT-25】",
-      "snippet": "발매 2026-05-16 · 220엔(세금 포함)",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "card",
-      "category_name": "카드게임(TCG)",
-      "link": "https://digimon.net/product/detail.php?item_type=0&jan_cd=4582769982019000",
-      "image": null,
-      "timestamp": 1778857200,
-      "created_at": "2026-05-16 00:00",
-      "release_date": "2026-05-16",
-      "release_until": "2026-05-16",
-      "title_orig": "デジモンカードゲーム ブースターパック DUAL REVOLUTION【BT-25】",
-      "title_ja": "デジモンカードゲーム ブースターパック DUAL REVOLUTION【BT-25】"
-    },
-    {
-      "id": "fc3f05f89adb6ff58b7d090a53f44a85",
-      "title": "[공식 상품] 디지몬 스토리 타임 스트레인저",
-      "snippet": "발매 2025-10-02 · 패키지 일반판 8,100엔(세금 별도) 외 여러 종",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://digimon.net/product/game/",
-      "image": null,
-      "timestamp": 1759330800,
-      "created_at": "2025-10-02 00:00",
-      "release_date": "2025-10-02",
-      "release_until": "2025-10-02",
-      "title_orig": "デジモンストーリー タイムストレンジャー",
-      "title_ja": "デジモンストーリー タイムストレンジャー"
-    },
-    {
-      "id": "25060114ac9b620beb425c6698c660fe",
-      "title": "[공식 상품] 디지몬 서바이브",
-      "snippet": "발매 2022-07-28 · 6,980엔(세금 별도)",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://digimon.net/product/game/",
-      "image": null,
-      "timestamp": 1658934000,
-      "created_at": "2022-07-28 00:00",
-      "release_date": "2022-07-28",
-      "release_until": "2022-07-28",
-      "title_orig": "デジモンサヴァイブ",
-      "title_ja": "デジモンサヴァイブ"
-    },
-    {
-      "id": "5637b9a86dbc26604c2dce18753093c7",
-      "title": "[공식 상품] 디지몬 스토리 사이버 슬루스 해커스 메모리",
-      "snippet": "발매 2017-12-14 · 6,270엔(세금 포함)부터",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://digimon.net/product/game/",
-      "image": null,
-      "timestamp": 1513177200,
-      "created_at": "2017-12-14 00:00",
-      "release_date": "2017-12-14",
-      "release_until": "2017-12-14",
-      "title_orig": "デジモンストーリー サイバースルゥース ハッカーズメモリー",
-      "title_ja": "デジモンストーリー サイバースルゥース ハッカーズメモリー"
-    },
-    {
-      "id": "58513114803b217fa297031c8c28bb56",
-      "title": "[공식 상품] 디지몬 스토리 사이버 슬루스",
-      "snippet": "발매 2015-03-12 · 3,080엔(세금 포함)부터",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://digimon.net/product/game/",
-      "image": null,
-      "timestamp": 1426086000,
-      "created_at": "2015-03-12 00:00",
-      "release_date": "2015-03-12",
-      "release_until": "2015-03-12",
-      "title_orig": "デジモンストーリー サイバースルゥース",
-      "title_ja": "デジモンストーリー サイバースルゥース"
-    },
-    {
-      "id": "b1f06b9e163275ca1ec2a68dd0b10210",
-      "title": "[공식 상품] 디지몬 월드 리:디지타이즈 디코드",
-      "snippet": "발매 2013-06-27 · 5,480엔(세금 포함)",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://digimon.net/product/game/",
-      "image": null,
-      "timestamp": 1372258800,
-      "created_at": "2013-06-27 00:00",
-      "release_date": "2013-06-27",
-      "release_until": "2013-06-27",
-      "title_orig": "デジモンワールド　リ:デジタイズ デコード",
-      "title_ja": "デジモンワールド　リ:デジタイズ デコード"
-    },
-    {
-      "id": "79464127834dd30aa20aeb13b1b51e2f",
-      "title": "[공식 상품] 디지몬 어드벤처",
-      "snippet": "발매 2013-01-17 · 패키지판:6,578엔(세금 포함) 다운로드판:2,016엔(세금 포함)",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://digimon.net/product/game/",
-      "image": null,
-      "timestamp": 1358348400,
-      "created_at": "2013-01-17 00:00",
-      "release_date": "2013-01-17",
-      "release_until": "2013-01-17",
-      "title_orig": "デジモンアドベンチャー",
-      "title_ja": "デジモンアドベンチャー"
     }
   ]
 }
