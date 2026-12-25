@@ -1,129 +1,161 @@
 {
-  "last_updated": "2026-12-26 01:49:29",
-  "total_count": 1222,
+  "last_updated": "2026-12-26 08:09:20",
+  "total_count": 1224,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.2,
-      "last_ok": 1798216901
+      "seconds": 1.4,
+      "last_ok": 1798239817
     },
     {
       "name": "Google News (EN)",
-      "count": 28,
+      "count": 29,
       "errors": 0,
       "seconds": 1.4,
-      "last_ok": 1798216901
+      "last_ok": 1798239817
     },
     {
       "name": "Google News (JA)",
-      "count": 35,
+      "count": 34,
       "errors": 0,
-      "seconds": 1.3,
-      "last_ok": 1798216901
+      "seconds": 1.6,
+      "last_ok": 1798239817
     },
     {
       "name": "루리웹 모형정보",
       "count": 0,
       "errors": 1,
       "seconds": 32.1,
-      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/242/board/300017) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7f397181c3d0>, 'Conne"
+      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/242/board/300017) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7efd2c087e10>, 'Conne"
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 0.9,
-      "last_ok": 1798216901
+      "seconds": 1.0,
+      "last_ok": 1798239817
     },
     {
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 2.7,
-      "last_ok": 1798216901
+      "seconds": 0.5,
+      "last_ok": 1798239817
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.4,
-      "last_ok": 1798216902
+      "seconds": 0.5,
+      "last_ok": 1798239818
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
       "seconds": 0.5,
-      "last_ok": 1798216902
+      "last_ok": 1798239818
     },
     {
       "name": "Instagram",
       "count": 64,
       "errors": 0,
-      "seconds": 2.3,
-      "last_ok": 1798216902
+      "seconds": 2.7,
+      "last_ok": 1798239818
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
       "seconds": 0.8,
-      "last_ok": 1798216902
+      "last_ok": 1798239819
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
       "seconds": 0.8,
-      "last_ok": 1798216902
+      "last_ok": 1798239819
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.0,
-      "last_ok": 1798216903
+      "seconds": 1.1,
+      "last_ok": 1798239819
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 38,
       "errors": 0,
-      "seconds": 1.6,
-      "last_ok": 1798216903
+      "seconds": 1.8,
+      "last_ok": 1798239819
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 23,
       "errors": 0,
-      "seconds": 1.0,
-      "last_ok": 1798216903
+      "seconds": 1.2,
+      "last_ok": 1798239819
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.1,
-      "last_ok": 1798216904
+      "seconds": 1.2,
+      "last_ok": 1798239819
     },
     {
       "name": "루리웹 게임·애니",
       "count": 0,
       "errors": 3,
-      "seconds": 96.2,
-      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7f3971a6c8d0>, 'Conne"
+      "seconds": 96.1,
+      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7efd2c0a1390>, 'Conne"
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.4,
-      "last_ok": 1798216904
+      "seconds": 0.5,
+      "last_ok": 1798239821
     }
   ],
   "feeds": [
+    {
+      "id": "17a9bda4bd4c066e53ed29ce9e9e1c3f",
+      "title": "[해외뉴스] 디지몬 공식 고질라 콜라보, 거대한 258달러 신규 오메가몬 스태추 공개",
+      "snippet": "Digimon’s Official Godzilla Collab Unleashes Massive New $258 Omegamon Statue Essential Japan",
+      "source": "Essential Japan",
+      "source_badge": "해외뉴스",
+      "category": "figure",
+      "category_name": "피규어/굿즈",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNm9sLWJvcUhpRWtSX29hUVlEMGdCM2szUUsyY2tzZ0IxZlF6RWpQdmZ3Q0Vva3RaUTNGMV9jQUNocWFjZ19PYURPcTBHN2xyYU9WZUZpU3NJWE9TU3hJUllGOUlkVzBWeXlGTWx2UjlKUjhWNjRNVS1GeGJiSktCQUZMVkRpZ1Nhdmd5bmVsLUxLdDVUNWs4Q25EZWppSC1RZFpXMXo0SmY4OEJsRWc?oc=5",
+      "image": null,
+      "timestamp": 1798238040,
+      "created_at": "2026-12-26 07:34",
+      "first_seen": 1798239916,
+      "title_orig": "Digimon’s Official Godzilla Collab Unleashes Massive New $258 Omegamon Statue"
+    },
+    {
+      "id": "a471ecec96815111ff4cd0e86d816dd4",
+      "title": "[일본뉴스] 12월 27일(일) 방송되는 『우리가 선택한 베스트 어드벤처』는 TV 애니메이션 「디지몬 테이머즈」에서 제1화 【길몬",
+      "snippet": "12月27日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンテイマーズ」より、第1話【ギルモン ニコニコニュース",
+      "source": "ニコニコニュース",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xNkVOLTNGU2haaTZPWWo0UTUzdWlnWUx6aEpaLVpOWEZtQTVPMTQ3MDhkT2tRMWxyakkxSVVDQzF1eTBTRWctU0VCZXpzVm95aHBNbXIxc1lzbkVmOEloY0pLTkxzUEgwajFZR0ozV1d5MXp3Rmc?oc=5",
+      "image": null,
+      "timestamp": 1798235307,
+      "created_at": "2026-12-26 06:48",
+      "first_seen": 1798239916,
+      "title_orig": "12月27日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンテイマーズ」より、第1話【ギルモン",
+      "title_ja": "12月27日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンテイマーズ」より、第1話【ギルモン",
+      "group": "436bb26bcf551794484ef1ce8a0b2d07"
+    },
     {
       "id": "436bb26bcf551794484ef1ce8a0b2d07",
       "title": "[일본뉴스] 12월 27일(일) 방송되는 『우리가 뽑은 베스트 어드벤처』는 TV 애니메이션 『디지몬 테이머즈』의 제1화 【길몬 탄생! 내가 생각한 디지몬】을 방영!",
@@ -138,7 +170,8 @@
       "created_at": "2026-12-25 18:45",
       "first_seen": 1798217000,
       "title_orig": "12月27日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンテイマーズ」より、第1話【ギルモン誕生！僕の考えたデジモン】を放送！",
-      "title_ja": "12月27日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンテイマーズ」より、第1話【ギルモン誕生！僕の考えたデジモン】を放送！"
+      "title_ja": "12月27日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンテイマーズ」より、第1話【ギルモン誕生！僕の考えたデジモン】を放送！",
+      "group": "436bb26bcf551794484ef1ce8a0b2d07"
     },
     {
       "id": "ac1adfc256c3f2a52bffcaad001f43f0",
@@ -3238,22 +3271,6 @@
       "title_ja": "【デジモン30周年記念作品】TVアニメシリーズ第11作目がついに始動！『デジモンアオノアカシ』2027年4月4日（日）より放送開始！"
     },
     {
-      "id": "baf4bd50d9a9dae39530ad1c7de9d0d4",
-      "title": "[일본뉴스] 디지몬 아오노아카시: 토에이 애니메이션 \"수수께끼의 신작\"은 『디지몬』이었다 시리즈 첫 학원이 무대 내년 4월 4일부터 일요일 아침 방송",
-      "snippet": "デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送 MANTAN WEB",
-      "source": "MANTAN WEB",
-      "source_badge": "일본뉴스",
-      "category": "game",
-      "category_name": "신작/공식속보",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wVTlqVFJTeFk1d2ZaRWlHWFpnZXFHNld0QjJnTlRsZlRfS1YzcHQ4cUJ5Z0FEMGIwYl9Cbk5tcU9BZzJ5WHpMeDVJd0VsUVVTLVR5MEZqdUktY1dpQmdCMUFXQ0dpR09kRm44?oc=5",
-      "image": null,
-      "timestamp": 1797325200,
-      "created_at": "2026-12-15 18:00",
-      "title_orig": "デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
-      "title_ja": "デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
-      "group": "dc6be4927355a969e72176856bb00318"
-    },
-    {
       "id": "826ba232071a3221719cfde762c8cc11",
       "title": "[일본뉴스] 디지몬 30주년 기념 신작 애니메이션 『디지몬 아오노아카시』 발표 시리즈 첫 청춘 학원 스토리로",
       "snippet": "デジモン30周年記念の新作アニメ『デジモンアオノアカシ』発表 シリーズ初の青春学園ストーリーに KAI-YOU",
@@ -3283,7 +3300,7 @@
       "created_at": "2026-12-15 18:00",
       "title_orig": "【写真・画像 2/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
       "title_ja": "【写真・画像 2/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
-      "group": "dc6be4927355a969e72176856bb00318"
+      "group": "baf4bd50d9a9dae39530ad1c7de9d0d4"
     },
     {
       "id": "75cc0f412669012c165e428d9dd4d9b6",
@@ -3299,7 +3316,7 @@
       "created_at": "2026-12-15 18:00",
       "title_orig": "【写真・画像 9/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
       "title_ja": "【写真・画像 9/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
-      "group": "dc6be4927355a969e72176856bb00318"
+      "group": "baf4bd50d9a9dae39530ad1c7de9d0d4"
     },
     {
       "id": "e3db3bdc578cde088d4be2828bd7e78a",
@@ -3330,7 +3347,7 @@
       "created_at": "2026-12-15 18:00",
       "title_orig": "【写真・画像 6/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
       "title_ja": "【写真・画像 6/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
-      "group": "dc6be4927355a969e72176856bb00318"
+      "group": "baf4bd50d9a9dae39530ad1c7de9d0d4"
     },
     {
       "id": "700d80ce17cc5003b80075c4b7685d4f",
@@ -3346,7 +3363,23 @@
       "created_at": "2026-12-15 18:00",
       "title_orig": "【写真・画像 3/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
       "title_ja": "【写真・画像 3/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
-      "group": "dc6be4927355a969e72176856bb00318"
+      "group": "baf4bd50d9a9dae39530ad1c7de9d0d4"
+    },
+    {
+      "id": "baf4bd50d9a9dae39530ad1c7de9d0d4",
+      "title": "[일본뉴스] 디지몬 아오노아카시: 토에이 애니메이션 \"수수께끼의 신작\"은 『디지몬』이었다 시리즈 첫 학원이 무대 내년 4월 4일부터 일요일 아침 방송",
+      "snippet": "デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送 MANTAN WEB",
+      "source": "MANTAN WEB",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wVTlqVFJTeFk1d2ZaRWlHWFpnZXFHNld0QjJnTlRsZlRfS1YzcHQ4cUJ5Z0FEMGIwYl9Cbk5tcU9BZzJ5WHpMeDVJd0VsUVVTLVR5MEZqdUktY1dpQmdCMUFXQ0dpR09kRm44?oc=5",
+      "image": null,
+      "timestamp": 1797321600,
+      "created_at": "2026-12-15 17:00",
+      "title_orig": "デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
+      "title_ja": "デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
+      "group": "baf4bd50d9a9dae39530ad1c7de9d0d4"
     },
     {
       "id": "305210da999432b881680ac9fa1a2990",
@@ -3468,7 +3501,7 @@
       "created_at": "2026-12-15 17:00",
       "title_orig": "デジモンアオノアカシ＞東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送（MANTANWEB）",
       "title_ja": "デジモンアオノアカシ＞東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送（MANTANWEB）",
-      "group": "dc6be4927355a969e72176856bb00318"
+      "group": "baf4bd50d9a9dae39530ad1c7de9d0d4"
     },
     {
       "id": "7be63f2c380c8a7a2ab7a479488c9269",
