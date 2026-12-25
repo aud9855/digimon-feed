@@ -1,129 +1,161 @@
 {
-  "last_updated": "2026-12-25 15:31:16",
-  "total_count": 1226,
+  "last_updated": "2026-12-26 01:49:29",
+  "total_count": 1222,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.7,
-      "last_ok": 1798180100
+      "seconds": 1.2,
+      "last_ok": 1798216901
     },
     {
       "name": "Google News (EN)",
       "count": 28,
       "errors": 0,
       "seconds": 1.4,
-      "last_ok": 1798180100
+      "last_ok": 1798216901
     },
     {
       "name": "Google News (JA)",
       "count": 35,
       "errors": 0,
-      "seconds": 1.5,
-      "last_ok": 1798180100
+      "seconds": 1.3,
+      "last_ok": 1798216901
     },
     {
       "name": "루리웹 모형정보",
       "count": 0,
       "errors": 1,
-      "seconds": 32.2,
-      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/242/board/300017) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7fc952d4f390>, 'Conne"
+      "seconds": 32.1,
+      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/242/board/300017) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7f397181c3d0>, 'Conne"
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 1.0,
-      "last_ok": 1798180100
+      "seconds": 0.9,
+      "last_ok": 1798216901
     },
     {
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 3.7,
-      "last_ok": 1798180100
+      "seconds": 2.7,
+      "last_ok": 1798216901
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.9,
-      "last_ok": 1798180101
+      "seconds": 0.4,
+      "last_ok": 1798216902
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.4,
-      "last_ok": 1798180102
+      "seconds": 0.5,
+      "last_ok": 1798216902
     },
     {
       "name": "Instagram",
-      "count": 66,
+      "count": 64,
       "errors": 0,
-      "seconds": 2.8,
-      "last_ok": 1798180102
+      "seconds": 2.3,
+      "last_ok": 1798216902
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
       "seconds": 0.8,
-      "last_ok": 1798180102
+      "last_ok": 1798216902
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.7,
-      "last_ok": 1798180102
+      "seconds": 0.8,
+      "last_ok": 1798216902
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.4,
-      "last_ok": 1798180102
+      "seconds": 1.0,
+      "last_ok": 1798216903
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 38,
       "errors": 0,
-      "seconds": 2.4,
-      "last_ok": 1798180103
+      "seconds": 1.6,
+      "last_ok": 1798216903
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 23,
       "errors": 0,
-      "seconds": 1.5,
-      "last_ok": 1798180103
+      "seconds": 1.0,
+      "last_ok": 1798216903
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.3,
-      "last_ok": 1798180104
+      "seconds": 1.1,
+      "last_ok": 1798216904
     },
     {
       "name": "루리웹 게임·애니",
       "count": 0,
       "errors": 3,
-      "seconds": 96.3,
-      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7fc952d1a490>, 'Conne"
+      "seconds": 96.2,
+      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7f3971a6c8d0>, 'Conne"
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.5,
-      "last_ok": 1798180104
+      "seconds": 0.4,
+      "last_ok": 1798216904
     }
   ],
   "feeds": [
+    {
+      "id": "436bb26bcf551794484ef1ce8a0b2d07",
+      "title": "[일본뉴스] 12월 27일(일) 방송되는 『우리가 뽑은 베스트 어드벤처』는 TV 애니메이션 『디지몬 테이머즈』의 제1화 【길몬 탄생! 내가 생각한 디지몬】을 방영!",
+      "snippet": "12月27日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンテイマーズ」より、第1話【ギルモン誕生！僕の考えたデジモン】を放送！ イザ！",
+      "source": "イザ！",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ST0MxU1N3SGQ1aXR5b0hoVi1DUkVmR0kyVGRDZUlha0dxa1BudWQwenpLNEctUDU0VlpyQWJtcW1kSDk1cFRMNXNMSDdqVV9tNzdicGdjUUFMOVl4YWNaVHNjSE9mSFR2bXdobWpaZnZSbmZGLThEQlZn?oc=5",
+      "image": null,
+      "timestamp": 1798191920,
+      "created_at": "2026-12-25 18:45",
+      "first_seen": 1798217000,
+      "title_orig": "12月27日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンテイマーズ」より、第1話【ギルモン誕生！僕の考えたデジモン】を放送！",
+      "title_ja": "12月27日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンテイマーズ」より、第1話【ギルモン誕生！僕の考えたデジモン】を放送！"
+    },
+    {
+      "id": "ac1adfc256c3f2a52bffcaad001f43f0",
+      "title": "[일본뉴스] 캔 뱃지 『디지몬 어드벤처』 12/포터 ver. 컴플리트 세트(전 8종)(새로 그린 일러스트)",
+      "snippet": "缶バッジ「デジモンアドベンチャー」12/ポーターver. コンプリートセット(全8種)(描き下ろしイラスト) eeo",
+      "source": "eeo",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ES3p2ek9YdVRlNVZNU096d01CR291S0kxQWxUQlU2TXRMQTFPcXZqU1M5TFZlTmV5eHVpYVNzREhsZ2poSkZxdl9Ra1VCN293NHpXc2JiOW5EczVOaUk4?oc=5",
+      "image": null,
+      "timestamp": 1798188023,
+      "created_at": "2026-12-25 17:40",
+      "first_seen": 1798217000,
+      "title_orig": "缶バッジ「デジモンアドベンチャー」12/ポーターver. コンプリートセット(全8種)(描き下ろしイラスト)",
+      "title_ja": "缶バッジ「デジモンアドベンチャー」12/ポーターver. コンプリートセット(全8種)(描き下ろしイラスト)"
+    },
     {
       "id": "728a5e006ac10a7cf28485d5905919c5",
       "title": "[공식 상품] 토호 대괴수 시리즈 오메가몬:“G” 융합 모드",
@@ -143,6 +175,20 @@
       "title_ja": "東宝大怪獣シリーズ オメガモン:“G”融合モード"
     },
     {
+      "id": "48a5d59c97fb438cea0a5a553a45395d",
+      "title": "[네이버] 디지몬 어떤가요? : 디지몬 스토리 사이버 슬루스 해커스 메모리",
+      "snippet": "디지몬 어떤가요? : 디지몬 스토리 사이버 슬루스 해커스 메모리 네이버 게임",
+      "source": "네이버 게임",
+      "source_badge": "네이버",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZDRoY29FVTUxd1B6X2VSdTFxTmJGRkVUUzFlS3c3Y2g4LXJfYTNsOUNrVkJxWXRROVlTMmplSzRkcFlLT0J3S1VnT2V6YjNUWFBxMVkyU1I4R2NTdGV3ck5PbHVaUzFjdXdBQ0t1TE8xN05Za3FSb0Y0cGFVc2h3bThnbVczMVF0UFNZT3hrNUtwVEVOdmc?oc=5",
+      "image": null,
+      "timestamp": 1798177991,
+      "created_at": "2026-12-25 14:53",
+      "first_seen": 1798217000
+    },
+    {
       "id": "db69e02f1bbcd41b57e5514dccc3ef92",
       "title": "[해외뉴스] 고질라 x 디지몬 토호 대괴수 시리즈 오메가몬: \"G\" 융합 모드 피규어 예약 접수 개시",
       "snippet": "Godzilla x Digimon Toho Kaiju Omegamon: \"G\" Fusion Mode Figure Opens for Preorder 玩具人 TOY PEOPLE",
@@ -156,6 +202,22 @@
       "created_at": "2026-12-25 13:27",
       "first_seen": 1798180200,
       "title_orig": "Godzilla x Digimon Toho Kaiju Omegamon: \"G\" Fusion Mode Figure Opens for Preorder"
+    },
+    {
+      "id": "0641c5a7a957a6131eafde3f12d60d67",
+      "title": "[일본뉴스] 요시나마 씨(게임 실황자) × 이노우에 타쿠마 씨(코어 유저) × 프로듀서 하라 씨에게 『디지몬 스토리 타임 스트레인저』에 대해 들어보았다【전편】",
+      "snippet": "よしなま氏（ゲーム実況者）× 井たくま氏（ガチ勢）×プロデューサー・原氏に、『デジモンストーリー タイムストレンジャー』を語ってもらった【前編】 Howl.link",
+      "source": "Howl.link",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBSR3cyWFZlTVBYb1dKSS1uZkRMLTZDYW9RaHRHSkVjcEVOMDZhcHFmdDJTeVM1dUZRSmNB?oc=5",
+      "image": null,
+      "timestamp": 1798167931,
+      "created_at": "2026-12-25 12:05",
+      "first_seen": 1798217000,
+      "title_orig": "よしなま氏（ゲーム実況者）× 井たくま氏（ガチ勢）×プロデューサー・原氏に、『デジモンストーリー タイムストレンジャー』を語ってもらった【前編】",
+      "title_ja": "よしなま氏（ゲーム実況者）× 井たくま氏（ガチ勢）×プロデューサー・原氏に、『デジモンストーリー タイムストレンジャー』を語ってもらった【前編】"
     },
     {
       "id": "cafadc42532e19bbc0ab4a849a05d5d9",
@@ -238,6 +300,23 @@
       "created_at": "2026-12-25 07:00",
       "first_seen": 1798180200,
       "title_orig": "My Split Feelings on Digimon World Dawn and Dusk [2007] | Retrospective (Nintendo DS)"
+    },
+    {
+      "id": "b052c055572d3c1f8d9f656033f1d463",
+      "title": "[일본뉴스] 이미지·사진 | WILD BLUE, 디지몬 신규 ED곡 기쁨… “메케베라”한 2026년에 「유대는 한층 더 강해졌다」【인터뷰】 2번째 사진",
+      "snippet": "画像・写真 | WILD BLUE、デジモン新ED曲に喜び “メケベラ”な2026年に「絆は一層強くなった」【インタビュー】 2枚目 オリコンニュース",
+      "source": "オリコンニュース",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fU1dGOHVGeENROEI2Y1o1X2pOcm1tYjMwdEhkTzdVYnVSeHRFVXpuUEs3UUxwcHBsZXZZUThMNTJKRkZSTnUzVmpJczQzRFlXdFJPa29obW9rZw?oc=5",
+      "image": null,
+      "timestamp": 1798146346,
+      "created_at": "2026-12-25 06:05",
+      "first_seen": 1798217000,
+      "title_orig": "画像・写真 | WILD BLUE、デジモン新ED曲に喜び “メケベラ”な2026年に「絆は一層強くなった」【インタビュー】 2枚目",
+      "title_ja": "画像・写真 | WILD BLUE、デジモン新ED曲に喜び “メケベラ”な2026年に「絆は一層強くなった」【インタビュー】 2枚目",
+      "group": "d3a089479ff0d61f2bbdc378fd07105d"
     },
     {
       "id": "2a988f6f65c176a1a826052147d90449",
@@ -340,8 +419,8 @@
     },
     {
       "id": "82b5b45b24d5cb69f149b982f0f2642a",
-      "title": "[해외뉴스] Steady Hands x \"디지몬 어드벤처\", 야가미 타이치(신태일)의 상징적인 상의를 포함한 13종 어패럴 콜라보 출시",
-      "snippet": "Steady Hands x \"Digimon Adventure\" Drops 13-Piece Apparel Collab, Including Tai's Iconic Top 玩具人 TOY PEOPLE",
+      "title": "[해외뉴스] 스테디 핸즈 × 디지몬 어드벤처, 야가미 타이치의 상징적인 셔츠를 포함한 13종의 콜라보 상의 선보여!",
+      "snippet": "Steady Hands × Digimon Adventure Introduces 13 Collab Tops, Including Tai’s Iconic Shirt! 玩具人 TOY PEOPLE",
       "source": "玩具人 TOY PEOPLE",
       "source_badge": "해외뉴스",
       "category": "figure",
@@ -351,7 +430,7 @@
       "timestamp": 1798110021,
       "created_at": "2026-12-24 20:00",
       "first_seen": 1798130418,
-      "title_orig": "Steady Hands x \"Digimon Adventure\" Drops 13-Piece Apparel Collab, Including Tai's Iconic Top"
+      "title_orig": "Steady Hands × Digimon Adventure Introduces 13 Collab Tops, Including Tai’s Iconic Shirt!"
     },
     {
       "id": "94b2b7afdef00b3399d40c7797a92090",
@@ -2742,20 +2821,6 @@
       "group": "5236a8977c36085c5353825bd29e9228"
     },
     {
-      "id": "305210da999432b881680ac9fa1a2990",
-      "title": "[해외뉴스] 신작 디지몬 애니메이션, 2027년 공개 시기 확정 – 퍼스트 룩 트레일러 공개",
-      "snippet": "New Digimon Anime Confirms 2027 Release Date – Watch First Look Trailer ComicBook.com",
-      "source": "ComicBook.com",
-      "source_badge": "해외뉴스",
-      "category": "game",
-      "category_name": "신작/공식속보",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN0tjRUJhMmtQRjQzcmFIZnlpQVZ2eGZaQ280RDNYZWNNMjBXS3JlLVJFU00wZDBXMkhzUU02S0gyNzM0VEtRUXN5RmJsSzM1ckZsWlhlLVNGWWdxcF9UNTRwSGhhc3M5R0tTRlUxaFd1bU1Ua0p3eWFwZEU0SEdrTnBHNklWX0tJZ2VDbUZFVVlhcnhTdm9xR3pUWEJlTTdDSU1fcDNB?oc=5",
-      "image": null,
-      "timestamp": 1797350526,
-      "created_at": "2026-12-16 01:02",
-      "title_orig": "New Digimon Anime Confirms 2027 Release Date – Watch First Look Trailer"
-    },
-    {
       "id": "2874f6e31906c33716860a80f324f019",
       "title": "[위키몬 신규] 무초몬 (크레스트 아줄)",
       "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (Muchomon (Crest Azul))입니다.",
@@ -2953,20 +3018,6 @@
       "created_at": "2026-12-15 21:33",
       "title_orig": "「【画像】デジモン30周年を記念した完全新作、TVアニメ『デジモンアオノアカシ』放送決定！キャストに川島零士、井上麻里奈、若山詩音、早見沙織！」の画像1/11 | SPICE - エンタメ特化型情報メディア スパイス",
       "title_ja": "「【画像】デジモン30周年を記念した完全新作、TVアニメ『デジモンアオノアカシ』放送決定！キャストに川島零士、井上麻里奈、若山詩音、早見沙織！」の画像1/11 | SPICE - エンタメ特化型情報メディア スパイス"
-    },
-    {
-      "id": "3951277e34168a4085db0565b7cd29e9",
-      "title": "[애니뉴스] 신작 디지몬 TV 애니메이션 영상에서 캐스트, 스태프, 『디지몬 크레스트 아줄』 타이틀 공개, 4월 4일 첫 방송",
-      "snippet": "New Digimon TV Anime's Video Unveils Cast, Staff, Digimon Crest Azul Title, April 4 Debut Anime News Network",
-      "source": "Anime News Network",
-      "source_badge": "애니뉴스",
-      "category": "game",
-      "category_name": "신작/공식속보",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeGtBbzBEN19LeTRnUW1BU3NMNVJsZmFUekNBd2NMQXBZZGE0YVdCUkt3bmtHSV9jbER6MnV0ZzcyUGFjcTlEdzJwcmY2MTNtRGpxQmIxTVdLRDBpMlFObzBmd1g0c0dSOWpWdkN4SFl0RTdYaTlFNXlUbGZBSm1IVlJwX29yZGZGQzREblVLZkpMR0JWYjhEVHFNRkp5M1lpYzZ1d2JjNHhkeEtUaXY3R25uYXJVWTVLcWJHMDRyNEd3ZG5XMGR1SDM0cmgzM1VnUWFjU3N0U0Y?oc=5",
-      "image": null,
-      "timestamp": 1797337167,
-      "created_at": "2026-12-15 21:19",
-      "title_orig": "New Digimon TV Anime's Video Unveils Cast, Staff, Digimon Crest Azul Title, April 4 Debut"
     },
     {
       "id": "fec21b8e1dbb9f6c9ee3e826cc5648ec",
@@ -3296,6 +3347,34 @@
       "title_orig": "【写真・画像 3/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
       "title_ja": "【写真・画像 3/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
       "group": "dc6be4927355a969e72176856bb00318"
+    },
+    {
+      "id": "305210da999432b881680ac9fa1a2990",
+      "title": "[해외뉴스] 신작 디지몬 애니메이션, 2027년 공개 시기 확정 – 퍼스트 룩 트레일러 공개",
+      "snippet": "New Digimon Anime Confirms 2027 Release Date – Watch First Look Trailer ComicBook.com",
+      "source": "ComicBook.com",
+      "source_badge": "해외뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN0tjRUJhMmtQRjQzcmFIZnlpQVZ2eGZaQ280RDNYZWNNMjBXS3JlLVJFU00wZDBXMkhzUU02S0gyNzM0VEtRUXN5RmJsSzM1ckZsWlhlLVNGWWdxcF9UNTRwSGhhc3M5R0tTRlUxaFd1bU1Ua0p3eWFwZEU0SEdrTnBHNklWX0tJZ2VDbUZFVVlhcnhTdm9xR3pUWEJlTTdDSU1fcDNB?oc=5",
+      "image": null,
+      "timestamp": 1797321600,
+      "created_at": "2026-12-15 17:00",
+      "title_orig": "New Digimon Anime Confirms 2027 Release Date – Watch First Look Trailer"
+    },
+    {
+      "id": "3951277e34168a4085db0565b7cd29e9",
+      "title": "[애니뉴스] 신작 디지몬 TV 애니메이션 영상에서 캐스트, 스태프, 『디지몬 크레스트 아줄』 타이틀 공개, 4월 4일 첫 방송",
+      "snippet": "New Digimon TV Anime's Video Unveils Cast, Staff, Digimon Crest Azul Title, April 4 Debut Anime News Network",
+      "source": "Anime News Network",
+      "source_badge": "애니뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeGtBbzBEN19LeTRnUW1BU3NMNVJsZmFUekNBd2NMQXBZZGE0YVdCUkt3bmtHSV9jbER6MnV0ZzcyUGFjcTlEdzJwcmY2MTNtRGpxQmIxTVdLRDBpMlFObzBmd1g0c0dSOWpWdkN4SFl0RTdYaTlFNXlUbGZBSm1IVlJwX29yZGZGQzREblVLZkpMR0JWYjhEVHFNRkp5M1lpYzZ1d2JjNHhkeEtUaXY3R25uYXJVWTVLcWJHMDRyNEd3ZG5XMGR1SDM0cmgzM1VnUWFjU3N0U0Y?oc=5",
+      "image": null,
+      "timestamp": 1797321600,
+      "created_at": "2026-12-15 17:00",
+      "title_orig": "New Digimon TV Anime's Video Unveils Cast, Staff, Digimon Crest Azul Title, April 4 Debut"
     },
     {
       "id": "568713d1359f1fee29e112490d853e42",
@@ -17735,133 +17814,6 @@
       "created_at": "2026-09-27 09:59",
       "title_orig": "メタルグレイモン | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク",
       "title_ja": "メタルグレイモン | CHARACTER | DIGIMON BEATBREAK - デジモンビートブレイク"
-    },
-    {
-      "id": "0bcb274d1b4f3c78ac287a3013465533",
-      "title": "[공식] 「DIGIMON BEATBREAK」 Blu-ray 기획 진행 중!",
-      "snippet": "디지몬 공식 사이트 ニュース",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://digimon.net/topic/detail.php?id=2087",
-      "image": null,
-      "timestamp": 1790434800,
-      "created_at": "2026-09-27 00:00",
-      "title_orig": "「DIGIMON BEATBREAK」Blu-ray企画進行中！",
-      "title_ja": "「DIGIMON BEATBREAK」Blu-ray企画進行中！"
-    },
-    {
-      "id": "e14013ea31abdc5fc10e53a3930a42bc",
-      "title": "[공식] 디지털 몬스터 COLOR DIGIMON BEATBREAK EDITION 예약 시작",
-      "snippet": "디지몬 공식 사이트 ニュース",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://digimon.net/topic/detail.php?id=2088",
-      "image": null,
-      "timestamp": 1790434800,
-      "created_at": "2026-09-27 00:00",
-      "title_orig": "デジタルモンスターCOLOR DIGIMON BEATBREAK EDITION 予約開始",
-      "title_ja": "デジタルモンスターCOLOR DIGIMON BEATBREAK EDITION 予約開始"
-    },
-    {
-      "id": "a69e658325d7d834fb217df0ac4fa428",
-      "title": "[공식] 디지몬 케이스 이레몬 COLOR 예약 시작",
-      "snippet": "디지몬 공식 사이트 ニュース",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://digimon.net/topic/detail.php?id=2089",
-      "image": null,
-      "timestamp": 1790434800,
-      "created_at": "2026-09-27 00:00",
-      "title_orig": "デジモンケース イレモンCOLOR 予約開始",
-      "title_ja": "デジモンケース イレモンCOLOR 予約開始"
-    },
-    {
-      "id": "dd53e4679fbd12f1fae3eee952399431",
-      "title": "[공식] 디지몬 도감에 새로 보르브몬을 추가! 거기에 아트라타스몬, 알바타스몬의 디지몬 도금을 갱신!",
-      "snippet": "디지몬 공식 사이트 ニュース",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "game",
-      "category_name": "일반/뉴스",
-      "link": "https://digimon.net/topic/detail.php?id=2086",
-      "image": null,
-      "timestamp": 1790434800,
-      "created_at": "2026-09-27 00:00",
-      "title_orig": "デジモン図鑑に、新たにヴォルブモンを追加！さらにアトラタスモン、アルバタスモンのデジモン図鑑を更新！",
-      "title_ja": "デジモン図鑑に、新たにヴォルブモンを追加！さらにアトラタスモン、アルバタスモンのデジモン図鑑を更新！"
-    },
-    {
-      "id": "cdf59154a95f0926f436c5c62fb01949",
-      "title": "[루리웹] [디지몬 시리즈] 우리들이 선택한 베스트 어드벤처 메인 PV",
-      "snippet": "루리웹 애니정보 디지몬 최신 소식입니다.",
-      "source": "루리웹 애니정보",
-      "source_badge": "루리웹",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://bbs.ruliweb.com/family/211/board/300015/read/2436073",
-      "image": null,
-      "timestamp": 1790434800,
-      "created_at": "2026-09-27 00:00"
-    },
-    {
-      "id": "635c7be91c8f75e353dda40fa6f7e25e",
-      "title": "[하비뉴스] 하비 샵] | 디지몬 어드벤처 페어 아크릴 스탠드 이시다 야마토(매튜) & 가브몬(예약 판매)",
-      "snippet": "Hobby Shop] | Digimon Adventure Pair Acrylic Stand Yamato Ishida & Gabumon(Pre-order) AmiAmi",
-      "source": "AmiAmi",
-      "source_badge": "하비뉴스",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1Yzc0RFNUR2pXdUF5WnFCNFVuR0tsNkJyU2xqbWtTWmJWZ01xak5EelNXeDE3X0N6aW1uZnp6bThUZW15SEVkdGszRWRWTkVBRDRhV0VoajBmTHh5SXo5djZlOTJrZw?oc=5",
-      "image": null,
-      "timestamp": 1790427275,
-      "created_at": "2026-09-26 21:54",
-      "title_orig": "Hobby Shop] | Digimon Adventure Pair Acrylic Stand Yamato Ishida & Gabumon(Pre-order)"
-    },
-    {
-      "id": "2f1072e4a7a49d0c3fc6b49dfc2ae26f",
-      "title": "[인스타] 디지몬 비트브레이크 최종화 D-1 특별 일러스트 공개 #디지몬 #デジモン #digimon",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51WjNsRjRaS1o3TC00ZzdFQXRTSjJGQ1kxQ0ZpaG9YZG55Z1FEOVlYNmlGRVR3ekR0NHRqWUNrTHIxZFF5T1VSLUVvZ2NzM2tRT2c?oc=5",
-      "image": null,
-      "timestamp": 1790416633,
-      "created_at": "2026-09-26 18:57"
-    },
-    {
-      "id": "335a3b8574ac00044b34069b6f05f10d",
-      "title": "[인스타] 다마고치부터 디지몬까지 세대를 넘는 캐릭터들이 한자리에 모인다고요? 🎪 반다이남코코리아(@bandainamcokorea)와 SMG홀딩스(@smgstore_kr)가 함께하는 ’다 모여 FESTA!‘가 AK PLAZA 홍대에서 열립니다. 디지몬 어드벤처, 다마고치, 프리큐어, 아이엠스타!까",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MbG1jMGJQVWRYYmc2RWdLZWg2OVgtZ3pXdVVLazZmb3QwdDFkVWQyREp1eXZmTGxRN0c5d2Fjd3FFaW1oSmpzbFN6a3BZbzEwMk9nYUZR?oc=5",
-      "image": null,
-      "timestamp": 1790406000,
-      "created_at": "2026-09-26 16:00"
-    },
-    {
-      "id": "91e20681cb80d31176ab2ccdab0f0c81",
-      "title": "[인스타] 데블몬 #digimon #devimon",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "sns",
-      "category_name": "SNS/해외",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Ickc3eGVJOWozQjkteWRiUk5fU1Y1em5jMUhmd0VHcXN4c3Z2SjJDVFFaWVExSGxHcE53MmJTQ0F2ZkNBTk9EXzI0UEdsdFpuQWc?oc=5",
-      "image": null,
-      "timestamp": 1790406000,
-      "created_at": "2026-09-26 16:00",
-      "title_orig": "Devimon #digimon #devimon"
     },
     {
       "id": "93cfb36216af4fc9dd9fc863dc0b10d3",
