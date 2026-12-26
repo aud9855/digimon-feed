@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-26 15:16:35",
-  "total_count": 1220,
+  "last_updated": "2026-12-26 22:29:00",
+  "total_count": 1212,
   "retention_days": 90,
   "sources": [
     {
@@ -8,119 +8,119 @@
       "count": 60,
       "errors": 0,
       "seconds": 1.5,
-      "last_ok": 1798265694
+      "last_ok": 1798291640
     },
     {
       "name": "Google News (EN)",
       "count": 29,
       "errors": 0,
       "seconds": 1.4,
-      "last_ok": 1798265694
+      "last_ok": 1798291640
     },
     {
       "name": "Google News (JA)",
       "count": 35,
       "errors": 0,
-      "seconds": 1.3,
-      "last_ok": 1798265694
+      "seconds": 1.5,
+      "last_ok": 1798291640
     },
     {
       "name": "루리웹 모형정보",
       "count": 0,
       "errors": 1,
       "seconds": 32.1,
-      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/242/board/300017) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7ff6599ae450>, 'Conne"
+      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/242/board/300017) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7f178b953950>, 'Conne"
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 1.0,
-      "last_ok": 1798265694
+      "seconds": 0.9,
+      "last_ok": 1798291640
     },
     {
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 3.8,
-      "last_ok": 1798265694
+      "seconds": 0.4,
+      "last_ok": 1798291640
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
       "seconds": 0.5,
-      "last_ok": 1798265695
+      "last_ok": 1798291641
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.5,
-      "last_ok": 1798265696
+      "seconds": 0.4,
+      "last_ok": 1798291641
     },
     {
       "name": "Instagram",
-      "count": 64,
+      "count": 65,
       "errors": 0,
-      "seconds": 2.7,
-      "last_ok": 1798265696
+      "seconds": 3.0,
+      "last_ok": 1798291641
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9,
-      "last_ok": 1798265696
+      "seconds": 0.8,
+      "last_ok": 1798291642
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
       "seconds": 0.9,
-      "last_ok": 1798265696
+      "last_ok": 1798291642
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.5,
-      "last_ok": 1798265696
+      "seconds": 1.1,
+      "last_ok": 1798291642
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 38,
       "errors": 0,
-      "seconds": 2.4,
-      "last_ok": 1798265697
+      "seconds": 1.8,
+      "last_ok": 1798291642
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 23,
       "errors": 0,
-      "seconds": 1.3,
-      "last_ok": 1798265697
+      "seconds": 1.1,
+      "last_ok": 1798291642
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
       "seconds": 1.2,
-      "last_ok": 1798265698
+      "last_ok": 1798291643
     },
     {
       "name": "루리웹 게임·애니",
       "count": 0,
       "errors": 3,
-      "seconds": 96.3,
-      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7ff6599915d0>, 'Conne"
+      "seconds": 96.2,
+      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7f178b928e10>, 'Conne"
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.8,
-      "last_ok": 1798265698
+      "seconds": 0.4,
+      "last_ok": 1798291643
     }
   ],
   "feeds": [
@@ -17664,129 +17664,6 @@
       "image": null,
       "timestamp": 1790564723,
       "created_at": "2026-09-28 12:05"
-    },
-    {
-      "id": "f7c6eabe7f855295130e6900a10c62c2",
-      "title": "[일본뉴스] TV 애니메이션 『DIGIMON BEATBREAK』 최종회 방송 기념! 극 중에서 활약한 디지몬을 수록한 「디지털 몬스터 COLOR」가 등장!",
-      "snippet": "TVアニメ『DIGIMON BEATBREAK』最終回放送記念！ 劇中で活躍したデジモンを収録した 「デジタルモンスターCOLOR」が登場！ アットプレス",
-      "source": "アットプレス",
-      "source_badge": "일본뉴스",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5hWDFjMFFGeTJwTkZBcVJMdWFDTEl3czU2MEZ2dkRnbzljdC00TUlhVU83MlZlZTZqQXp6RWI4SVdKY243YWJ0LTNnUWhMQQ?oc=5",
-      "image": null,
-      "timestamp": 1790492400,
-      "created_at": "2026-09-27 16:00",
-      "title_orig": "TVアニメ『DIGIMON BEATBREAK』最終回放送記念！ 劇中で活躍したデジモンを収録した 「デジタルモンスターCOLOR」が登場！",
-      "title_ja": "TVアニメ『DIGIMON BEATBREAK』最終回放送記念！ 劇中で活躍したデジモンを収録した 「デジタルモンスターCOLOR」が登場！",
-      "group": "6dec38d595d960eea2af3ed0489d25cb"
-    },
-    {
-      "id": "08d18b7ef72948e01f144d9847e7d0db",
-      "title": "[일본뉴스] 『DIGIMON BEATBREAK』 최종회를 기념한 「디지털 몬스터 COLOR」가 등장! 애니메이션 신규 디지몬을 포함한 약 30마리를 육성 가능, 배틀 시에는 「e-펄스」를 연타로 끌어올려 공격력이 변화!",
-      "snippet": "『DIGIMON BEATBREAK』最終回を記念した「デジタルモンスターCOLOR」が登場！アニメ新デジモンを含む約30体が育成可能、バトル時には「e-パルス」を連打で高めることで攻撃力が変化！ 電撃ホビーウェブ",
-      "source": "電撃ホビーウェブ",
-      "source_badge": "일본뉴스",
-      "category": "game",
-      "category_name": "신작/공식속보",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOczRVLVZCZUM0NFpJOUFXTXRlUG5OcmNaWVFmaHBpUURoOUhmcTAwNGYtTWgwV3Z6RERQTHAtbXdhUmtMZDhGWXV3ZElweDhr?oc=5",
-      "image": null,
-      "timestamp": 1790492400,
-      "created_at": "2026-09-27 16:00",
-      "title_orig": "『DIGIMON BEATBREAK』最終回を記念した「デジタルモンスターCOLOR」が登場！アニメ新デジモンを含む約30体が育成可能、バトル時には「e-パルス」を連打で高めることで攻撃力が変化！",
-      "title_ja": "『DIGIMON BEATBREAK』最終回を記念した「デジタルモンスターCOLOR」が登場！アニメ新デジモンを含む約30体が育成可能、バトル時には「e-パルス」を連打で高めることで攻撃力が変化！"
-    },
-    {
-      "id": "6dec38d595d960eea2af3ed0489d25cb",
-      "title": "[일본뉴스] DIGIMON BEATBREAK: 최종회 방송 기념 「디지털 몬스터 COLOR」 등장",
-      "snippet": "DIGIMON BEATBREAK：最終回放送記念 「デジタルモンスターCOLOR」登場 Mantan Web",
-      "source": "Mantan Web",
-      "source_badge": "일본뉴스",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01Rm5rMjMwMmFhanlQWTNKM1NDanFNdC1DbEhyWUgxZUF0Si1XOTBPRmRhT1FuTmMtV1UxMWo2MkJzbDVfU2JRLXZwVlVIWjNhQWVKNmFURVJlMS0yVktwUkJTZnZKdDVoNTVr?oc=5",
-      "image": null,
-      "timestamp": 1790492400,
-      "created_at": "2026-09-27 16:00",
-      "title_orig": "DIGIMON BEATBREAK：最終回放送記念 「デジタルモンスターCOLOR」登場",
-      "title_ja": "DIGIMON BEATBREAK：最終回放送記念 「デジタルモンスターCOLOR」登場",
-      "group": "6dec38d595d960eea2af3ed0489d25cb"
-    },
-    {
-      "id": "fb187c815212754e14b43114792d2126",
-      "title": "[일본뉴스] DIGIMON BEATBREAK＞최종회 방송 기념 「디지털 몬스터 COLOR」 등장 (MANTANWEB)",
-      "snippet": "DIGIMON BEATBREAK＞最終回放送記念 「デジタルモンスターCOLOR」登場（MANTANWEB） Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "source_badge": "일본뉴스",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PenNJWF9JeHRRMmhLNDA2aHJIT3c5R1RyU2ZncXBtanpEeVIzZ0VidkgxMkdYZXVCdm1rZVhLTUxQekgzWGlEVHpXM2Y1YzF3elQ3dXM5MXZhd2hsYVc1VXhGQ3YxUkRlVnRxbWY3R3pmak1QY0dIU2t5blRUZ2c?oc=5",
-      "image": null,
-      "timestamp": 1790492400,
-      "created_at": "2026-09-27 16:00",
-      "title_orig": "DIGIMON BEATBREAK＞最終回放送記念 「デジタルモンスターCOLOR」登場（MANTANWEB）",
-      "title_ja": "DIGIMON BEATBREAK＞最終回放送記念 「デジタルモンスターCOLOR」登場（MANTANWEB）",
-      "group": "6dec38d595d960eea2af3ed0489d25cb"
-    },
-    {
-      "id": "0f4e213d05decb2e7c780262fe4b76c3",
-      "title": "[일본뉴스] 【애니메이션 디지몬】 팬 투표 상위 에피소드의 리마스터 방송, 10월 4일 9시부터 스타트. 처음은 『디지몬 어드벤처』 1화부터(투표 9위)",
-      "snippet": "【アニメデジモン】ファン投票上位エピソードのリマスター放送、10月4日9時からスタート。最初は『デジモンアドベンチャー』1話から（投票9位） ファミ通",
-      "source": "ファミ通",
-      "source_badge": "일본뉴스",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WekwyWnJMMkNSdWFwQ29QbGRwNnVsOG9LcmtFOVllQjA0NnE5c0d3ZFNGQ29RNDBzWEZuQmdpOU9vSHFNazU4R1RROHVPd0RCOVZqczhNUQ?oc=5",
-      "image": null,
-      "timestamp": 1790492400,
-      "created_at": "2026-09-27 16:00",
-      "title_orig": "【アニメデジモン】ファン投票上位エピソードのリマスター放送、10月4日9時からスタート。最初は『デジモンアドベンチャー』1話から（投票9位）",
-      "title_ja": "【アニメデジモン】ファン投票上位エピソードのリマスター放送、10月4日9時からスタート。最初は『デジモンアドベンチャー』1話から（投票9位）"
-    },
-    {
-      "id": "b5cba3e880ec13360ff574189a800e11",
-      "title": "[일본뉴스] TV 애니메이션 『DIGIMON BEATBREAK』 최종회 방송 기념! 극 중에서 활약한 디지몬을 수록한 「디지털 몬스터 COLOR」가 등장!",
-      "snippet": "TVアニメ『DIGIMON BEATBREAK』最終回放送記念！ 劇中で活躍したデジモンを収録した 「デジタルモンスターCOLOR」が登場！ Newscast.jp",
-      "source": "Newscast.jp",
-      "source_badge": "일본뉴스",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pMUtkNmVsQ3B6RGdwTm9FdzNOcHlRbXotMWZ3UnFvdWppRjhXZG1ZTlAxMFFDYlFtTUdTR1ZITVRUZ0U5YmJJTWE4bW1UemM?oc=5",
-      "image": null,
-      "timestamp": 1790492400,
-      "created_at": "2026-09-27 16:00",
-      "title_orig": "TVアニメ『DIGIMON BEATBREAK』最終回放送記念！ 劇中で活躍したデジモンを収録した 「デジタルモンスターCOLOR」が登場！",
-      "title_ja": "TVアニメ『DIGIMON BEATBREAK』最終回放送記念！ 劇中で活躍したデジモンを収録した 「デジタルモンスターCOLOR」が登場！",
-      "group": "6dec38d595d960eea2af3ed0489d25cb"
-    },
-    {
-      "id": "2fb964958ea7503557ef255a93066145",
-      "title": "[인스타] 🎉 10월 테이머 배틀 공지! 전국 공인 카드샵에서 매달 열리는 「테이머 배틀」! 나만의 덱으로 우승을 노려보세요 🃏 🎁 참가상 : 테이머 배틀팩 2026 Vol.2 1팩 🏆 우승상 · 추첨상 : 테이머 배틀팩 2026 Vol.2 WINNER 1팩 💰 참가비 : 카드샵 내 디지몬 상품 3,000원 구매 📅",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "card",
-      "category_name": "카드게임(TCG)",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PbW9ObDJpYlYtSnNJVkNjUDlxSlp3VFNXUzZhdnZHd3BfNjNXeG0xSGUwbkhqb2NTckFudlRlb1NQQjhaR0RQTTJEdnJOTG9NN3c?oc=5",
-      "image": null,
-      "timestamp": 1790492400,
-      "created_at": "2026-09-27 16:00"
-    },
-    {
-      "id": "c1922c94917daad419180687cf4b109e",
-      "title": "[일본뉴스] TV 애니메이션 『DIGIMON BEATBREAK』 최종회 방송 기념! 극중에서 활약한 디지몬을 수록한 「디지털 몬스터 COLOR」가 등장!",
-      "snippet": "TVアニメ『DIGIMON BEATBREAK』最終回放送記念！劇中で活躍したデジモンを収録した「デジタルモンスターCOLOR」が登場！ anemo（アネモ）",
-      "source": "anemo（アネモ）",
-      "source_badge": "일본뉴스",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSUnVubG1GUTdUeDJ4WkFRM2NxbV9uMjF6Ulp5cjFvN29oRlRxLW1XQVZmN1hIandTQWdtZUVZekpOeTNxQm9kVmlTU296VEZ0RlZpT3JXQW04bEZONU94RWFQdw?oc=5",
-      "image": null,
-      "timestamp": 1790492400,
-      "created_at": "2026-09-27 16:00",
-      "title_orig": "TVアニメ『DIGIMON BEATBREAK』最終回放送記念！劇中で活躍したデジモンを収録した「デジタルモンスターCOLOR」が登場！",
-      "title_ja": "TVアニメ『DIGIMON BEATBREAK』最終回放送記念！劇中で活躍したデジモンを収録した「デジタルモンスターCOLOR」が登場！",
-      "group": "6dec38d595d960eea2af3ed0489d25cb"
     },
     {
       "id": "93cfb36216af4fc9dd9fc863dc0b10d3",
