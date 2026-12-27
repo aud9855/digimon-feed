@@ -1,129 +1,236 @@
 {
-  "last_updated": "2026-12-27 10:07:33",
-  "total_count": 1216,
+  "last_updated": "2026-12-27 19:37:53",
+  "total_count": 1220,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.3,
-      "last_ok": 1798332991
+      "seconds": 1.2,
+      "last_ok": 1798367470
     },
     {
       "name": "Google News (EN)",
-      "count": 29,
+      "count": 28,
       "errors": 0,
-      "seconds": 1.2,
-      "last_ok": 1798332991
+      "seconds": 2.2,
+      "last_ok": 1798367470
     },
     {
       "name": "Google News (JA)",
       "count": 35,
       "errors": 0,
-      "seconds": 1.4,
-      "last_ok": 1798332991
+      "seconds": 1.3,
+      "last_ok": 1798367470
     },
     {
       "name": "루리웹 모형정보",
       "count": 0,
       "errors": 1,
-      "seconds": 32.2,
-      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/242/board/300017) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7fe8fa8bbe90>, 'Conne"
+      "seconds": 32.0,
+      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/242/board/300017) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7f89a254c750>, 'Conne"
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 1.0,
-      "last_ok": 1798332991
+      "seconds": 0.9,
+      "last_ok": 1798367470
     },
     {
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 0.2,
-      "last_ok": 1798332991
+      "seconds": 0.1,
+      "last_ok": 1798367470
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.4,
-      "last_ok": 1798332991
+      "seconds": 0.5,
+      "last_ok": 1798367470
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
       "seconds": 0.4,
-      "last_ok": 1798332991
+      "last_ok": 1798367471
     },
     {
       "name": "Instagram",
-      "count": 64,
+      "count": 63,
       "errors": 0,
-      "seconds": 2.4,
-      "last_ok": 1798332992
+      "seconds": 2.9,
+      "last_ok": 1798367471
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 0.7,
-      "last_ok": 1798332992
+      "seconds": 1.5,
+      "last_ok": 1798367471
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.7,
-      "last_ok": 1798332992
+      "seconds": 1.3,
+      "last_ok": 1798367471
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.3,
-      "last_ok": 1798332992
+      "seconds": 0.8,
+      "last_ok": 1798367471
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 38,
       "errors": 0,
-      "seconds": 2.0,
-      "last_ok": 1798332992
+      "seconds": 1.4,
+      "last_ok": 1798367472
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 23,
       "errors": 0,
-      "seconds": 1.1,
-      "last_ok": 1798332992
+      "seconds": 4.6,
+      "last_ok": 1798367472
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.1,
-      "last_ok": 1798332993
+      "seconds": 1.7,
+      "last_ok": 1798367472
     },
     {
       "name": "루리웹 게임·애니",
       "count": 0,
       "errors": 3,
-      "seconds": 96.4,
-      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7fe8fa873bd0>, 'Conne"
+      "seconds": 96.1,
+      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7f89a256ef90>, 'Conne"
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.4,
-      "last_ok": 1798332994
+      "seconds": 0.5,
+      "last_ok": 1798367473
     }
   ],
   "feeds": [
+    {
+      "id": "793abec85f6c58d99ee06afa5be54532",
+      "title": "[위키몬 신규] 노던 파이러츠",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (Northern Pirates)입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/Northern_Pirates",
+      "image": null,
+      "timestamp": 1798367032,
+      "created_at": "2026-12-27 19:23",
+      "first_seen": 1798367569,
+      "title_orig": "Northern Pirates"
+    },
+    {
+      "id": "f4f21891745992f108f604c543f07a04",
+      "title": "[위키몬 신규] 서전 파이러츠",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (Southern Pirates)입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/Southern_Pirates",
+      "image": null,
+      "timestamp": 1798367003,
+      "created_at": "2026-12-27 19:23",
+      "first_seen": 1798367569,
+      "title_orig": "Southern Pirates"
+    },
+    {
+      "id": "76e031c41e531997727e78e710b96d69",
+      "title": "[위키몬 신규] 웨스턴 파이러츠",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (Western Pirates)입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/Western_Pirates",
+      "image": null,
+      "timestamp": 1798366973,
+      "created_at": "2026-12-27 19:22",
+      "first_seen": 1798367569,
+      "title_orig": "Western Pirates"
+    },
+    {
+      "id": "9e801a26ba2ade4eab1368547e1c8f91",
+      "title": "[위키몬 신규] 이스턴 파이러츠",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (Eastern Pirates)입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/Eastern_Pirates",
+      "image": null,
+      "timestamp": 1798366941,
+      "created_at": "2026-12-27 19:22",
+      "first_seen": 1798367569,
+      "title_orig": "Eastern Pirates"
+    },
+    {
+      "id": "0002e802320f8856efafb13330b235d1",
+      "title": "[해외뉴스] 반다이남코, 『디지몬 스토리: 타임 스트레인저』, 『테일즈 오브 어라이즈』, 『팩맨 월드 2 리팩』 등 최저가 갱신 닌텐도 스위치 2 및 스위치 2026년 홀리데이 세일 개최",
+      "snippet": "Bandai Namco hosting Nintendo Switch 2 and Switch holiday 2026 sale live with new low prices for Digimon Story: Time Str",
+      "source": "Nintendo Everything",
+      "source_badge": "해외뉴스",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOT2ZwcTh2OEFGS3lCRGc3TzBERGsycmNPLXJLZ3VVbXN1Y2doVy1xSmxpNTJHaG9hM3kxWl9LckZXVTFGdk1SYlpCcWNlRUc0M2w2Rk1iUVNwR1BHVWNPb3VxVC1PWTdvU1FhaHNieDBxN1p3ZVhYalR0ZXlNVmJyMS1qamt1bW83b2xUNUlFX2ZUSXlWdmlOMTFLd2RCUDhVZFNublhHSHFDZHVhbjRBa1MzeHlHbXkwMmlSRWFKWlVkZTZ0Rm85WlNyOVg0cjNoTVZpVGpfOHJtWmg0WjNCY0dvSXJtMG1CVWg0M1ZQMzBNeGcyQWtaLUJXM1JISGdVX1JGYWtWVk5WR1djV0JsTzhPenRuZjg3dkhOTF9HcDZmQzR3OFE?oc=5",
+      "image": null,
+      "timestamp": 1798347843,
+      "created_at": "2026-12-27 14:04",
+      "first_seen": 1798367569,
+      "title_orig": "Bandai Namco hosting Nintendo Switch 2 and Switch holiday 2026 sale live with new low prices for Digimon Story: Time Stranger, Tales of Arise, Pac-Man World 2 Re-Pac, more"
+    },
+    {
+      "id": "1feef1a5f03f14125a40ca089c51c6b4",
+      "title": "[일본뉴스] 에피소드 13 길몬 탄생! 내가 생각한 디지몬",
+      "snippet": "Episode.13 ギルモン誕生！僕の考えたデジモン TVer",
+      "source": "TVer",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXSGdyTzhrdGIwUVB1ZXBWNXdCdWFVYjctdFh5NE9WWFE3WXl5NmNmeVVUdHN1aVFZMDhEUDg5TDNSUGFLZG9zdVB0MA?oc=5",
+      "image": null,
+      "timestamp": 1798333783,
+      "created_at": "2026-12-27 10:09",
+      "first_seen": 1798367569,
+      "title_orig": "Episode.13 ギルモン誕生！僕の考えたデジモン",
+      "title_ja": "Episode.13 ギルモン誕生！僕の考えたデジモン"
+    },
+    {
+      "id": "7506bc3ca7f29d6b462e8d97ca9ab314",
+      "title": "[일본뉴스] 『디지몬』 Snow Man 사쿠마 다이스케의 초상화 그려, 와타나베 켄지의 그림에 본인 감탄! 황제드라몬 일행과 3샷",
+      "snippet": "『デジモン』Snow Man・佐久間大介の似顔絵描く 渡辺けんじの絵に本人驚き！インペリアルドラモンたちと3ショット 山陽新聞",
+      "source": "山陽新聞",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT3JZYU9ENC1ncEZBSXlvM2Vjd0xhYnVidnpscjlNbWtYSnlCOVU5T2xYODI5Q3ZjWjZ6d2J1djlvdTdVRkZjeUJ0dXNfQ3hJSVNscWQ1S2VEdFVsSi1OT3V6b1dLT1RUcHpyUE5aN1AtQTVFOGNOQTUwNkllNGRSNUZTYm1MaTg2U0E?oc=5",
+      "image": null,
+      "timestamp": 1798322570,
+      "created_at": "2026-12-27 07:02",
+      "first_seen": 1798367569,
+      "title_orig": "『デジモン』Snow Man・佐久間大介の似顔絵描く 渡辺けんじの絵に本人驚き！インペリアルドラモンたちと3ショット",
+      "title_ja": "『デジモン』Snow Man・佐久間大介の似顔絵描く 渡辺けんじの絵に本人驚き！インペリアルドラモンたちと3ショット"
+    },
     {
       "id": "2f421370ba31fbc549928b49e4f7956f",
       "title": "[해외뉴스] 디지몬 어드벤처: 아노드/캐소드 테이머 (1999)",
@@ -529,6 +636,22 @@
       "title_ja": "【デジモンUP】進化できるデジモンと進化ルートまとめ"
     },
     {
+      "id": "af47fb3b1f8210074a9f49cfdd854f5d",
+      "title": "[해외뉴스] 디지털 펫에서 선택받은 아이들까지: 새로운 디지몬 디바이스가 도착했다!",
+      "snippet": "From Digital Pets to DigiDestined: New Digimon Devices Have Arrived! Webull",
+      "source": "Webull",
+      "source_badge": "해외뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KLWQ3WkJFcldoRG9UVjZLaXlMMklmeHNCVk44V3NobzRxNGNpeWtsVXR5RTVSbjdHS3FWSmVqeEhTUlVtb0VxMjJ2dm9udndQOTRVSHFPUzc?oc=5",
+      "image": null,
+      "timestamp": 1798101534,
+      "created_at": "2026-12-24 17:38",
+      "first_seen": 1798367569,
+      "title_orig": "From Digital Pets to DigiDestined: New Digimon Devices Have Arrived!",
+      "group": "ba836af91e5f30dac40b7e01e9fe5ee0"
+    },
+    {
       "id": "427c9e8a00265b8556adce0ee8a40223",
       "title": "[해외뉴스] 고질라 x 디지몬 토호 대괴수 오메가몬: \"G\" 융합 모드 예약 접수 개시—백신종인가, 아니면 바이러스종인가?",
       "snippet": "Godzilla x Digimon Toho Kaiju Omegamon: \"G\" Fusion Mode Goes Up for Preorder—Is It Vaccine or Virus? 玩具人 TOY PEOPLE",
@@ -538,8 +661,8 @@
       "category_name": "피규어/굿즈",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MYS1WZVBLMXRreHpFNVpoMEVTd3gzeU9jbFJmbjNHSWxrVGVjX2EtQ0lmOGs1RUpqLVJ0eGJ4aTRWUHpnRW5JallJTHVGSWRY?oc=5",
       "image": null,
-      "timestamp": 1798091601,
-      "created_at": "2026-12-24 14:53",
+      "timestamp": 1798092537,
+      "created_at": "2026-12-24 15:08",
       "first_seen": 1798099386,
       "title_orig": "Godzilla x Digimon Toho Kaiju Omegamon: \"G\" Fusion Mode Goes Up for Preorder—Is It Vaccine or Virus?"
     },
@@ -558,6 +681,20 @@
       "first_seen": 1798099386,
       "title_orig": "ゴジラ×デジモン「東宝大怪獣シリーズ オメガモン：“G”融合モード」彩色見本公開！これはワクチン種？それともウイルス種!?",
       "title_ja": "ゴジラ×デジモン「東宝大怪獣シリーズ オメガモン：“G”融合モード」彩色見本公開！これはワクチン種？それともウイルス種!?"
+    },
+    {
+      "id": "50dba0babcf43d1cd61b6e9203e79f40",
+      "title": "[영상] 태빈이의 팝업나들이 🐹 | 짱구도 보고 디지몬도 보고ദ്ദി(˵ •̀ ᴗ - ˵ ) #이태빈 #Leetaevin",
+      "snippet": "YouTube 최신 디지몬 공식/인기 영상입니다.",
+      "source": "YouTube",
+      "source_badge": "유튜브",
+      "category": "sns",
+      "category_name": "SNS/영상",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNQ3pkdV9vVXRvWXJacy1wQjZ1bEZLaVd4c200S1Z3WXZBTHFKM1VHQU02NzFZTXBaUFNQQzdFbVFwX1hMNVdoMDJrLThQaUlGaWZXbTRR?oc=5",
+      "image": null,
+      "timestamp": 1798088410,
+      "created_at": "2026-12-24 14:00",
+      "first_seen": 1798367569
     },
     {
       "id": "667609dc86d67e6747c1efc98ff384a5",
@@ -1549,6 +1686,20 @@
       "title_orig": "Tactimon (Alysion)"
     },
     {
+      "id": "a5f7dfda8d32e9a0d57c674dd73dfa13",
+      "title": "[인스타] 💖 コンプできず💔 ドットフィギュア仕様お気に入りで 友達の分だけじゃなくて 自分用も回しちゃった🤣 디덕 친구거랑 내거까지 12번이나 돌렸는데도 피요몬이 안나옴🥲💔 도트피규어라닛 넘귀세요❤️‍🔥 여러분의 픽은 어떤 캐릭터인가요😚? #ガチャ#デジモン#ドットフィギュアチ",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "figure",
+      "category_name": "피규어/굿즈",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBocHBFaVpIMFlMWTB5MUdOcXdxTTRBOGtjNkRPVTdITDhGSkx2MjRiQTBFVUY2YTFkUEVlYlNvZVdkR1FEMWVOWllXMzRzVTlyMlE?oc=5",
+      "image": null,
+      "timestamp": 1797939607,
+      "created_at": "2026-12-22 20:40",
+      "first_seen": 1798367569
+    },
+    {
       "id": "7d8b571c7a72ea86e4930fcd315a2c28",
       "title": "[일본뉴스] 축 30주년 기념 세트!! 디지몬 다마고치＆다마고치 디지몬 | ITEM | 다마고치 공식 사이트",
       "snippet": "祝30周年記念セット!! DIGIMON TAMAGOTCHI＆TAMAGOTCHI DIGIMON | ITEM | たまごっち公式サイト たまごっち公式サイト",
@@ -1733,6 +1884,22 @@
       "image": null,
       "timestamp": 1797865200,
       "created_at": "2026-12-22 00:00"
+    },
+    {
+      "id": "15720f8171415dc993c38c099868368f",
+      "title": "[일본뉴스] 【디지몬 애니메이션 25주년 기념】 『디지몬 영화 2편 동시 리바이벌 상영』 전국 77개 극장에서 상영 결정 & 입장객 특전 발표! 8월 1일에는 \"성지\" 오다이바에서 선행 상영 이벤트도 개최 결정! | 주식회사 츠미키 보도자료",
+      "snippet": "【デジモンアニメ25周年記念】『デジモン映画2本立てリバイバル上映』全国77館で上映決定＆入場者特典を発表！8月1日には”聖地”お台場で先行上映イベントも開催決定！ | 株式会社つみきのプレスリリース PR TIMES",
+      "source": "PR TIMES",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hV1Y4RXFzX2lBOW0zVlQ4ZHR2a0RXaEtxT0MxaDFmWVJBQ3ZEVzRCQ084QzNtSXEzd1hLcmNsVGdqVjczQVR3WnBtSWFDRWtmZGtkZzR6Q1ZWVHo4MFNTS2N1c0k1dHNwZUxz?oc=5",
+      "image": null,
+      "timestamp": 1797858761,
+      "created_at": "2026-12-21 22:12",
+      "first_seen": 1798367569,
+      "title_orig": "【デジモンアニメ25周年記念】『デジモン映画2本立てリバイバル上映』全国77館で上映決定＆入場者特典を発表！8月1日には”聖地”お台場で先行上映イベントも開催決定！ | 株式会社つみきのプレスリリース",
+      "title_ja": "【デジモンアニメ25周年記念】『デジモン映画2本立てリバイバル上映』全国77館で上映決定＆入場者特典を発表！8月1日には”聖地”お台場で先行上映イベントも開催決定！ | 株式会社つみきのプレスリリース"
     },
     {
       "id": "99e562b98eae5b9502bea45d6d31b1bc",
@@ -3319,22 +3486,6 @@
       "group": "baf4bd50d9a9dae39530ad1c7de9d0d4"
     },
     {
-      "id": "75cc0f412669012c165e428d9dd4d9b6",
-      "title": "[일본뉴스] 【사진·이미지 9/11장】 디지몬 아오노아카시: 토에이 애니메이션 \"수수께끼의 신작\"은 '디지몬'이었다, 시리즈 첫 학원이 무대 내년 4월 4일부터 일요일 아침 방송",
-      "snippet": "【写真・画像 9/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送 MANTAN WEB",
-      "source": "MANTAN WEB",
-      "source_badge": "일본뉴스",
-      "category": "game",
-      "category_name": "신작/공식속보",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TOXVmSFpDNjk2YkhkR21Hemh6WmZMZ3BCR0RZZzlqcW5jekdzNElEVW15d2pkQWpHczMyMm1QVF9aMDlZeXpSWjB0SjlzVmE3ZF9RdGZOZXo5TGJpcE1WUlpaaE9QQS1VaEZlYXMycFBrME5XM3QwdXNzT3poUQ?oc=5",
-      "image": null,
-      "timestamp": 1797325200,
-      "created_at": "2026-12-15 18:00",
-      "title_orig": "【写真・画像 9/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
-      "title_ja": "【写真・画像 9/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
-      "group": "baf4bd50d9a9dae39530ad1c7de9d0d4"
-    },
-    {
       "id": "e3db3bdc578cde088d4be2828bd7e78a",
       "title": "[일본뉴스] 디지몬 최신작 「디지몬 아오노아카시」 내년 4월 방송, 무대는 시리즈 최초의 학원 (영상 있음 / 코멘트 있음)",
       "snippet": "デジモン最新作「デジモンアオノアカシ」来年4月放送、舞台はシリーズ初の学園（動画あり / コメントあり） ナタリー",
@@ -3379,6 +3530,22 @@
       "created_at": "2026-12-15 18:00",
       "title_orig": "【写真・画像 3/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
       "title_ja": "【写真・画像 3/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
+      "group": "baf4bd50d9a9dae39530ad1c7de9d0d4"
+    },
+    {
+      "id": "75cc0f412669012c165e428d9dd4d9b6",
+      "title": "[일본뉴스] 【사진·이미지 9/11장】 디지몬 아오노아카시: 토에이 애니메이션 \"수수께끼의 신작\"은 '디지몬'이었다, 시리즈 첫 학원이 무대 내년 4월 4일부터 일요일 아침 방송",
+      "snippet": "【写真・画像 9/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送 MANTAN WEB",
+      "source": "MANTAN WEB",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TOXVmSFpDNjk2YkhkR21Hemh6WmZMZ3BCR0RZZzlqcW5jekdzNElEVW15d2pkQWpHczMyMm1QVF9aMDlZeXpSWjB0SjlzVmE3ZF9RdGZOZXo5TGJpcE1WUlpaaE9QQS1VaEZlYXMycFBrME5XM3QwdXNzT3poUQ?oc=5",
+      "image": null,
+      "timestamp": 1797321600,
+      "created_at": "2026-12-15 17:00",
+      "title_orig": "【写真・画像 9/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
+      "title_ja": "【写真・画像 9/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
       "group": "baf4bd50d9a9dae39530ad1c7de9d0d4"
     },
     {
@@ -17630,103 +17797,6 @@
       "created_at": "2026-09-29 00:00",
       "title_orig": "デジモン29周年【デジモン＆ニク】テーマ企画 第3弾",
       "title_ja": "デジモン29周年【デジモン＆ニク】テーマ企画 第3弾"
-    },
-    {
-      "id": "39e19590541742a3ac1c3dd5a0a11729",
-      "title": "[인스타] 운명적 만남🫧 디지몬 너무 좋아해서 극장판 재개봉 보고 왔어요 극장판 작화 너무 좋고 아기 나리 태일 ㄱㅇㅇ,, #디지몬어드벤처 #운명적만남 #오일파스텔 #digimon #oilpastelart",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WWGVoUkM5RkhVYTRtSlM2OG92ckZuLXVMMG5STXB2VTk5OUM3c29fWlR1c3JFLXVGVzFyc1lfM3d0d2tNLWo2bElPRlRNNEJfMnc?oc=5",
-      "image": null,
-      "timestamp": 1790585317,
-      "created_at": "2026-09-28 17:48"
-    },
-    {
-      "id": "0817dd3be73308b255656fe6f9913e7c",
-      "title": "[해외뉴스] 컬러 디지몬 비트브레이크 에디션 버추얼 펫 3월 출시",
-      "snippet": "Color Digimon Beatbreak Edition Virtual Pets Arrive in March Siliconera",
-      "source": "Siliconera",
-      "source_badge": "해외뉴스",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSkp6YzVYRG1CemFCcENicFA4MXZfUG5kdkxIT3BTRkVVTlp0ZnpaNFZfSlktb3l4ZlFGVzJ6ZGl4TklRdWdaNE9vclVhZE5FdUhzRHVUcmxPeWVlTkJHQnBRTGdUbEdIVXlQNGgxa3ZPdDRZNVZ6WWhzN25kU2MwTmpFcFpxSlBXemxZbXd4RUtGZw?oc=5",
-      "image": null,
-      "timestamp": 1790578800,
-      "created_at": "2026-09-28 16:00",
-      "title_orig": "Color Digimon Beatbreak Edition Virtual Pets Arrive in March"
-    },
-    {
-      "id": "3afbb5152166937f0071508aede8d6ab",
-      "title": "[일본뉴스] 『디지몬 비트브레이크』 최종회 기념, 「디지털 몬스터 COLOR」 특별 사양 등장 - 전용 케이스도 동시 발매",
-      "snippet": "『デジモンビートブレイク』最終回記念、「デジタルモンスターCOLOR」特別仕様が登場 - 専用ケースも同時発売 マイナビニュース",
-      "source": "マイナビニュース",
-      "source_badge": "일본뉴스",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UdEVTNkl6b1cwM2hTN0k5UWlqdmRQVkJIR1dEZ2N4REdqTk1fRjF6dzlvN0ZnLXlFTUhwUXQ2T0V0elc1anVRWlItamdZeWZ6UWVNaWtjTDFhMVND?oc=5",
-      "image": null,
-      "timestamp": 1790578800,
-      "created_at": "2026-09-28 16:00",
-      "title_orig": "『デジモンビートブレイク』最終回記念、「デジタルモンスターCOLOR」特別仕様が登場 - 専用ケースも同時発売",
-      "title_ja": "『デジモンビートブレイク』最終回記念、「デジタルモンスターCOLOR」特別仕様が登場 - 専用ケースも同時発売"
-    },
-    {
-      "id": "34438a69238374a6d100df263c04c9b5",
-      "title": "[해외뉴스] 최고의 디지몬 궁극체 진화 10선, 순위",
-      "snippet": "10 Best Digimon Mega Evolutions, Ranked Comic Book Resources",
-      "source": "Comic Book Resources",
-      "source_badge": "해외뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyNVVIOXQxZE9HWWpzTVJSNjVXdzQyaGNneUlfeDBZcHpqQ3lMOFo4MnZrbHhOVDFtNDBoZmo1TlZ3MUJEb202MkdLRzAtNmsybloxQkNGZW53MFZ6TG1abGxKT3RhV00?oc=5",
-      "image": null,
-      "timestamp": 1790578800,
-      "created_at": "2026-09-28 16:00",
-      "title_orig": "10 Best Digimon Mega Evolutions, Ranked"
-    },
-    {
-      "id": "788843bbd85c8a06605a63247e99597f",
-      "title": "[인스타] 📢 메가하우스 피규어 예약 안내 『디지몬 어드벤처』 🥚 메가에그 피규어 잘 자 디지코레 (전 8종) 📅 입고 예정 : 2027년 6월 ⏰ 예약 마감 : 10월 31일 예약 문의 http://pf.kakao.com/_xnvvvb #디지몬어드벤처 #디지몬 #메가에그피규어 #디지코레 #메가하우스 #피규어예약",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3cVVqNm9LRFFfaEFFSVJwT2oxcVRkNWE3emNETkRfd1FGbUQ1eHpmOVBNZEQyQkJ2YkZ2STdnY3pmeE82b1ZqT0FKcUVKYVBvQXc?oc=5",
-      "image": null,
-      "timestamp": 1790578800,
-      "created_at": "2026-09-28 16:00"
-    },
-    {
-      "id": "fa5a7a4f610894bd56a9f81ceea64f3c",
-      "title": "[인스타] 디지몬 비트브레이크의 아트라투스몬 #디지몬 #BEATBREAK #디지몬",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2VjBEcklHTTRkdUdDTjlzQ05TX2dxVUZjQ2R2ejhSbHhfeVRtcnlYRFJpbmRxOWhRNWRoMC10WUpVbktTZjBrQlc5cHFibnFFR3c?oc=5",
-      "image": null,
-      "timestamp": 1790578800,
-      "created_at": "2026-09-28 16:00",
-      "title_orig": "Atratusmon from Digimon BeatBreak #Digimon #BEATBREAK #デジモン",
-      "title_ja": "Atratusmon from Digimon BeatBreak #Digimon #BEATBREAK #デジモン"
-    },
-    {
-      "id": "4125745dddd19916756246f37b5fe95c",
-      "title": "[디지카] 이벤트 - 10월 테이머 배틀",
-      "snippet": "이벤트 - 10월 테이머 배틀 디지몬 카드 게임",
-      "source": "공식 디지카KR",
-      "source_badge": "디지카",
-      "category": "card",
-      "category_name": "카드게임(TCG)",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2MXJaRHdxcTRkMTJidkdqb2NNR19wNFROeERfSFFXeUdqRlVfc0xkbXJqb3JIUUwzdUpaeEZSYzFyTDMxMHNxbWNFaEVMUQ?oc=5",
-      "image": null,
-      "timestamp": 1790564723,
-      "created_at": "2026-09-28 12:05"
     },
     {
       "id": "93cfb36216af4fc9dd9fc863dc0b10d3",
