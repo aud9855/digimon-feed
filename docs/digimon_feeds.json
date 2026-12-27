@@ -1,126 +1,126 @@
 {
-  "last_updated": "2026-12-27 04:31:56",
-  "total_count": 1214,
+  "last_updated": "2026-12-27 10:07:33",
+  "total_count": 1216,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.5,
-      "last_ok": 1798313339
+      "seconds": 1.3,
+      "last_ok": 1798332991
     },
     {
       "name": "Google News (EN)",
-      "count": 30,
+      "count": 29,
       "errors": 0,
-      "seconds": 1.6,
-      "last_ok": 1798313339
+      "seconds": 1.2,
+      "last_ok": 1798332991
     },
     {
       "name": "Google News (JA)",
       "count": 35,
       "errors": 0,
-      "seconds": 1.5,
-      "last_ok": 1798313339
+      "seconds": 1.4,
+      "last_ok": 1798332991
     },
     {
       "name": "루리웹 모형정보",
       "count": 0,
       "errors": 1,
-      "seconds": 32.1,
-      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/242/board/300017) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7faf0f253ed0>, 'Conne"
+      "seconds": 32.2,
+      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/242/board/300017) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7fe8fa8bbe90>, 'Conne"
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
       "seconds": 1.0,
-      "last_ok": 1798313339
+      "last_ok": 1798332991
     },
     {
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
       "seconds": 0.2,
-      "last_ok": 1798313339
+      "last_ok": 1798332991
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.5,
-      "last_ok": 1798313339
+      "seconds": 0.4,
+      "last_ok": 1798332991
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.5,
-      "last_ok": 1798313340
+      "seconds": 0.4,
+      "last_ok": 1798332991
     },
     {
       "name": "Instagram",
-      "count": 66,
+      "count": 64,
       "errors": 0,
-      "seconds": 2.8,
-      "last_ok": 1798313340
+      "seconds": 2.4,
+      "last_ok": 1798332992
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9,
-      "last_ok": 1798313340
+      "seconds": 0.7,
+      "last_ok": 1798332992
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9,
-      "last_ok": 1798313340
+      "seconds": 0.7,
+      "last_ok": 1798332992
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.7,
-      "last_ok": 1798313341
+      "seconds": 1.3,
+      "last_ok": 1798332992
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 38,
       "errors": 0,
-      "seconds": 2.4,
-      "last_ok": 1798313341
+      "seconds": 2.0,
+      "last_ok": 1798332992
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 23,
       "errors": 0,
-      "seconds": 1.2,
-      "last_ok": 1798313341
+      "seconds": 1.1,
+      "last_ok": 1798332992
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.3,
-      "last_ok": 1798313341
+      "seconds": 1.1,
+      "last_ok": 1798332993
     },
     {
       "name": "루리웹 게임·애니",
       "count": 0,
       "errors": 3,
-      "seconds": 96.5,
-      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7faf0f20dd10>, 'Conne"
+      "seconds": 96.4,
+      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7fe8fa873bd0>, 'Conne"
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.5,
-      "last_ok": 1798313342
+      "seconds": 0.4,
+      "last_ok": 1798332994
     }
   ],
   "feeds": [
@@ -186,6 +186,23 @@
       "first_seen": 1798217000,
       "title_orig": "12月27日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンテイマーズ」より、第1話【ギルモン誕生！僕の考えたデジモン】を放送！",
       "title_ja": "12月27日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンテイマーズ」より、第1話【ギルモン誕生！僕の考えたデジモン】を放送！",
+      "group": "436bb26bcf551794484ef1ce8a0b2d07"
+    },
+    {
+      "id": "c8e8f13d1cfc7edeb3f7ded4f84b48bf",
+      "title": "[일본뉴스] 12월 27일(일) 방송되는 『우리가 고른 베스트 어드벤처』는 TV 애니메이션 「디지몬 테이머즈」에서 제1화 【길몬 탄생! 내가 생각한 디지몬】을 방송! | 토에이 애니메이션 주식회사의 보도자료",
+      "snippet": "12月27日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンテイマーズ」より、第1話【ギルモン誕生！僕の考えたデジモン】を放送！ | 東映アニメーション株式会社のプレスリリース PR TIMES",
+      "source": "PR TIMES",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5ZGZNOG9UbXhBS3h4ZE9PRUxnLWVhbkRXWFNvdkhNT1dfZzRmc3pMUEVSRzdmQUZLaHRJU0NUV1o4Mm9Qd3NqTm0taVhDZV9ub3VBa0xJOE1CelFsdW0xTllSUm85cXM4TGpN?oc=5",
+      "image": null,
+      "timestamp": 1798191920,
+      "created_at": "2026-12-25 18:45",
+      "first_seen": 1798333090,
+      "title_orig": "12月27日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンテイマーズ」より、第1話【ギルモン誕生！僕の考えたデジモン】を放送！ | 東映アニメーション株式会社のプレスリリース",
+      "title_ja": "12月27日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンテイマーズ」より、第1話【ギルモン誕生！僕の考えたデジモン】を放送！ | 東映アニメーション株式会社のプレスリリース",
       "group": "436bb26bcf551794484ef1ce8a0b2d07"
     },
     {
@@ -5316,8 +5333,8 @@
       "category_name": "일반/뉴스",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrSC12dTF5NkhKdmZmMjhfX2dqSWpSVUdfd1JxWnRZZnFKZzhsVmhkcXF4REdCNnVvaDVVZzhabGFwd3dya1hqa2NwWjQ3amFQUkhWVEwzSjJHR3l2YXIxWUdQcnVTQ1FmdlY2RQ?oc=5",
       "image": null,
-      "timestamp": 1796888353,
-      "created_at": "2026-12-10 16:39"
+      "timestamp": 1796889600,
+      "created_at": "2026-12-10 17:00"
     },
     {
       "id": "10ef996b59ba9a728f0c7b0543c260ae",
@@ -17129,6 +17146,21 @@
       "image": null,
       "timestamp": 1791039600,
       "created_at": "2026-10-04 00:00"
+    },
+    {
+      "id": "4951d230fe8a6f564ff89bab7780c775",
+      "title": "[디지카] 사이버펑크 카드 | Egman 덱 빌더",
+      "snippet": "Cyberpunk Cards | Egman Deck Builder Egman Deck Builder",
+      "source": "Egman Events",
+      "source_badge": "디지카",
+      "category": "card",
+      "category_name": "카드게임(TCG)",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nRi1LQkZOUURwTVhFcnhGblJ6Sm1IazYwSWpIbHVrR2FOZG5nTlRVbmhpNGFSM2dfd1B1OWpmTTdMSE14N0piTUZOV1NpMmhOMHFfSjBETEdHNU8yeXEyNw?oc=5",
+      "image": null,
+      "timestamp": 1791036804,
+      "created_at": "2026-10-03 23:13",
+      "first_seen": 1798333090,
+      "title_orig": "Cyberpunk Cards | Egman Deck Builder"
     },
     {
       "id": "0edebca8d56a387a370a01cc0ea21a12",
