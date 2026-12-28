@@ -1,129 +1,160 @@
 {
-  "last_updated": "2026-12-28 07:35:04",
-  "total_count": 1225,
+  "last_updated": "2026-12-28 16:00:50",
+  "total_count": 1226,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.6,
-      "last_ok": 1798410504
+      "seconds": 1.4,
+      "last_ok": 1798441071
     },
     {
       "name": "Google News (EN)",
       "count": 27,
       "errors": 0,
-      "seconds": 1.4,
-      "last_ok": 1798410504
+      "seconds": 1.5,
+      "last_ok": 1798441071
     },
     {
       "name": "Google News (JA)",
-      "count": 35,
+      "count": 34,
       "errors": 0,
       "seconds": 1.4,
-      "last_ok": 1798410504
+      "last_ok": 1798441071
     },
     {
       "name": "루리웹 모형정보",
       "count": 0,
       "errors": 1,
-      "seconds": 32.2,
-      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/242/board/300017) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7f4d84b40490>, 'Conne"
+      "seconds": 32.1,
+      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/242/board/300017) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7f42786419d0>, 'Conne"
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
       "seconds": 1.0,
-      "last_ok": 1798410504
+      "last_ok": 1798441071
     },
     {
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 0.2,
-      "last_ok": 1798410504
+      "seconds": 0.3,
+      "last_ok": 1798441071
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.5,
-      "last_ok": 1798410504
+      "seconds": 0.6,
+      "last_ok": 1798441072
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.4,
-      "last_ok": 1798410505
+      "seconds": 0.5,
+      "last_ok": 1798441072
     },
     {
       "name": "Instagram",
-      "count": 65,
+      "count": 63,
       "errors": 0,
-      "seconds": 2.9,
-      "last_ok": 1798410505
+      "seconds": 2.4,
+      "last_ok": 1798441072
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9,
-      "last_ok": 1798410505
+      "seconds": 0.8,
+      "last_ok": 1798441073
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
       "seconds": 0.8,
-      "last_ok": 1798410505
+      "last_ok": 1798441073
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.5,
-      "last_ok": 1798410505
+      "seconds": 1.3,
+      "last_ok": 1798441073
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 38,
       "errors": 0,
-      "seconds": 2.3,
-      "last_ok": 1798410506
+      "seconds": 2.2,
+      "last_ok": 1798441073
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
-      "count": 23,
+      "count": 22,
       "errors": 0,
-      "seconds": 1.2,
-      "last_ok": 1798410506
+      "seconds": 1.1,
+      "last_ok": 1798441073
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.4,
-      "last_ok": 1798410506
+      "seconds": 1.1,
+      "last_ok": 1798441073
     },
     {
       "name": "루리웹 게임·애니",
       "count": 0,
       "errors": 3,
       "seconds": 96.2,
-      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7f4d84b61c50>, 'Conne"
+      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7f42785fed50>, 'Conne"
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.5,
-      "last_ok": 1798410507
+      "seconds": 0.4,
+      "last_ok": 1798441075
     }
   ],
   "feeds": [
+    {
+      "id": "39fe1fd4704400d0fb2bb2efbd9bcde1",
+      "title": "[위키몬 신규] 츠쿠요미 테이머 아카데미",
+      "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (Tsukuyomi Tamer Academy)입니다.",
+      "source": "Wikimon",
+      "source_badge": "위키몬",
+      "category": "general",
+      "category_name": "도감/위키",
+      "link": "https://wikimon.net/Tsukuyomi_Tamer_Academy",
+      "image": null,
+      "timestamp": 1798438013,
+      "created_at": "2026-12-28 15:06",
+      "first_seen": 1798441170,
+      "title_orig": "Tsukuyomi Tamer Academy"
+    },
+    {
+      "id": "a3d25185e3a1ff82590b2b0815cc9222",
+      "title": "[하비뉴스] 「DC-1 그랑프리 2026 SEASON 2」에서 선행 판매된 「디지몬 카드 게임 리미티드 카드 팩 DISTANCIA CERO【LM-09】」가 사후 판매! 6팩 들이 BOX가 프리반에서 예약 접수 개시!",
+      "snippet": "「DC-1グランプリ 2026 SEASON 2」にて先行販売された「デジモンカードゲーム リミテッドカードパック DISTANCIA CERO【LM-09】」が事後販売！6パック入りBOXがプレバンにて予約受付開始！ 電撃ホビーウェブ",
+      "source": "전격하비",
+      "source_badge": "하비뉴스",
+      "category": "card",
+      "category_name": "카드게임(TCG)",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zbExzZGZfU2hQS2JjbHZPUmZyY3ZFbDNMM2J1bjdhZ1pPTElhTExPU01ZdXhUMExNY2F1T2JMUWNtREdEbkJWOGVTQzZIS1ZW?oc=5",
+      "image": null,
+      "timestamp": 1798420800,
+      "created_at": "2026-12-28 10:20",
+      "first_seen": 1798441170,
+      "title_orig": "「DC-1グランプリ 2026 SEASON 2」にて先行販売された「デジモンカードゲーム リミテッドカードパック DISTANCIA CERO【LM-09】」が事後販売！6パック入りBOXがプレバンにて予約受付開始！",
+      "title_ja": "「DC-1グランプリ 2026 SEASON 2」にて先行販売された「デジモンカードゲーム リミテッドカードパック DISTANCIA CERO【LM-09】」が事後販売！6パック入りBOXがプレバンにて予約受付開始！"
+    },
     {
       "id": "fe67f76b81e7567b6b62730d5622d653",
       "title": "[네이버] 디지몬 소울체이서 시즌4",
@@ -725,6 +756,21 @@
       "created_at": "2026-12-24 18:33",
       "title_orig": "【デジモンUP】進化できるデジモンと進化ルートまとめ",
       "title_ja": "【デジモンUP】進化できるデジモンと進化ルートまとめ"
+    },
+    {
+      "id": "33ee6e821bd5a334e563c24c50dc6bce",
+      "title": "[일본뉴스] 【디지몬 UP】 전력 올리는 법 | 육성 요소 정리",
+      "snippet": "【デジモンUP】戦力の上げ方 | 育成要素まとめ GameWith",
+      "source": "GameWith",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xaWx5RjNZd3JNMmdwQmZNV21scVJiVExvWnNZMFNKOWZnU1ktakNIbU9XbmdkRnBxLTVianRUS3BOQjg1ZnAxOWhWYlg?oc=5",
+      "image": null,
+      "timestamp": 1798104733,
+      "created_at": "2026-12-24 18:32",
+      "title_orig": "【デジモンUP】戦力の上げ方 | 育成要素まとめ",
+      "title_ja": "【デジモンUP】戦力の上げ方 | 育成要素まとめ"
     },
     {
       "id": "af47fb3b1f8210074a9f49cfdd854f5d",
@@ -6394,8 +6440,8 @@
       "category_name": "카드게임(TCG)",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcU11U3NjQlFtQVBkMnd1Z3FMY216cXR3Q29mZTdMMklCZEx4R2xycm05TTdIR1VPWXlyVnhrS3dpMHpTU1N3aGVRV0VZcmNaNzNsTjAxXzFTMlNyX0xFTjltT1FzZFZQamR6SUhxU3Q0TFJJOEI1ZlNiNFgzd3BLS1A1Wm5IRnYtZk5IZmFXNGsxN2M?oc=5",
       "image": null,
-      "timestamp": 1796278521,
-      "created_at": "2026-12-03 15:15",
+      "timestamp": 1796284800,
+      "created_at": "2026-12-03 17:00",
       "title_orig": "DigimonCG Decks: BT27 IGNITION OF X + EX14 MALEVOLENT VII"
     },
     {
@@ -9002,21 +9048,6 @@
       "created_at": "2026-11-19 18:15",
       "title_orig": "【デジモンUP】バトルターミナル参加券の入手方法と使い道",
       "title_ja": "【デジモンUP】バトルターミナル参加券の入手方法と使い道"
-    },
-    {
-      "id": "33ee6e821bd5a334e563c24c50dc6bce",
-      "title": "[일본뉴스] 【디지몬 UP】 전력 올리는 법 | 육성 요소 정리",
-      "snippet": "【デジモンUP】戦力の上げ方 | 育成要素まとめ GameWith",
-      "source": "GameWith",
-      "source_badge": "일본뉴스",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xaWx5RjNZd3JNMmdwQmZNV21scVJiVExvWnNZMFNKOWZnU1ktakNIbU9XbmdkRnBxLTVianRUS3BOQjg1ZnAxOWhWYlg?oc=5",
-      "image": null,
-      "timestamp": 1795077615,
-      "created_at": "2026-11-19 17:40",
-      "title_orig": "【デジモンUP】戦力の上げ方 | 育成要素まとめ",
-      "title_ja": "【デジモンUP】戦力の上げ方 | 育成要素まとめ"
     },
     {
       "id": "95de83daa85cddd0c73ecc6553616b31",
@@ -17859,20 +17890,6 @@
       "created_at": "2026-09-29 16:00",
       "title_orig": "『デジモン』「僕らが選んだベストアドベンチャー」メインPV＆放送情報解禁",
       "title_ja": "『デジモン』「僕らが選んだベストアドベンチャー」メインPV＆放送情報解禁"
-    },
-    {
-      "id": "6a19b341063ea891705621bb1b305f12",
-      "title": "[해외뉴스] 게임 리뷰: 크로우 컨트리, 디지몬 스토리: 타임 스트레인저, 요시와 신비한 책",
-      "snippet": "GAMES REVIEW: Crow Country, Digimon Story: Time Stranger, and Yoshi and the Mysterious Book Startup Daily",
-      "source": "Startup Daily",
-      "source_badge": "해외뉴스",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNG5mRkRKTTRQUHhIbkFoSV9fZmlJQmhmWjI5ODBkOUlXREY4cTlWRkNMbjRpMDlFa1FjX0RUZmd4OEQ1NUNDUTEwNWROSkNTVDZDaGZzcUw5RzdlQTlDT1laSHNvSk9PeE9maVVBLVZEN1RtaV9SWXljTnNKRmVVZDgyMVNQYldOdzg4MXRDZ2g2YWxwUzY1WG5jaWMyRDhWdmpBU2MzZTBQZnNWWTAtUkY5b0g3dDFGN3dlUGdNS216YWZjYkdMbXV6QTM5MUVGUWc?oc=5",
-      "image": null,
-      "timestamp": 1790647980,
-      "created_at": "2026-09-29 11:13",
-      "title_orig": "GAMES REVIEW: Crow Country, Digimon Story: Time Stranger, and Yoshi and the Mysterious Book"
     },
     {
       "id": "93cfb36216af4fc9dd9fc863dc0b10d3",
