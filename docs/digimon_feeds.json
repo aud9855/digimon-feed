@@ -1,129 +1,312 @@
 {
-  "last_updated": "2026-12-29 12:48:43",
-  "total_count": 1225,
+  "last_updated": "2026-12-30 00:17:03",
+  "total_count": 1233,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.6,
-      "last_ok": 1798516005
+      "seconds": 1.7,
+      "last_ok": 1798557269
     },
     {
       "name": "Google News (EN)",
       "count": 29,
       "errors": 0,
       "seconds": 1.4,
-      "last_ok": 1798516005
+      "last_ok": 1798557269
     },
     {
       "name": "Google News (JA)",
-      "count": 34,
+      "count": 35,
       "errors": 0,
-      "seconds": 1.6,
-      "last_ok": 1798516005
+      "seconds": 1.5,
+      "last_ok": 1798557269
     },
     {
       "name": "루리웹 모형정보",
       "count": 0,
       "errors": 1,
       "seconds": 32.1,
-      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/242/board/300017) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7f0d5d719c50>, 'Conne"
+      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/242/board/300017) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7fe4ef10e190>, 'Conne"
     },
     {
       "name": "TCG 포털",
-      "count": 12,
+      "count": 18,
       "errors": 0,
       "seconds": 1.1,
-      "last_ok": 1798516005
+      "last_ok": 1798557269
     },
     {
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 0.3,
-      "last_ok": 1798516005
+      "seconds": 0.2,
+      "last_ok": 1798557269
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
       "seconds": 0.5,
-      "last_ok": 1798516005
+      "last_ok": 1798557269
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
       "seconds": 0.5,
-      "last_ok": 1798516006
+      "last_ok": 1798557270
     },
     {
       "name": "Instagram",
-      "count": 63,
+      "count": 62,
       "errors": 0,
       "seconds": 2.8,
-      "last_ok": 1798516006
+      "last_ok": 1798557270
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
       "seconds": 0.9,
-      "last_ok": 1798516006
+      "last_ok": 1798557270
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9,
-      "last_ok": 1798516006
+      "seconds": 0.8,
+      "last_ok": 1798557271
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.5,
-      "last_ok": 1798516007
+      "seconds": 1.1,
+      "last_ok": 1798557271
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 38,
       "errors": 0,
-      "seconds": 2.4,
-      "last_ok": 1798516007
+      "seconds": 1.6,
+      "last_ok": 1798557271
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 22,
       "errors": 0,
       "seconds": 1.2,
-      "last_ok": 1798516007
+      "last_ok": 1798557271
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
       "seconds": 1.3,
-      "last_ok": 1798516007
+      "last_ok": 1798557271
     },
     {
       "name": "루리웹 게임·애니",
       "count": 0,
       "errors": 3,
-      "seconds": 96.3,
-      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7f0d5d7ee190>, 'Conne"
+      "seconds": 96.5,
+      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7fe4ef3fe650>, 'Conne"
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
       "seconds": 0.5,
-      "last_ok": 1798516008
+      "last_ok": 1798557272
     }
   ],
   "feeds": [
+    {
+      "id": "0493ba8c2d7d567ee64b9eaa7d7aeb7c",
+      "title": "[일본뉴스] 디지몬 아오노 아카시",
+      "snippet": "デジモン アオノアカシ 東映アニメーション",
+      "source": "東映アニメーション",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QT0hBRG4yRVJHN29RU0t6cFJQN3ZRRHpxcnhYMURGUkdxeW11VWJmeGUyVFB3bUd5SnY2dFp2Wi1VYzd5S25fckpKSGtKTlJGdmhhWGpWcnpzYmFqeTAyYjl0U1ZSOXFSZTdtdGxHRUVDd2pGTFZ2cUNyZkctQQ?oc=5",
+      "image": null,
+      "timestamp": 1798547421,
+      "created_at": "2026-12-29 21:30",
+      "first_seen": 1798557368,
+      "title_orig": "デジモン アオノアカシ",
+      "title_ja": "デジモン アオノアカシ"
+    },
+    {
+      "id": "b22d5f2220c1fa18d74398ceb09f1e23",
+      "title": "[일본뉴스] 역대 시리즈의 명곡이 라이브 연주로 되살아난다! 미야자키 아유미 씨 & 다니모토 타카요시 씨의 열창도! 「DIGIMON CONCERT ~2026 Anniversary & BEATBREAK~」 이벤트 리포트 | 토에이 애니메이션 주식회사의 보도자료",
+      "snippet": "歴代シリーズの名曲が生演奏でよみがえる！宮﨑 歩さん＆谷本貴義さんの熱唱も！「DIGIMON CONCERT ～2026 Anniversary & BEATBREAK～」イベントレポート | 東映アニメーション株式会社のプレスリリース P",
+      "source": "PR TIMES",
+      "source_badge": "일본뉴스",
+      "category": "sns",
+      "category_name": "SNS/영상",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9paDFEVmlNcENqNmtuUHp3U1ZXYVpRUW8zMF8xVTlqRS0tZEVaemJzUUQ1a3JhR29BVTVDSlB0RTAwaW0xaklxNVhwXy1mUndxXzlBd0x6alVHWDg4akx5VDJGSUFSLUcxT1JN?oc=5",
+      "image": null,
+      "timestamp": 1798534801,
+      "created_at": "2026-12-29 18:00",
+      "first_seen": 1798557368,
+      "title_orig": "歴代シリーズの名曲が生演奏でよみがえる！宮﨑 歩さん＆谷本貴義さんの熱唱も！「DIGIMON CONCERT ～2026 Anniversary & BEATBREAK～」イベントレポート | 東映アニメーション株式会社のプレスリリース",
+      "title_ja": "歴代シリーズの名曲が生演奏でよみがえる！宮﨑 歩さん＆谷本貴義さんの熱唱も！「DIGIMON CONCERT ～2026 Anniversary & BEATBREAK～」イベントレポート | 東映アニメーション株式会社のプレスリリース"
+    },
+    {
+      "id": "4fce070a5874d517b737a9efb1ecc7f3",
+      "title": "[디지카] Purple ChaosGallantmon - Master Rank S2 by 소금맛사탕",
+      "snippet": "Purple ChaosGallantmon - Master Rank S2 by 소금맛사탕 digimoncard.io",
+      "source": "DigimonCard.io",
+      "source_badge": "디지카",
+      "category": "card",
+      "category_name": "카드게임(TCG)",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY1U0eThRN1FIZXhtZjQxcG9DWTFlc3UxdU1JaXk0VmZzRVhna3R2bFNJNlR2X1JYcUpNM3Iwc2RuWGMxWndobWZyeTh5UmplSFFmWGRFX3hGOUNlM1pRM3VvSTlEdG1CRGJsVFltSk9pNHN2NzFhdklxNXMzUkxoeA?oc=5",
+      "image": null,
+      "timestamp": 1798534376,
+      "created_at": "2026-12-29 17:52",
+      "first_seen": 1798557368
+    },
+    {
+      "id": "b8fb9811dfde2382518f5fe704621775",
+      "title": "[디지카] Black Omnimon Zwart Turbo - Master Rank S2 by 탐스지원좀",
+      "snippet": "Black Omnimon Zwart Turbo - Master Rank S2 by 탐스지원좀 digimoncard.io",
+      "source": "DigimonCard.io",
+      "source_badge": "디지카",
+      "category": "card",
+      "category_name": "카드게임(TCG)",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTV9sT2czWUU4Tjd1Y0JtdThYaTJUTWRmS3FPMk9NMFRMenFWNkZmSTl1SFNpOXhUZnc2blVrMGJhSkxzVkpveFdKSWZkY0xlTzZkVm1NREtJRHFnSUlUUlNlQUlXVGZ1TGFEZnlNSUYzY0c4UGptQ2pFSUplUVFRMEhfRWg?oc=5",
+      "image": null,
+      "timestamp": 1798532279,
+      "created_at": "2026-12-29 17:17",
+      "first_seen": 1798557368
+    },
+    {
+      "id": "38bcf92556a672c7dcb9ae5d72260143",
+      "title": "[디지카] Black D-Brigade - Master Rank S2 by 흑색지원좀",
+      "snippet": "Black D-Brigade - Master Rank S2 by 흑색지원좀 digimoncard.io",
+      "source": "DigimonCard.io",
+      "source_badge": "디지카",
+      "category": "card",
+      "category_name": "카드게임(TCG)",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZWVVDakFzUnNBZF80ZWNwekZrOGYyalliYzBsLTlvVXgyRmVPTE55UTMzaTJrSkVBVHZhaklKT0EyZS1BWW5XVXNRMXBoM3gweEZfRmh6dFQ2aE9xTzdVWHZtTF9oLWJBVkhRaFJNb0V6cnJEZFNr?oc=5",
+      "image": null,
+      "timestamp": 1798532262,
+      "created_at": "2026-12-29 17:17",
+      "first_seen": 1798557368
+    },
+    {
+      "id": "4d9f54b23e835cc28d05a06559294eb1",
+      "title": "[디지카] Blue AncientGarurumon - Master Rank S2 by 프로띤쉐이크",
+      "snippet": "Blue AncientGarurumon - Master Rank S2 by 프로띤쉐이크 digimoncard.io",
+      "source": "DigimonCard.io",
+      "source_badge": "디지카",
+      "category": "card",
+      "category_name": "카드게임(TCG)",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkRVdVX0l6bHN2Z2xNZlFMT1Vyb3JrY0dycVdQdzhBcXVvX05QVUx1bW5zVUlfV185dHVSVTdzR01OUndnV09iUkZZMGYzeEFOb3BCQVF2Q3IwUW5TTTNsLW1BM191ZTV5X1psRE1EZjIwMEdnS3dFYndjc0VLd1E?oc=5",
+      "image": null,
+      "timestamp": 1798531991,
+      "created_at": "2026-12-29 17:13",
+      "first_seen": 1798557368
+    },
+    {
+      "id": "95c26bad1dd5587b79c617e4f18a308f",
+      "title": "[디지카] Purple ChaosGallantmon - Master Rank S2 by 똥겜소뮬리에",
+      "snippet": "Purple ChaosGallantmon - Master Rank S2 by 똥겜소뮬리에 digimoncard.io",
+      "source": "DigimonCard.io",
+      "source_badge": "디지카",
+      "category": "card",
+      "category_name": "카드게임(TCG)",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT0dKYlhSTXAxU3cyZjV2dUl3bDl0d3llZG5ublRiSFZjZmZucGpINjJfUEdqRE9VQWhfNlRVOXRTMG1pMUJpa1ZMOGdzTmVTaEROU3BJOVhRN2hrYi1sd29PaTFrNXROLTJyREctYXNCRHBMR2lDSW92azU0UFIyaQ?oc=5",
+      "image": null,
+      "timestamp": 1798531904,
+      "created_at": "2026-12-29 17:11",
+      "first_seen": 1798557368
+    },
+    {
+      "id": "d85faf2c1af3ed320f02dd88a1ac9a2f",
+      "title": "[디지카] Purple ChaosGallantmon - Master Rank S2 by 고양이엔진",
+      "snippet": "Purple ChaosGallantmon - Master Rank S2 by 고양이엔진 digimoncard.io",
+      "source": "DigimonCard.io",
+      "source_badge": "디지카",
+      "category": "card",
+      "category_name": "카드게임(TCG)",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGpISDlkY08tcFdwWDFCdjF2ZGtlaVRzMm01TUFVSzFnQTlBd3ZkS2dDOTNTS2tPTjhydnFwRWVZNURGZENOeWxSd2JTR0NaV3RmOXVCS3pxRWd2UEdmejZfSURCZkFiRjdiR1o2Nk44UGI2bHBGa3ZSV3I2bENQSg?oc=5",
+      "image": null,
+      "timestamp": 1798531760,
+      "created_at": "2026-12-29 17:09",
+      "first_seen": 1798557368
+    },
+    {
+      "id": "a1cac64229dfacece2a1d478449f1bc9",
+      "title": "[일본뉴스] 【50% 할인】 육성 RPG 《디지몬 스토리 타임 스트렌저》 Steam판이 역대 최저가 반값! 대형 DLC도 2027년 출시 예정이므로 연말연시에 준비",
+      "snippet": "【50%オフ】育成RPG『デジモンストーリー タイムストレンジャー』Steam版が過去最安の半額！大型DLCも2027年リリース予定なので年末年始に準備 千葉テレビ放送株式会社",
+      "source": "千葉テレビ放送株式会社",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yWldzWXk2SHpsWXFXdmVrelVqUjE4SHZaQkpNc3pKbmEzQmwyazRpRWZQYy1EZUw1Y3NfUEhxQUtBVTYxd1VZWXFQLXNSQlRkNl9tckswT2I3ZjY4YTVj?oc=5",
+      "image": null,
+      "timestamp": 1798528718,
+      "created_at": "2026-12-29 16:18",
+      "first_seen": 1798557368,
+      "title_orig": "【50%オフ】育成RPG『デジモンストーリー タイムストレンジャー』Steam版が過去最安の半額！大型DLCも2027年リリース予定なので年末年始に準備",
+      "title_ja": "【50%オフ】育成RPG『デジモンストーリー タイムストレンジャー』Steam版が過去最安の半額！大型DLCも2027年リリース予定なので年末年始に準備",
+      "group": "de7dc0db39416f03da24f5174717ec10"
+    },
+    {
+      "id": "f9ff254b0a79152349ec8e544b8c1999",
+      "title": "[일본뉴스] 【50% 할인】 육성 RPG 《디지몬 스토리 타임 스트렌저》 Steam판이 역대 최저가 반값! 대형 DLC도 2027년 출시 예정이므로 연말연시에 준비 (Game Spark)",
+      "snippet": "【50％オフ】育成RPG『デジモンストーリー タイムストレンジャー』Steam版が過去最安の半額！大型DLCも2027年リリース予定なので年末年始に準備 (Game Spark) Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQVdhVmg3YThVNzRwdGtNaGZYTzcwZkg1TTB5TC1abXY0Z0toZm9tdWptTm05UGNFTkREbnR6a0x2RjJ6QmNwWjVNc09UcUY2NGdTLTlLbmlSRXlKaGpwNno5X3lycG9XV0dweTMzQUNvLWZzdVJPM2lBcDFTclZYU1ZadlJTWmFIaHQ1bVRB?oc=5",
+      "image": null,
+      "timestamp": 1798527408,
+      "created_at": "2026-12-29 15:56",
+      "first_seen": 1798557368,
+      "title_orig": "【50％オフ】育成RPG『デジモンストーリー タイムストレンジャー』Steam版が過去最安の半額！大型DLCも2027年リリース予定なので年末年始に準備 (Game Spark)",
+      "title_ja": "【50％オフ】育成RPG『デジモンストーリー タイムストレンジャー』Steam版が過去最安の半額！大型DLCも2027年リリース予定なので年末年始に準備 (Game Spark)",
+      "group": "de7dc0db39416f03da24f5174717ec10"
+    },
+    {
+      "id": "de7dc0db39416f03da24f5174717ec10",
+      "title": "[일본뉴스] 【50% 할인】 육성 RPG 《디지몬 스토리 타임 스트렌저》 Steam판이 역대 최저가 반값! 대형 DLC도 2027년 출시 예정이므로 연말연시에 준비",
+      "snippet": "【50%オフ】育成RPG『デジモンストーリー タイムストレンジャー』Steam版が過去最安の半額！大型DLCも2027年リリース予定なので年末年始に準備 Game*Spark",
+      "source": "Game*Spark",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4M1V6eEVUTzBocHBiZ3NNZ09xSkxGM2laT2RRRzFydDh0enJIQzlBS0lTWHdQSXN1YTh1T3N2WG4wVVl3eWJtMDhWc2ZLQU1ZUjVJM0JUZkdyaVM3RmhMV19hZUVEUQ?oc=5",
+      "image": null,
+      "timestamp": 1798525803,
+      "created_at": "2026-12-29 15:30",
+      "first_seen": 1798557368,
+      "title_orig": "【50%オフ】育成RPG『デジモンストーリー タイムストレンジャー』Steam版が過去最安の半額！大型DLCも2027年リリース予定なので年末年始に準備",
+      "title_ja": "【50%オフ】育成RPG『デジモンストーリー タイムストレンジャー』Steam版が過去最安の半額！大型DLCも2027年リリース予定なので年末年始に準備",
+      "group": "de7dc0db39416f03da24f5174717ec10"
+    },
+    {
+      "id": "bc2c1db06b65ebfd729a7018b203e73e",
+      "title": "[일본뉴스] 미야자키 아유미와 다니모토 타카요시가 디지몬의 명곡을 열창 초연에서 2027년 5월 콘서트를 예고",
+      "snippet": "宮﨑歩と谷本貴義がデジモンの名曲を熱唱 初演で2027年5月のコンサートを予告 CINEMAS＋ -",
+      "source": "CINEMAS＋ -",
+      "source_badge": "일본뉴스",
+      "category": "general",
+      "category_name": "일반/뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YdkRhR3hCb01kRGxMVDdoZk5SN3U0TTF5QklkNEk2UzlKeHd4TGpiRU9LNk5ZN2dKRnFjQnM0eTBYalBnQ2ZES3RBNmV3UHh2WFB5Rg?oc=5",
+      "image": null,
+      "timestamp": 1798520398,
+      "created_at": "2026-12-29 13:59",
+      "first_seen": 1798557368,
+      "title_orig": "宮﨑歩と谷本貴義がデジモンの名曲を熱唱 初演で2027年5月のコンサートを予告",
+      "title_ja": "宮﨑歩と谷本貴義がデジモンの名曲を熱唱 初演で2027年5月のコンサートを予告"
+    },
     {
       "id": "2e5bb6ed8a893356bda27c345d4525ff",
       "title": "쥬라기월드 디지몬",
@@ -2590,6 +2773,21 @@
       "title_ja": "【いよいよ最終回！】12月20日(日)放送の『僕らが選んだベストアドベンチャー』は、TVアニメ「デジモンアドベンチャー"
     },
     {
+      "id": "31c5249e02f3c6c3a96215880dc41cb5",
+      "title": "[해외뉴스] 디지바이스 Ver. 포터블 스크린샷 1",
+      "snippet": "Digivice Ver. Portable Screenshot 1 Kotaku",
+      "source": "Kotaku",
+      "source_badge": "해외뉴스",
+      "category": "figure",
+      "category_name": "피규어/굿즈",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Ba284Z1FlSnVyOWgyXzlKeDVlYnNtSi1nekpKS2tzZGdiRHRCSXhjMzQtcjVoM1czRkFpRDRUTWREZ1NVWUczb3owX0ZtRnJUSi1maXBUeG85VUtjVFI0SnF4cHRiNnM?oc=5",
+      "image": null,
+      "timestamp": 1797617251,
+      "created_at": "2026-12-19 03:07",
+      "first_seen": 1798557368,
+      "title_orig": "Digivice Ver. Portable Screenshot 1"
+    },
+    {
       "id": "edda7968bca43314b29f3ae46d76ed83",
       "title": "[루리웹] 디지몬 스토리 타임 스트레인저 - 영웅의 유지 디지몬 소개. 아르마리자몬",
       "snippet": "루리웹 콘솔뉴스 디지몬 최신 소식입니다.",
@@ -3696,21 +3894,6 @@
       "group": "baf4bd50d9a9dae39530ad1c7de9d0d4"
     },
     {
-      "id": "e3db3bdc578cde088d4be2828bd7e78a",
-      "title": "[일본뉴스] 디지몬 최신작 「디지몬 아오노아카시」 내년 4월 방송, 무대는 시리즈 최초의 학원 (영상 있음 / 코멘트 있음)",
-      "snippet": "デジモン最新作「デジモンアオノアカシ」来年4月放送、舞台はシリーズ初の学園（動画あり / コメントあり） ナタリー",
-      "source": "ナタリー",
-      "source_badge": "일본뉴스",
-      "category": "game",
-      "category_name": "신작/공식속보",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1OcUM0V3NnNnEwU3lhUmlTbWdERmxzUGVzT0lfNmxzQS1lR21rNXdkMFdSRGZNQjdYbGdtRzhZSnhpcXdPVk53QW5oTno?oc=5",
-      "image": null,
-      "timestamp": 1797325200,
-      "created_at": "2026-12-15 18:00",
-      "title_orig": "デジモン最新作「デジモンアオノアカシ」来年4月放送、舞台はシリーズ初の学園（動画あり / コメントあり）",
-      "title_ja": "デジモン最新作「デジモンアオノアカシ」来年4月放送、舞台はシリーズ初の学園（動画あり / コメントあり）"
-    },
-    {
       "id": "76c51914dad64b837e0b69f09d88082e",
       "title": "[일본뉴스] 【사진·이미지 6/11장】디지몬 아오노아카시: 토에이 애니메이션 “의문의 신작”은 「디지몬」이었다 시리즈 최초 학원이 무대 내년 4월 4일부터 일요일 아침 방송",
       "snippet": "【写真・画像 6/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送 MANTAN WEB",
@@ -3741,6 +3924,21 @@
       "title_orig": "【写真・画像 3/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
       "title_ja": "【写真・画像 3/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
       "group": "baf4bd50d9a9dae39530ad1c7de9d0d4"
+    },
+    {
+      "id": "e3db3bdc578cde088d4be2828bd7e78a",
+      "title": "[일본뉴스] 디지몬 최신작 《디지몬 아오노 아카시》 내년 4월 방영, 무대는 시리즈 최초의 학원",
+      "snippet": "デジモン最新作「デジモンアオノアカシ」来年4月放送、舞台はシリーズ初の学園 ナタリー",
+      "source": "ナタリー",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1OcUM0V3NnNnEwU3lhUmlTbWdERmxzUGVzT0lfNmxzQS1lR21rNXdkMFdSRGZNQjdYbGdtRzhZSnhpcXdPVk53QW5oTno?oc=5",
+      "image": null,
+      "timestamp": 1797321600,
+      "created_at": "2026-12-15 17:00",
+      "title_orig": "デジモン最新作「デジモンアオノアカシ」来年4月放送、舞台はシリーズ初の学園",
+      "title_ja": "デジモン最新作「デジモンアオノアカシ」来年4月放送、舞台はシリーズ初の学園"
     },
     {
       "id": "75cc0f412669012c165e428d9dd4d9b6",
@@ -17810,72 +18008,6 @@
       "image": null,
       "timestamp": 1790838000,
       "created_at": "2026-10-01 16:00"
-    },
-    {
-      "id": "cb83da67434740622ea57729350909fc",
-      "title": "[인스타] 선물받은 자수 비니와 쿠키 🧵🪡🍪 메탈에테몬 티랑 같이 조합해서 써야겠다 !🩶 금손 @mazinga_31 님 ✨ 커스텀 쿠키는 @winnies.patisserie ✨ . . . #디지몬 #digimon #デジモン #otaku #키덜트",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "sns",
-      "category_name": "SNS/해외",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WTTJQV2dkM2FRUWUxZklIOFRORnVob0ZfVHVtMmdkSFlQRzIwVldja2dYd1o2a0ZrZnhCckI3Rzk0MlZGOEd0eGhpdG1hYzFUZkE?oc=5",
-      "image": null,
-      "timestamp": 1790760849,
-      "created_at": "2026-09-30 18:34"
-    },
-    {
-      "id": "6db78d25d9e2a6d9bfb7e986b0b926bb",
-      "title": "[인스타] 디지몬 행사 더 해주세요🙏 . . . . . #디지몬 #다모여페스타",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "sns",
-      "category_name": "SNS/해외",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvV0p5WnBTdGZpWmVWblNESmZ4dkI1dTZDR0JZdnlycGV4amdaYjV1U1RSTzdIQlRQdkQzNXNFUkNlMWZNQ2NoM1NhNlhrOHg4ZHc?oc=5",
-      "image": null,
-      "timestamp": 1790751600,
-      "created_at": "2026-09-30 16:00"
-    },
-    {
-      "id": "c34bf231d62e85a2773838022a865360",
-      "title": "[해외뉴스] [32] 디지몬 월드 - 새로운 시작",
-      "snippet": "[32] Digimon World - New bobingings YouTube",
-      "source": "YouTube",
-      "source_badge": "해외뉴스",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5wQklTYXpGZjI4Sl9BalF2aGJOektjUVpVUGJSQUdYYkdmWjhpTmNmdEFOQU43OFVRS2x4MFNVTlVxUQ?oc=5",
-      "image": null,
-      "timestamp": 1790751600,
-      "created_at": "2026-09-30 16:00",
-      "title_orig": "[32] Digimon World - New bobingings"
-    },
-    {
-      "id": "b0183c6ae1659ac1a2b1232a82d57315",
-      "title": "[인스타] 쉐이커 키링 겟또😆 #다모여페스타 #홍대다모여페스타 #디지몬 #디지몬굿즈",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5nQ0gzSFBwUTBiWkhfWGVFNHdDaXRSOGJuMm9nQmUybkRFNnc2VzRsc3dYQkRxaDNKeURtaTZZX0kxd1BtVFVJeHpBNkZPQzktc0E?oc=5",
-      "image": null,
-      "timestamp": 1790751600,
-      "created_at": "2026-09-30 16:00"
-    },
-    {
-      "id": "6c09ff1cacd04acb56d40a0fb5a5eb84",
-      "title": "파산 몰렸던 독일 라이카… 1000만원대 디카로 부활",
-      "snippet": "파산 몰렸던 독일 라이카… 1000만원대 디카로 부활 조선일보",
-      "source": "조선일보",
-      "source_badge": "뉴스",
-      "category": "general",
-      "category_name": "일반/뉴스",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZUtWOWVjc2Y4bmdmSE03WGxxaDV6Tkp1cEd0OWx6ZEV1b2pHcmt0U2IyZWdKVjZGWHlWUTBEV1VINFI0ejFoUGlhdDRlVjVxajlvank2RDdLZUNGZHBxYXZkb0poT2lFSDBrX21FVEo5XzhwenVhYVlPRDBtZEUwUHdTMA?oc=5",
-      "image": null,
-      "timestamp": 1790751600,
-      "created_at": "2026-09-30 16:00"
     },
     {
       "id": "93cfb36216af4fc9dd9fc863dc0b10d3",
