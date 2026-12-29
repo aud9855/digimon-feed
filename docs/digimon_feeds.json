@@ -1,129 +1,144 @@
 {
-  "last_updated": "2026-12-30 00:17:03",
-  "total_count": 1233,
+  "last_updated": "2026-12-30 06:55:22",
+  "total_count": 1236,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.7,
-      "last_ok": 1798557269
+      "seconds": 1.6,
+      "last_ok": 1798581156
     },
     {
       "name": "Google News (EN)",
       "count": 29,
       "errors": 0,
-      "seconds": 1.4,
-      "last_ok": 1798557269
+      "seconds": 1.5,
+      "last_ok": 1798581156
     },
     {
       "name": "Google News (JA)",
-      "count": 35,
+      "count": 36,
       "errors": 0,
-      "seconds": 1.5,
-      "last_ok": 1798557269
+      "seconds": 1.4,
+      "last_ok": 1798581156
     },
     {
       "name": "루리웹 모형정보",
       "count": 0,
       "errors": 1,
-      "seconds": 32.1,
-      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/242/board/300017) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7fe4ef10e190>, 'Conne"
+      "seconds": 32.2,
+      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/242/board/300017) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7f9a9f60dd50>, 'Conne"
     },
     {
       "name": "TCG 포털",
-      "count": 18,
+      "count": 17,
       "errors": 0,
-      "seconds": 1.1,
-      "last_ok": 1798557269
+      "seconds": 1.0,
+      "last_ok": 1798581156
     },
     {
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
       "seconds": 0.2,
-      "last_ok": 1798557269
+      "last_ok": 1798581156
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
       "seconds": 0.5,
-      "last_ok": 1798557269
+      "last_ok": 1798581156
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
       "seconds": 0.5,
-      "last_ok": 1798557270
+      "last_ok": 1798581157
     },
     {
       "name": "Instagram",
       "count": 62,
       "errors": 0,
       "seconds": 2.8,
-      "last_ok": 1798557270
+      "last_ok": 1798581157
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
       "seconds": 0.9,
-      "last_ok": 1798557270
+      "last_ok": 1798581157
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.8,
-      "last_ok": 1798557271
+      "seconds": 0.9,
+      "last_ok": 1798581157
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.1,
-      "last_ok": 1798557271
+      "seconds": 1.5,
+      "last_ok": 1798581158
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 38,
       "errors": 0,
-      "seconds": 1.6,
-      "last_ok": 1798557271
+      "seconds": 2.2,
+      "last_ok": 1798581158
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 22,
       "errors": 0,
-      "seconds": 1.2,
-      "last_ok": 1798557271
+      "seconds": 1.3,
+      "last_ok": 1798581158
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
       "seconds": 1.3,
-      "last_ok": 1798557271
+      "last_ok": 1798581158
     },
     {
       "name": "루리웹 게임·애니",
       "count": 0,
       "errors": 3,
-      "seconds": 96.5,
-      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7fe4ef3fe650>, 'Conne"
+      "seconds": 96.3,
+      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7f9a9f6ae250>, 'Conne"
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
       "seconds": 0.5,
-      "last_ok": 1798557272
+      "last_ok": 1798581160
     }
   ],
   "feeds": [
+    {
+      "id": "9059a3670dcb7b3016153b9f2f6da03a",
+      "title": "[해외뉴스] 디지몬 스토리 타임 스트레인저 프로듀서가 \"영웅의 영원한 유산\" DLC를 \"신작 게임의 절반\"인 것처럼 접근하고 있다고 밝혔다.",
+      "snippet": "Digimon Story Time Stranger producer says they're approaching the \"A Hero’s Eternal Legacy\" DLC as if it were \"half of a",
+      "source": "GoNintendo",
+      "source_badge": "해외뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUERJci0teHU1QktsQ0ZHb09ac3RVNjZqdkh6TlNQZkppaWZ4RXloMEJHTXBsazVCM1lCSi1KR2lXYnNjWWxrVWJRMVUxYXUxT2hZV0pwSEtMRkpfdmV0c0lhQ1RZYm9jS0lmc0RxSGE0aXNtVHhOVnVicmV0SGsxSUc1TnltekhiLTU2bW1hS2l1aUxKNm5rNkZodlhLSGNHYzBmYkV0NXhJdVFXWF9aOUFwbDVJZml1Vk5Rbg?oc=5",
+      "image": null,
+      "timestamp": 1798569224,
+      "created_at": "2026-12-30 03:33",
+      "first_seen": 1798581255,
+      "title_orig": "Digimon Story Time Stranger producer says they're approaching the \"A Hero’s Eternal Legacy\" DLC as if it were \"half of a new game\""
+    },
     {
       "id": "0493ba8c2d7d567ee64b9eaa7d7aeb7c",
       "title": "[일본뉴스] 디지몬 아오노 아카시",
@@ -139,6 +154,20 @@
       "first_seen": 1798557368,
       "title_orig": "デジモン アオノアカシ",
       "title_ja": "デジモン アオノアカシ"
+    },
+    {
+      "id": "4d9f54b23e835cc28d05a06559294eb1",
+      "title": "[디지카] Blue AncientGarurumon - Master Rank S2 by 프로띤쉐이크",
+      "snippet": "Blue AncientGarurumon - Master Rank S2 by 프로띤쉐이크 digimoncard.io",
+      "source": "DigimonCard.io",
+      "source_badge": "디지카",
+      "category": "card",
+      "category_name": "카드게임(TCG)",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkRVdVX0l6bHN2Z2xNZlFMT1Vyb3JrY0dycVdQdzhBcXVvX05QVUx1bW5zVUlfV185dHVSVTdzR01OUndnV09iUkZZMGYzeEFOb3BCQVF2Q3IwUW5TTTNsLW1BM191ZTV5X1psRE1EZjIwMEdnS3dFYndjc0VLd1E?oc=5",
+      "image": null,
+      "timestamp": 1798540043,
+      "created_at": "2026-12-29 19:27",
+      "first_seen": 1798557368
     },
     {
       "id": "b22d5f2220c1fa18d74398ceb09f1e23",
@@ -196,20 +225,6 @@
       "image": null,
       "timestamp": 1798532262,
       "created_at": "2026-12-29 17:17",
-      "first_seen": 1798557368
-    },
-    {
-      "id": "4d9f54b23e835cc28d05a06559294eb1",
-      "title": "[디지카] Blue AncientGarurumon - Master Rank S2 by 프로띤쉐이크",
-      "snippet": "Blue AncientGarurumon - Master Rank S2 by 프로띤쉐이크 digimoncard.io",
-      "source": "DigimonCard.io",
-      "source_badge": "디지카",
-      "category": "card",
-      "category_name": "카드게임(TCG)",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkRVdVX0l6bHN2Z2xNZlFMT1Vyb3JrY0dycVdQdzhBcXVvX05QVUx1bW5zVUlfV185dHVSVTdzR01OUndnV09iUkZZMGYzeEFOb3BCQVF2Q3IwUW5TTTNsLW1BM191ZTV5X1psRE1EZjIwMEdnS3dFYndjc0VLd1E?oc=5",
-      "image": null,
-      "timestamp": 1798531991,
-      "created_at": "2026-12-29 17:13",
       "first_seen": 1798557368
     },
     {
@@ -306,6 +321,20 @@
       "first_seen": 1798557368,
       "title_orig": "宮﨑歩と谷本貴義がデジモンの名曲を熱唱 初演で2027年5月のコンサートを予告",
       "title_ja": "宮﨑歩と谷本貴義がデジモンの名曲を熱唱 初演で2027年5月のコンサートを予告"
+    },
+    {
+      "id": "0647b075d9d07dc1ae4142977cbad458",
+      "title": "[네이버] 디지몬 마스터즈 온라인",
+      "snippet": "디지몬 마스터즈 온라인 NAVER",
+      "source": "네이버 게임",
+      "source_badge": "네이버",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoWVZKYTFUbEZDMm9JZ1hmeDVoS2Q5QWVMOFVfdE9lVnZRVDIxeVhyVFJCRVA4eHE5VWNtVkpMWFhqNTlKWUhycFdhWDFiMkpPYWZrVDE0UUFrYmR4eUFGNXV4a2Y5NFNUa0YyUVZn?oc=5",
+      "image": null,
+      "timestamp": 1798473976,
+      "created_at": "2026-12-29 01:06",
+      "first_seen": 1798581255
     },
     {
       "id": "2e5bb6ed8a893356bda27c345d4525ff",
@@ -6051,6 +6080,19 @@
       "created_at": "2026-12-09 17:00"
     },
     {
+      "id": "9bd9947afd35149ccacb05830f8e6590",
+      "title": "[인스타] 그 시절 디지몬 감성 못 잃어 🥹 태일아 내일 뭐 할 거야? 👾 그 시절 추억을 불러일으키는 ‘디지몬 오리지널 뉴웨이브 3’ 4종을 가 먼저 만났습니다. 디지몬알과 파피몬 그래픽 등 본체 전면의 레트로하면서도 유니크한 아트워크가 특징인데요. 초대 ‘디지털 몬스터 Ver.1~5",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "sns",
+      "category_name": "SNS/해외",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WRXZ2aWx0X1hiYmRyblhOQUNKb01XUHNYck5sYmFyM1gzQ3BnZXdDc0duaHhKcG1fUnc1U3BCdXZXX1pvSU9YSTJoRnZlcU1WYXc?oc=5",
+      "image": null,
+      "timestamp": 1796803200,
+      "created_at": "2026-12-09 17:00"
+    },
+    {
       "id": "18cb8fda96ba222a488da21139c7d2ac",
       "title": "[일본뉴스] 【디지몬 UP】 메르쿠리몬(SP Ver.)의 평가와 성능",
       "snippet": "【デジモンUP】メルクリモン(SP Ver.)の評価と性能 GameWith",
@@ -6079,19 +6121,6 @@
       "created_at": "2026-12-09 16:47",
       "title_orig": "【デジモンUP】ブラックテイルモン(城木明日奈Ver.)の評価と性能",
       "title_ja": "【デジモンUP】ブラックテイルモン(城木明日奈Ver.)の評価と性能"
-    },
-    {
-      "id": "9bd9947afd35149ccacb05830f8e6590",
-      "title": "[인스타] 그 시절 디지몬 감성 못 잃어 🥹 태일아 내일 뭐 할 거야? 👾 그 시절 추억을 불러일으키는 ‘디지몬 오리지널 뉴웨이브 3’ 4종을 가 먼저 만났습니다. 디지몬알과 파피몬 그래픽 등 본체 전면의 레트로하면서도 유니크한 아트워크가 특징인데요. 초대 ‘디지털 몬스터 Ver.1~5",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "sns",
-      "category_name": "SNS/해외",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WRXZ2aWx0X1hiYmRyblhOQUNKb01XUHNYck5sYmFyM1gzQ3BnZXdDc0duaHhKcG1fUnc1U3BCdXZXX1pvSU9YSTJoRnZlcU1WYXc?oc=5",
-      "image": null,
-      "timestamp": 1796781208,
-      "created_at": "2026-12-09 10:53"
     },
     {
       "id": "3ab4890a20e93edb070a580e59c11bf0",
@@ -8096,6 +8125,20 @@
       "timestamp": 1795593600,
       "created_at": "2026-11-25 17:00",
       "title_orig": "Digimon’s New Digital Card Game Is Already Topping Mobile Charts"
+    },
+    {
+      "id": "ba21cdae22312458eb9fbd86ca745392",
+      "title": "[인스타] ★최신 카드 소개★ 12월 23일 발매 예정인 『DAWN OF LIBERATOR』의 최신 카드를 소개합니다. 오늘 공개할 카드는 「프리지몬」입니다. https://digimoncard.co.kr/ #디지몬카드게임 #디지몬 #デジカ #DigimonCardGame",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "card",
+      "category_name": "카드게임(TCG)",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GNE1sbHlubHNOVXBZRi1sLUwwbkFQVUpROERDU3phV2R5Z2NuaEc0RHlTVHZ0SWFveVNtakhsUGprTm1iYnNHbUVwYXJuTXNFVEE?oc=5",
+      "image": null,
+      "timestamp": 1795593600,
+      "created_at": "2026-11-25 17:00",
+      "first_seen": 1798581255
     },
     {
       "id": "824f85f3c2bf0ec478123bd328bc6009",
@@ -11906,8 +11949,8 @@
       "category_name": "SNS/해외",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ndk96aGhiaEx6RU5mdmN2N0RhUDA2RGNpU3VTU0FFZHRvWWNQeGxzTEtPX1RtaHRMLU80emQ2UGtLNmVlRi16dTdPM0hpQ09XckFuNktma3NVTjhIZGc?oc=5",
       "image": null,
-      "timestamp": 1794296355,
-      "created_at": "2026-11-10 16:39"
+      "timestamp": 1794297600,
+      "created_at": "2026-11-10 17:00"
     },
     {
       "id": "23e28eea2add4054dec9fc2c4c9fa8c4",
