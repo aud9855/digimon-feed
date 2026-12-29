@@ -314,11 +314,11 @@
 | 1325 | 피쿠스몬 | FICUSMON | - |
 | 1326 | 젬몬 | GEMMON | - |
 | 1327 | 천호몬 | TENKOMON | - |
-| 1328 | 설화몬 | SEKKAMON | - |
-| 1329 | 유키나몬 | YUKINAMON | - |
+| 1328 | 눈꽃몬 | SEKKAMON | - |
+| 1329 | 설녀몬 | YUKINAMON | - |
 | 1330 | 리스크몬 | LISKMON | - |
 | 1331 | 렙틸리몬 | REPTILIMON | - |
-| 1332 | 루비우스드라몬 | RUBEUSDRAMON | - |
+| 1332 | 루베우스드라몬 | RUBEUSDRAMON | - |
 | 1333 | 스네이크몬 | SNAKEMON | - |
 | 1334 | 바이프몬 | VIPERMON | - |
 | 1335 | 암브로몬 | AMBROMON | - |
