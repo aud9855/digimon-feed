@@ -7,7 +7,6 @@ import hashlib
 import re
 import html
 import difflib
-import tempfile
 import email.utils
 import threading
 import unicodedata
@@ -20,6 +19,9 @@ from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 from bs4 import BeautifulSoup
 import feedparser
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from jsonio import write_json, write_text  # noqa: E402
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
@@ -249,30 +251,6 @@ def split_news_source(title: str, default: str):
         t, s = title.rsplit(" - ", 1)
         return t.strip(), s.strip()
     return title.strip(), default
-
-
-def write_text_atomic(path: str, text: str):
-    """같은 폴더 임시 파일에 쓴 뒤 os.replace — 중간에 죽어도 기존 파일이 잘리지 않음"""
-    folder = os.path.dirname(path)
-    os.makedirs(folder, exist_ok=True)
-    fd, tmp = tempfile.mkstemp(dir=folder, prefix=".tmp-", suffix=".json")
-    try:
-        with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as f:
-            f.write(text)
-            f.flush()
-            os.fsync(f.fileno())
-        os.chmod(tmp, 0o644)
-        os.replace(tmp, path)
-    except BaseException:
-        try:
-            os.remove(tmp)
-        except OSError:
-            pass
-        raise
-
-
-def write_json_atomic(path: str, data, indent=2):
-    write_text_atomic(path, json.dumps(data, ensure_ascii=False, indent=indent))
 
 
 # ---------------------------------------------------------------------------
@@ -1374,7 +1352,7 @@ def translate_feed_titles(items):
     used = {b for _, _, b in targets}
     pruned = {k: v for k, v in cache.items() if k in used}
     if pruned != loaded_cache:
-        write_json_atomic(TITLE_CACHE, pruned, indent=1)
+        write_json(TITLE_CACHE, pruned, indent=1)
 
 
 # ---------------------------------------------------------------------------
@@ -1726,7 +1704,7 @@ def main():
     # public 및 docs 폴더에도 복사하여 GitHub Pages와 웹 프론트엔드가 바로 서빙할 수 있도록 함 (모두 원자적 쓰기)
     text = json.dumps(result, ensure_ascii=False, indent=2)
     for target in [FEEDS_FILE, PUBLIC_DATA_FILE, DOCS_DATA_FILE]:
-        write_text_atomic(target, text)
+        write_text(target, text)
 
     print(f"Successfully filtered (last {RETENTION_DAYS} days) & sorted newest-first: {len(filtered_feeds)} items saved.")
 

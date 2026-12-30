@@ -32,12 +32,12 @@ Digi-API  ──(generate_digidex.py)──> public/data/digimon_all_index.json 
 | 항목 | 출처 | 비고 |
 |---|---|---|
 | 도감 설명·필살기 | Digi-API 영문 설명 → Gemini로 미리 번역 (`data/dex_ko/`) | 아직 번역 안 된 디지몬만 화면에서 MyMemory/Google 실시간 번역. 공식 문장과 다를 수 있음 |
+| 도트 그림 (V-Pet) | Wikimon 이미지 주소 (`data/wikimon/dots.json`) | 주소만 저장하고 `build_dex.py`가 `dot_image`로 넣음. 주소가 있는 디지몬만 도트 버튼이 보임 |
 | TCG 카드 사진 | digimoncard.io 공개 API (`search.php?n=영문명`) | 카드게임은 북미식 이름이라 이름이 다른 디지몬(예: 듀크몬=Gallantmon)은 못 찾을 수 있음 |
 
 넣지 않은 것과 이유:
 - **공식 페이지 미리보기**: 공식 사이트가 다른 사이트 안에 띄우는 것(`X-Frame-Options: SAMEORIGIN`)과 외부에서 내용을 불러오는 것(CORS)을 막음
 - **공식 일러스트**: 기술적으로는 공식 서버 주소로 표시 가능하지만, 공식 이용 조건(무단 사용 금지) 때문에 사용하지 않음
-- **도트 그림**: 팬 위키(Wikimon)에 모여 있으나 위키가 자동 접근을 막아(403) 디지몬별 파일 주소를 모을 수 없음
 
 ## 번호
 
@@ -78,6 +78,6 @@ Digi-API  ──(generate_digidex.py)──> public/data/digimon_all_index.json 
 
 - `scraper/translate_dex.py`: Digi-API 영어 프로필·필살기를 Gemini로 번역 → `public|docs/data/dex_ko/<api_id//100>.json` (앱은 필요한 조각만 받음), 원장 `data/translations/dex_ko.json`
 - 공식 한국어 이름을 용어집으로 넣어 이름 표기를 통일 (예: WarGreymon → 워그레이몬)
-- 워크플로 `translate-dex.yml`: 매일 04:41 UTC, 안 된 것만 번역. 무료 등급 한도에 걸리면 저장 후 다음 날 이어서
+- 워크플로 `translate-dex.yml`: 4시간마다, 안 된 것만 번역. 무료 등급 한도에 걸리면 저장 후 다음 실행 때 이어서
 - 피드: 공식 사이트(일본어) 제목도 `crawl.py`에서 Gemini 번역, 원제는 `title_ja`, 캐시 `data/translations/feed_titles.json`. 인물 이름은 `data/translations/names.json` 기준 "원작 이름(더빙 이름)"
 - 필요: 저장소 Settings → Secrets and variables → Actions 에 `GEMINI_API_KEY` (선택: Variables 에 `GEMINI_MODEL`). 키가 없으면 번역 단계만 건너뜀
