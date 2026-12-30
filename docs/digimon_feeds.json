@@ -1,129 +1,173 @@
 {
-  "last_updated": "2026-12-30 06:55:22",
-  "total_count": 1236,
+  "last_updated": "2026-12-30 15:57:28",
+  "total_count": 1239,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.6,
-      "last_ok": 1798581156
+      "seconds": 1.5,
+      "last_ok": 1798613446
     },
     {
       "name": "Google News (EN)",
-      "count": 29,
+      "count": 31,
       "errors": 0,
-      "seconds": 1.5,
-      "last_ok": 1798581156
+      "seconds": 1.6,
+      "last_ok": 1798613446
     },
     {
       "name": "Google News (JA)",
       "count": 36,
       "errors": 0,
-      "seconds": 1.4,
-      "last_ok": 1798581156
+      "seconds": 1.5,
+      "last_ok": 1798613446
     },
     {
       "name": "루리웹 모형정보",
       "count": 0,
       "errors": 1,
-      "seconds": 32.2,
-      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/242/board/300017) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7f9a9f60dd50>, 'Conne"
+      "seconds": 32.1,
+      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/242/board/300017) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/242/board/300017 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7fa628e564d0>, 'Conne"
     },
     {
       "name": "TCG 포털",
-      "count": 17,
+      "count": 16,
       "errors": 0,
       "seconds": 1.0,
-      "last_ok": 1798581156
+      "last_ok": 1798613446
     },
     {
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
       "seconds": 0.2,
-      "last_ok": 1798581156
+      "last_ok": 1798613446
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.5,
-      "last_ok": 1798581156
+      "seconds": 0.6,
+      "last_ok": 1798613446
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
       "seconds": 0.5,
-      "last_ok": 1798581157
+      "last_ok": 1798613446
     },
     {
       "name": "Instagram",
-      "count": 62,
+      "count": 63,
       "errors": 0,
-      "seconds": 2.8,
-      "last_ok": 1798581157
+      "seconds": 2.9,
+      "last_ok": 1798613447
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
       "seconds": 0.9,
-      "last_ok": 1798581157
+      "last_ok": 1798613447
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
       "seconds": 0.9,
-      "last_ok": 1798581157
+      "last_ok": 1798613447
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.5,
-      "last_ok": 1798581158
+      "seconds": 1.4,
+      "last_ok": 1798613447
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 38,
       "errors": 0,
       "seconds": 2.2,
-      "last_ok": 1798581158
+      "last_ok": 1798613447
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 22,
       "errors": 0,
-      "seconds": 1.3,
-      "last_ok": 1798581158
+      "seconds": 1.0,
+      "last_ok": 1798613448
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.3,
-      "last_ok": 1798581158
+      "seconds": 1.2,
+      "last_ok": 1798613448
     },
     {
       "name": "루리웹 게임·애니",
       "count": 0,
       "errors": 3,
-      "seconds": 96.3,
-      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7f9a9f6ae250>, 'Conne"
+      "seconds": 96.2,
+      "last_error": "Ruliweb board (https://bbs.ruliweb.com/family/211/board/300015) crawling failed: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /family/211/board/300015 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7fa628c0fcd0>, 'Conne"
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
       "seconds": 0.5,
-      "last_ok": 1798581160
+      "last_ok": 1798613449
     }
   ],
   "feeds": [
+    {
+      "id": "135a73b5911ca626fdbc5bfa983149e9",
+      "title": "[하비뉴스] 『디지몬 테이머즈』 25주년 기념! OP 주제가 「The Biggest Dreamer」를 수록한 오르골이 등장! 카도스토에서 예약 접수 중",
+      "snippet": "『デジモンテイマーズ』25周年記念！OP主題歌「The Biggest Dreamer」を収録したオルゴールが登場！カドストにて予約受付中 電撃ホビーウェブ",
+      "source": "전격하비",
+      "source_badge": "하비뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pNkZtTUd1bk5NMmxhVlEyb25WRFk4TzJ1Q0ZCaktGdkJRVWk4N3c1cEllM3JfRGFHSXFqLWk2OUpwWi1McTRwZXBmRjQ5UEpX?oc=5",
+      "image": null,
+      "timestamp": 1798601456,
+      "created_at": "2026-12-30 12:30",
+      "first_seen": 1798613545,
+      "title_orig": "『デジモンテイマーズ』25周年記念！OP主題歌「The Biggest Dreamer」を収録したオルゴールが登場！カドストにて予約受付中",
+      "title_ja": "『デジモンテイマーズ』25周年記念！OP主題歌「The Biggest Dreamer」を収録したオルゴールが登場！カドストにて予約受付中"
+    },
+    {
+      "id": "29cd5e8dc8380c29bd7bb6c8a7b70a4c",
+      "title": "[해외뉴스] 디지몬 스토리 타임 스트레인저 DLC는 본편의 절반 규모가 될 것으로 보인다고 프로듀서가 밝히다",
+      "snippet": "Digimon Story Time Stranger DLC Shapes Up To Be Half As Big As The Main Game, Says Producer DualShockers",
+      "source": "DualShockers",
+      "source_badge": "해외뉴스",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSVVEcVJLNldGY09lMTQwV1RjNDNwcGJESTAxWUx4ZzNJTWhfbmJVSlVpbXg3QTVYM3FBeGNxZ2wwVzkydTV1a1Y4R0FfRHppRnNTcHhNVVBYTEdWUmROUmhOYUN3SW4wVHltTTZFeDhyNFBSMjQtZVpFVzdhTngzeFBITVFzcmtybW9QTVBjT2w1Y0lEaDRJVE5jdElrYm44MDdHQk1QbmE5RGxNZ0dKVFh6NGVYNU9OcDZuRQ?oc=5",
+      "image": null,
+      "timestamp": 1798586460,
+      "created_at": "2026-12-30 08:21",
+      "first_seen": 1798613545,
+      "title_orig": "Digimon Story Time Stranger DLC Shapes Up To Be Half As Big As The Main Game, Says Producer"
+    },
+    {
+      "id": "35347c069fd80b543f904bb57adb9ac8",
+      "title": "[디지카] Yellow WarGreymon - Master Rank S1 by 폭주외동렛츠엔이삼공",
+      "snippet": "Yellow WarGreymon - Master Rank S1 by 폭주외동렛츠엔이삼공 digimoncard.io",
+      "source": "DigimonCard.io",
+      "source_badge": "디지카",
+      "category": "card",
+      "category_name": "카드게임(TCG)",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFaWs2d1I1QUhnSHZuQ0RKVExSSTc2OVNWNVdRaUNxQlZYQ3Jwd3V2aGVhbWNlVFV0SUx6b3c3M0VlLXZXcmRBam96N21PX2Z3WVIwWVhZdVpSRjZMQ0h2eXJyTjVBd1oyc3BHVjktU1BfbmJqOXdmQTh3?oc=5",
+      "image": null,
+      "timestamp": 1798569472,
+      "created_at": "2026-12-30 03:37"
+    },
     {
       "id": "9059a3670dcb7b3016153b9f2f6da03a",
       "title": "[해외뉴스] 디지몬 스토리 타임 스트레인저 프로듀서가 \"영웅의 영원한 유산\" DLC를 \"신작 게임의 절반\"인 것처럼 접근하고 있다고 밝혔다.",
@@ -321,6 +365,21 @@
       "first_seen": 1798557368,
       "title_orig": "宮﨑歩と谷本貴義がデジモンの名曲を熱唱 初演で2027年5月のコンサートを予告",
       "title_ja": "宮﨑歩と谷本貴義がデジモンの名曲を熱唱 初演で2027年5月のコンサートを予告"
+    },
+    {
+      "id": "4a1e3ebba166b56598c14276af85dce3",
+      "title": "[해외뉴스] 디지몬 알리시온에서 노려야 할 최고의 배틀 오브 옴니 카드",
+      "snippet": "Best Battle of Omni Cards to Pull in Digimon Alysion Yahoo Tech",
+      "source": "Yahoo Tech",
+      "source_badge": "해외뉴스",
+      "category": "card",
+      "category_name": "카드게임(TCG)",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX0dIODY2WG93RjdZT3lCQ1FBR2Vka182R2hlYkZpSFJKOS04N0d6VS0wQndlcUlEbmNaVm9YVTVCWjFZTWg2cGZWOENHNUFfcjRPdzFhQ293STZ0elJvNXRvMmQxcTh3TEM3UEM5eFlZQWFPQ2FLVl93Zk1wNUhuZTlTdWtUNVc1?oc=5",
+      "image": null,
+      "timestamp": 1798478806,
+      "created_at": "2026-12-29 02:26",
+      "first_seen": 1798613545,
+      "title_orig": "Best Battle of Omni Cards to Pull in Digimon Alysion"
     },
     {
       "id": "0647b075d9d07dc1ae4142977cbad458",
@@ -2150,19 +2209,6 @@
       "created_at": "2026-12-22 14:03"
     },
     {
-      "id": "35347c069fd80b543f904bb57adb9ac8",
-      "title": "[디지카] Yellow WarGreymon - Master Rank S1 by 폭주외동렛츠엔이삼공",
-      "snippet": "Yellow WarGreymon - Master Rank S1 by 폭주외동렛츠엔이삼공 digimoncard.io",
-      "source": "DigimonCard.io",
-      "source_badge": "디지카",
-      "category": "card",
-      "category_name": "카드게임(TCG)",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFaWs2d1I1QUhnSHZuQ0RKVExSSTc2OVNWNVdRaUNxQlZYQ3Jwd3V2aGVhbWNlVFV0SUx6b3c3M0VlLXZXcmRBam96N21PX2Z3WVIwWVhZdVpSRjZMQ0h2eXJyTjVBd1oyc3BHVjktU1BfbmJqOXdmQTh3?oc=5",
-      "image": null,
-      "timestamp": 1797913444,
-      "created_at": "2026-12-22 13:24"
-    },
-    {
       "id": "b3475747d19a19febaac6314ca96b78a",
       "title": "[해외뉴스] 디지몬 스토리: 타임 스트레인저 리뷰: 훌륭한 RPG, 무거운 메뉴",
       "snippet": "Digimon Story: Time Stranger Review: Great RPG, Heavy Menus Stevivor",
@@ -3803,20 +3849,6 @@
       "title_orig": "Toei Animation Unveils New Digimon Crest Azul Anime, Premieres April 2027"
     },
     {
-      "id": "788ca76233b71cd9aae1fb90f39c7d2b",
-      "title": "[해외뉴스] 테이머 아카데미의 학생들을 다룬 애니메이션 『디지몬 크레스트 아줄』, 2027년 4월 4일 방영 시작",
-      "snippet": "Digimon Crest Azul Anime, About Students at a Tamer Academy, to Begin on April 4, 2027 Anime Trending",
-      "source": "Anime Trending",
-      "source_badge": "해외뉴스",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd0RNTkViVTJmX2NWd0piY3h1YkRqWThjVEVUX1lFY0Zkb09DZjVHeFl3YldXNHBnX3NQbmY2NVJyMFAxdEZmWVRFWjBLNmJ4UjBtdG9IRHFQcGF2dFQyOXVUU0FYTEZORXN4ZURhUV9DSEhxRlBlbGd5OUpITTBlSGtiQ1pyMTVsMjJ3Vm9SRVVNSjBKa2J3aUlOLUxXYXJQdkY0R3NXTkFVbHNweU9UVlJ3MmtoUk41UkNHajRLRGQ2SUxoa1MwVw?oc=5",
-      "image": null,
-      "timestamp": 1797328591,
-      "created_at": "2026-12-15 18:56",
-      "title_orig": "Digimon Crest Azul Anime, About Students at a Tamer Academy, to Begin on April 4, 2027"
-    },
-    {
       "id": "45698ed96d53e8b575ae4c61f17cd1a9",
       "title": "[해외뉴스] 디지몬 크레스트 아줄: 신작 디지몬 애니메이션의 공개일, 트레일러 및 등장인물",
       "snippet": "Digimon Crest Azul: Release Date, Trailer and Characters of the New Digimon Anime FuransuJapon",
@@ -3829,20 +3861,6 @@
       "timestamp": 1797327298,
       "created_at": "2026-12-15 18:34",
       "title_orig": "Digimon Crest Azul: Release Date, Trailer and Characters of the New Digimon Anime"
-    },
-    {
-      "id": "052bf74e2ecb77d3562184d810014410",
-      "title": "[해외뉴스] 신작 디지몬: 크레스트 아줄 애니메이션, 2027년 4월 첫 방영 앞두고 첫 트레일러, 비주얼, 스태프, 캐스트 공개",
-      "snippet": "New Digimon: Crest Azul Anime Reveals First Trailer, Visual, Staff, and Cast Ahead of April 2027 Premiere Anime Corner",
-      "source": "Anime Corner",
-      "source_badge": "해외뉴스",
-      "category": "game",
-      "category_name": "신작/공식속보",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMW1iU1B3SUZUcDVDNFlxUGhodVpKbm1yVGRnTnA4X1ZXTkx1aVYwazlfRU83TndRa3NSOWp6dDlkd08xRVIwUk9PM2I1ZUJqaExyeG5EclBpbTVMRnlERS13MUJZa25tcmxQSWU1YXBTSFNMc3VkSVNrdzQtbUR0UWd6cHRmdnlUV3JCQTJja3JCSjNycUd4U3NpRC0xd1ZPZ1lPa0kzcG1KQkNCNjNZeml6YXc?oc=5",
-      "image": null,
-      "timestamp": 1797326017,
-      "created_at": "2026-12-15 18:13",
-      "title_orig": "New Digimon: Crest Azul Anime Reveals First Trailer, Visual, Staff, and Cast Ahead of April 2027 Premiere"
     },
     {
       "id": "c9f76ded578fce0fc43f952cfe57ac9d",
@@ -3953,6 +3971,20 @@
       "title_orig": "【写真・画像 3/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
       "title_ja": "【写真・画像 3/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
       "group": "baf4bd50d9a9dae39530ad1c7de9d0d4"
+    },
+    {
+      "id": "052bf74e2ecb77d3562184d810014410",
+      "title": "[해외뉴스] 신작 디지몬: 크레스트 아줄 애니메이션, 2027년 4월 첫 방영 앞두고 첫 트레일러, 비주얼, 스태프, 캐스트 공개",
+      "snippet": "New Digimon: Crest Azul Anime Reveals First Trailer, Visual, Staff, and Cast Ahead of April 2027 Premiere Anime Corner",
+      "source": "Anime Corner",
+      "source_badge": "해외뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMW1iU1B3SUZUcDVDNFlxUGhodVpKbm1yVGRnTnA4X1ZXTkx1aVYwazlfRU83TndRa3NSOWp6dDlkd08xRVIwUk9PM2I1ZUJqaExyeG5EclBpbTVMRnlERS13MUJZa25tcmxQSWU1YXBTSFNMc3VkSVNrdzQtbUR0UWd6cHRmdnlUV3JCQTJja3JCSjNycUd4U3NpRC0xd1ZPZ1lPa0kzcG1KQkNCNjNZeml6YXc?oc=5",
+      "image": null,
+      "timestamp": 1797321600,
+      "created_at": "2026-12-15 17:00",
+      "title_orig": "New Digimon: Crest Azul Anime Reveals First Trailer, Visual, Staff, and Cast Ahead of April 2027 Premiere"
     },
     {
       "id": "e3db3bdc578cde088d4be2828bd7e78a",
@@ -4166,6 +4198,20 @@
       "image": null,
       "timestamp": 1797321600,
       "created_at": "2026-12-15 17:00"
+    },
+    {
+      "id": "42bdf53e8beb9f9f692e3853b2080939",
+      "title": "[해외뉴스] 테이머 아카데미의 학생들을 다룬 애니메이션 『디지몬 크레스트 아줄』, 2027년 4월 4일 방영 시작",
+      "snippet": "Digimon Crest Azul Anime, About Students at a Tamer Academy, to Begin on April 4, 2027 Anime Trending",
+      "source": "Anime Trending",
+      "source_badge": "해외뉴스",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQmhMckZId1YxZndOcU5GOUJBNDJnUlF0VHFTWHJwT0QzYm1KbjZMTVRGTzVnVkEwRUgtbGZMSzgxSGhtWWdZRkFGcjFxbS14NVdRdzV3WmxOOXlZX0JfRkplMVppc2F2WVZCX3NVRUMxYnlEeFBjY3h6ckY4X2F5ZlFVeHQtYlFGbnJJQnlwTjRJSGNVWFl5b191d0RodjNHSUZhWHRybEVyVGRSeTZQNTFJdkRUZk9XQklORmI0Yw?oc=5",
+      "image": null,
+      "timestamp": 1797321600,
+      "created_at": "2026-12-15 17:00",
+      "title_orig": "Digimon Crest Azul Anime, About Students at a Tamer Academy, to Begin on April 4, 2027"
     },
     {
       "id": "21a88d73028c14b5b3b407228019843a",
