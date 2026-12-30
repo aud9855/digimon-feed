@@ -50,8 +50,11 @@ if (-not $RepoUrl) {
     $key = Join-Path $Dir 'deploy_key'
     if (-not (Test-Path $key)) {
         $keygen = Get-Command ssh-keygen.exe -ErrorAction SilentlyContinue | Select-Object -First 1 -ExpandProperty Source
-        if (-not $keygen) { $keygen = Join-Path (Split-Path (Split-Path $git.Source)) 'usr\bin\ssh-keygen.exe' }
-        if (-not (Test-Path $keygen)) { Stop-Install 'ssh-keygen 을 찾지 못했습니다. Git 을 다시 설치해 주세요.' }
+        for ($up = Split-Path $git.Source; $up -and -not $keygen; $up = Split-Path $up) {   # Git 에 들어 있는 것
+            $try = Join-Path $up 'usr\bin\ssh-keygen.exe'
+            if (Test-Path $try) { $keygen = $try }
+        }
+        if (-not $keygen) { Stop-Install 'ssh-keygen 을 찾지 못했습니다. Git 을 다시 설치해 주세요.' }
         Invoke-Native '키 만들기' { & $keygen -q -t ed25519 -N '""' -C 'digimon-ruliweb-sub-pc' -f $key }
     }
     # GitHub 서버의 키는 GitHub 가 https 로 알려 주는 값만 믿음
