@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-31 00:17:32",
-  "total_count": 1241,
+  "last_updated": "2026-12-31 00:24:08",
+  "total_count": 1242,
   "retention_days": 90,
   "sources": [
     {
@@ -8,119 +8,119 @@
       "count": 60,
       "errors": 0,
       "seconds": 1.7,
-      "last_ok": 1798643847
+      "last_ok": 1798644243
     },
     {
       "name": "Google News (EN)",
-      "count": 30,
+      "count": 31,
       "errors": 0,
-      "seconds": 1.5,
-      "last_ok": 1798643847
+      "seconds": 1.7,
+      "last_ok": 1798644243
     },
     {
       "name": "Google News (JA)",
       "count": 36,
       "errors": 0,
-      "seconds": 2.1,
-      "last_ok": 1798643847
+      "seconds": 1.5,
+      "last_ok": 1798644243
     },
     {
       "name": "루리웹 모형정보",
       "count": 3,
       "errors": 0,
       "seconds": 0.0,
-      "last_ok": 1798643847
+      "last_ok": 1798644243
     },
     {
       "name": "TCG 포털",
-      "count": 14,
+      "count": 15,
       "errors": 0,
-      "seconds": 1.1,
-      "last_ok": 1798643847
+      "seconds": 0.9,
+      "last_ok": 1798644243
     },
     {
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
       "seconds": 0.2,
-      "last_ok": 1798643847
+      "last_ok": 1798644243
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.5,
-      "last_ok": 1798643847
+      "seconds": 0.6,
+      "last_ok": 1798644243
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.5,
-      "last_ok": 1798643847
+      "seconds": 0.6,
+      "last_ok": 1798644243
     },
     {
       "name": "Instagram",
       "count": 63,
       "errors": 0,
-      "seconds": 2.9,
-      "last_ok": 1798643848
+      "seconds": 2.8,
+      "last_ok": 1798644243
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9,
-      "last_ok": 1798643848
+      "seconds": 1.0,
+      "last_ok": 1798644244
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9,
-      "last_ok": 1798643848
+      "seconds": 1.0,
+      "last_ok": 1798644244
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
       "seconds": 1.5,
-      "last_ok": 1798643849
+      "last_ok": 1798644244
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 38,
       "errors": 0,
-      "seconds": 2.1,
-      "last_ok": 1798643849
+      "seconds": 2.2,
+      "last_ok": 1798644245
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 22,
       "errors": 0,
-      "seconds": 1.3,
-      "last_ok": 1798643849
+      "seconds": 1.2,
+      "last_ok": 1798644245
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
       "seconds": 1.5,
-      "last_ok": 1798643849
+      "last_ok": 1798644245
     },
     {
       "name": "루리웹 게임·애니",
       "count": 5,
       "errors": 0,
       "seconds": 0.0,
-      "last_ok": 1798643849
+      "last_ok": 1798644245
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.7,
-      "last_ok": 1798643849
+      "seconds": 0.4,
+      "last_ok": 1798644245
     }
   ],
   "feeds": [
@@ -139,6 +139,20 @@
       "first_seen": 1798613545,
       "title_orig": "『デジモンテイマーズ』25周年記念！OP主題歌「The Biggest Dreamer」を収録したオルゴールが登場！カドストにて予約受付中",
       "title_ja": "『デジモンテイマーズ』25周年記念！OP主題歌「The Biggest Dreamer」を収録したオルゴールが登場！カドストにて予約受付中"
+    },
+    {
+      "id": "90f60fd756ab8a02493b899664f4a06e",
+      "title": "디지몬 서바이브 한국어판 티저 트레일러",
+      "snippet": "디지몬 서바이브 한국어판 티저 트레일러 게임메카",
+      "source": "게임메카",
+      "source_badge": "뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVGhHQXdkYldSTjRKUWdndGJPTWxuZmZqUWxhdGRiWjRqRFhYdC1XMW9BWFJ4a3lPc1pnWU10YUNNMGdHN3F2b2hpNnZLQWktX2tfSDhJa2lrYUduYUxrRlBEcjF6SEVTM1lZSEEwNnVvelM2MkxYaUtxUGl4d2JzQVpmdXF2RWdFTE5lbkdJNnc0YzNv?oc=5",
+      "image": null,
+      "timestamp": 1798587884,
+      "created_at": "2026-12-30 08:44",
+      "first_seen": 1798644247
     },
     {
       "id": "29cd5e8dc8380c29bd7bb6c8a7b70a4c",
@@ -3951,20 +3965,6 @@
       "title_orig": "Digimon Crest Azul"
     },
     {
-      "id": "521c8a8da62158c17da69f559f32498e",
-      "title": "[해외뉴스] 토에이 애니메이션, 신작 애니메이션 『디지몬 크레스트 아줄』 공개, 2027년 4월 첫 방송",
-      "snippet": "Toei Animation Unveils New Digimon Crest Azul Anime, Premieres April 2027 GamerBraves",
-      "source": "GamerBraves",
-      "source_badge": "해외뉴스",
-      "category": "game",
-      "category_name": "신작/공식속보",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdGVOSXNuY0ZHQVRKT2FJbGwxbEpoZGc0WmxhX3BmWEk0ZGdreEJLMVdqbjBReTR4clNpSkIxTVVpRFRUVmQ2R04wSWxQN0dDekdIcTM0UUlFTk1pdm93U2xJUTJseGNHVUtMd0I3UE8tUXJ4by10a3ZURGdYUm5DUllGei15Y05IWVR4c1VJLVo1SHpEcnRncEpZd3dibFdwU3M0?oc=5",
-      "image": null,
-      "timestamp": 1797329697,
-      "created_at": "2026-12-15 19:14",
-      "title_orig": "Toei Animation Unveils New Digimon Crest Azul Anime, Premieres April 2027"
-    },
-    {
       "id": "45698ed96d53e8b575ae4c61f17cd1a9",
       "title": "[해외뉴스] 디지몬 크레스트 아줄: 신작 디지몬 애니메이션의 공개일, 트레일러 및 등장인물",
       "snippet": "Digimon Crest Azul: Release Date, Trailer and Characters of the New Digimon Anime FuransuJapon",
@@ -4431,6 +4431,20 @@
       "created_at": "2026-12-15 08:17",
       "title_orig": "Digimon Story Time Stranger: A Hero’s Eternal Legacy Story Trailer Shows Off Setting And Characters",
       "group": "2fc7ca1dac1eb329fb038d31e778a920"
+    },
+    {
+      "id": "521c8a8da62158c17da69f559f32498e",
+      "title": "[해외뉴스] 토에이 애니메이션, 신작 애니메이션 『디지몬 크레스트 아줄』 공개, 2027년 4월 첫 방송",
+      "snippet": "Toei Animation Unveils New Digimon Crest Azul Anime, Premieres April 2027 GamerBraves",
+      "source": "GamerBraves",
+      "source_badge": "해외뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdGVOSXNuY0ZHQVRKT2FJbGwxbEpoZGc0WmxhX3BmWEk0ZGdreEJLMVdqbjBReTR4clNpSkIxTVVpRFRUVmQ2R04wSWxQN0dDekdIcTM0UUlFTk1pdm93U2xJUTJseGNHVUtMd0I3UE8tUXJ4by10a3ZURGdYUm5DUllGei15Y05IWVR4c1VJLVo1SHpEcnRncEpZd3dibFdwU3M0?oc=5",
+      "image": null,
+      "timestamp": 1797290196,
+      "created_at": "2026-12-15 08:16",
+      "title_orig": "Toei Animation Unveils New Digimon Crest Azul Anime, Premieres April 2027"
     },
     {
       "id": "8e2521b38c2f35d15dc97219ea92bf7a",
