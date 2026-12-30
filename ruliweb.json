@@ -1,12 +1,12 @@
 {
- "collected_at": 1798644392,
+ "collected_at": 1798644446,
  "sources": [
   {
    "name": "루리웹 모형정보",
    "count": 0,
    "errors": 0,
-   "seconds": 1.8,
-   "last_ok": 1798644392,
+   "seconds": 1.7,
+   "last_ok": 1798644446,
    "feeds": [
     {
      "id": "2c2660e2947adbfb00248441430e3614",
@@ -54,7 +54,7 @@
    "count": 4,
    "errors": 0,
    "seconds": 5.0,
-   "last_ok": 1798644394,
+   "last_ok": 1798644448,
    "feeds": [
     {
      "id": "79a77edfa34743e2249f1e1768efa806",
