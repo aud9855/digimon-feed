@@ -74,9 +74,34 @@ class PublishTest(unittest.TestCase):
             branch = f"refs/heads/{collect_ruliweb.BRANCH}"
             count = subprocess.run(["git", "--git-dir", remote, "rev-list", "--count", branch], capture_output=True, text=True)
             self.assertEqual(count.stdout.strip(), "2")
-            files = subprocess.run(["git", "--git-dir", remote, "ls-tree", "--name-only", branch], capture_output=True, text=True)
-            self.assertEqual(files.stdout.split(), [collect_ruliweb.DATA_NAME])
+            files = subprocess.run(["git", "--git-dir", remote, "ls-tree", "-r", "--name-only", branch], capture_output=True, text=True)
+            self.assertEqual(files.stdout.split(), [".github/workflows/start-scrape.yml", collect_ruliweb.DATA_NAME])
             self.assertEqual(git("ls-remote", "--heads", "origin").split()[1:], [branch])
+
+    def test_posts_are_uploaded_even_if_workflow_is_rejected(self):
+        trees = []
+
+        def fake_git(*args, stdin=None, cwd=None):
+            if args[0] == "mktree":
+                trees.append(stdin)
+            if args[0] == "push" and ".github" in trees[-1]:
+                raise RuntimeError("refusing to allow a deploy key to create or update workflow")
+            return "0" * 40
+
+        with mock.patch.object(collect_ruliweb, "git", fake_git):
+            collect_ruliweb.publish({"collected_at": 1, "sources": []}, None)
+        self.assertEqual(trees[-1].split("\t")[1:], [collect_ruliweb.DATA_NAME + "\n"])
+
+    def test_start_workflow(self):
+        """올리는 브랜치에서만 돌고, 실제로 있는 워크플로를 시작하는지"""
+        import yaml
+        with open(collect_ruliweb.START_FILE, encoding="utf-8") as f:
+            text = f.read()
+        wf = yaml.safe_load(text)
+        self.assertEqual(wf[True]["push"]["branches"], [collect_ruliweb.BRANCH])   # yaml 은 on 을 True 로 읽음
+        self.assertEqual(wf["permissions"], {"actions": "write"})
+        self.assertIn("gh workflow run scrape.yml", text)
+        self.assertTrue(os.path.exists(os.path.join(ROOT, ".github", "workflows", "scrape.yml")))
 
     def test_unreachable_remote_is_an_error(self):
         """접속 실패를 '브랜치 없음'으로 보고 새로 시작하면 받아 둔 글을 잃음"""
