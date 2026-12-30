@@ -1,0 +1,127 @@
+{
+ "collected_at": 1798648294,
+ "sources": [
+  {
+   "name": "루리웹 모형정보",
+   "count": 3,
+   "errors": 0,
+   "seconds": 10.0,
+   "last_ok": 1798648294,
+   "feeds": [
+    {
+     "id": "2c2660e2947adbfb00248441430e3614",
+     "title": "[플렉스] 고질라X디지몬 오메가몬: \"G\" 융합 모드",
+     "snippet": "루리웹 피규어/프라모델/굿즈 정보 게시판 소식입니다.",
+     "source": "루리웹 모형정보",
+     "source_badge": "루리웹",
+     "category": "figure",
+     "category_name": "피규어/굿즈",
+     "link": "https://bbs.ruliweb.com/family/242/board/300017/read/2447691",
+     "image": null,
+     "timestamp": 1798124400,
+     "created_at": "2026-12-25 00:00"
+    },
+    {
+     "id": "42adfd4a46ceab95c03fdf0ced9dc120",
+     "title": "[플렉스] 고질라X디지몬 오메가몬: \"G\" 융합 모드 예고2",
+     "snippet": "루리웹 피규어/프라모델/굿즈 정보 게시판 소식입니다.",
+     "source": "루리웹 모형정보",
+     "source_badge": "루리웹",
+     "category": "figure",
+     "category_name": "피규어/굿즈",
+     "link": "https://bbs.ruliweb.com/family/242/board/300017/read/2447505",
+     "image": null,
+     "timestamp": 1798038000,
+     "created_at": "2026-12-24 00:00"
+    },
+    {
+     "id": "3d713db4627349526593cdf14c3e2c93",
+     "title": "[플렉스] 고질라X디지몬 오메가몬: \"G\" 융합 모드. 근일 예약 개시",
+     "snippet": "루리웹 피규어/프라모델/굿즈 정보 게시판 소식입니다.",
+     "source": "루리웹 모형정보",
+     "source_badge": "루리웹",
+     "category": "figure",
+     "category_name": "피규어/굿즈",
+     "link": "https://bbs.ruliweb.com/family/242/board/300017/read/2447312",
+     "image": null,
+     "timestamp": 1797951600,
+     "created_at": "2026-12-23 00:00"
+    }
+   ]
+  },
+  {
+   "name": "루리웹 게임·애니",
+   "count": 5,
+   "errors": 0,
+   "seconds": 31.7,
+   "last_ok": 1798648304,
+   "feeds": [
+    {
+     "id": "79a77edfa34743e2249f1e1768efa806",
+     "title": "[루리웹] 디지몬 스토리 타임 스트레인저 프로듀서들의 2027년을 향한 포부",
+     "snippet": "루리웹 콘솔뉴스 디지몬 최신 소식입니다.",
+     "source": "루리웹 콘솔뉴스",
+     "source_badge": "루리웹",
+     "category": "game",
+     "category_name": "게임/공식애니",
+     "link": "https://bbs.ruliweb.com/news/board/1001/read/2369243",
+     "image": null,
+     "timestamp": 1798556400,
+     "created_at": "2026-12-30 00:00"
+    },
+    {
+     "id": "9e54e0cde2428da93f4df38d3a3700e3",
+     "title": "[루리웹] [디지몬 푸른증표]인터뷰",
+     "snippet": "루리웹 애니정보 디지몬 최신 소식입니다.",
+     "source": "루리웹 애니정보",
+     "source_badge": "루리웹",
+     "category": "game",
+     "category_name": "게임/공식애니",
+     "link": "https://bbs.ruliweb.com/family/211/board/300015/read/2448395",
+     "image": null,
+     "timestamp": 1798556400,
+     "created_at": "2026-12-30 00:00"
+    },
+    {
+     "id": "a5e81e82e6d7b03d70281c9d3bc9e4c1",
+     "title": "[루리웹] 🚨 디지몬 전시 신규 굿즈 도착 🚨 디지몬 글로벌 MD 특별 판매 OPE...",
+     "snippet": "루리웹 애니정보 디지몬 최신 소식입니다.",
+     "source": "루리웹 애니정보",
+     "source_badge": "루리웹",
+     "category": "game",
+     "category_name": "게임/공식애니",
+     "link": "https://bbs.ruliweb.com/family/211/board/300015/read/2448494",
+     "image": null,
+     "timestamp": 1798556400,
+     "created_at": "2026-12-30 00:00"
+    },
+    {
+     "id": "abdea60170e1a9e5418855da7ed28d81",
+     "title": "[루리웹] 디지몬 스토리 타임 스트레인저 - 영웅의 유지 디지몬 소개. 레오르몬",
+     "snippet": "루리웹 콘솔뉴스 디지몬 최신 소식입니다.",
+     "source": "루리웹 콘솔뉴스",
+     "source_badge": "루리웹",
+     "category": "game",
+     "category_name": "게임/공식애니",
+     "link": "https://bbs.ruliweb.com/news/board/1001/read/2369235",
+     "image": null,
+     "timestamp": 1798470000,
+     "created_at": "2026-12-29 00:00"
+    },
+    {
+     "id": "da8af9492f1829ee85f8746002490f2f",
+     "title": "[루리웹] 디지몬 스토리 타임 스트레인저 - 영웅의 유지 지역 소개. 디지포타미아",
+     "snippet": "루리웹 콘솔뉴스 디지몬 최신 소식입니다.",
+     "source": "루리웹 콘솔뉴스",
+     "source_badge": "루리웹",
+     "category": "game",
+     "category_name": "게임/공식애니",
+     "link": "https://bbs.ruliweb.com/news/board/1001/read/2369012",
+     "image": null,
+     "timestamp": 1797951600,
+     "created_at": "2026-12-23 00:00"
+    }
+   ]
+  }
+ ]
+}
