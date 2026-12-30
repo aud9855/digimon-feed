@@ -33,6 +33,15 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r scraper/requirements.txt
 
+      # GitHub 서버에서는 루리웹 접속이 안 돼 서브 PC 가 수집해 올린 결과를 받음 (sub-pc/README.md)
+      - name: Get Ruliweb items collected by the sub PC
+        run: |
+          if git fetch --quiet --depth=1 origin ruliweb-data; then
+            git show FETCH_HEAD:ruliweb.json > data/ruliweb_relay.json || rm -f data/ruliweb_relay.json
+          else
+            echo "::notice::ruliweb-data 브랜치가 없어 루리웹을 직접 수집합니다."
+          fi
+
       - name: Run Crawler
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

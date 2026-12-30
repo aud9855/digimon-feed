@@ -1180,6 +1180,40 @@ PAUSED_SOURCES = {
 ACTIVE_SOURCES = [s for s in SOURCES if s[0] not in PAUSED_SOURCES]
 
 
+# 이 서버에서 접속이 안 돼 서브 PC 가 대신 수집하는 소스 (collect_ruliweb.py → ruliweb-data 브랜치)
+# scrape.yml 이 그 결과를 RELAY_FILE 로 받아 둠. 파일이 없으면(로컬 실행, 서브 PC 설치 전) 평소처럼 직접 수집
+RELAY_SOURCES = ("루리웹 모형정보", "루리웹 게임·애니")
+RELAY_FILE = os.path.join(DATA_DIR, "ruliweb_relay.json")
+RELAY_LINK = "https://bbs.ruliweb.com/"
+RELAY_STALE = 12 * 3600   # 서브 PC 는 3시간마다 올림. 이보다 오래 소식이 없으면 오류로 표시
+
+
+def _relay_items(row: dict, collected_at):
+    """서브 PC 가 올린 소스 하나의 글. 오래됐거나 그쪽에서 실패했으면 오류로 기록 (받아 둔 글은 그대로 씀)"""
+    age = time.time() - collected_at
+    if age > RELAY_STALE:
+        log_error(f"서브 PC 수집이 {int(age // 3600)}시간째 없음")
+    elif row.get("errors"):
+        log_error(f"서브 PC 수집 오류: {row.get('last_error', '')}")
+    return [
+        x for x in row.get("feeds") or []
+        if isinstance(x, dict) and isinstance(x.get("timestamp"), int)
+        and all(isinstance(x.get(k), str) for k in ("id", "title", "link", "category"))
+        and x["link"].startswith(RELAY_LINK)
+    ]
+
+
+def with_relay(sources):
+    """서브 PC 결과가 있으면 RELAY_SOURCES 의 수집 함수를 그 결과를 읽는 것으로 바꿈"""
+    data = _load_json_dict(RELAY_FILE, "서브 PC 수집 결과") or {}
+    collected_at = data.get("collected_at")
+    rows = data.get("sources")
+    if not isinstance(collected_at, (int, float)) or not isinstance(rows, list):
+        return sources
+    rows = {r["name"]: r for r in rows if isinstance(r, dict) and r.get("name") in RELAY_SOURCES}
+    return [(name, partial(_relay_items, rows[name], collected_at) if name in rows else fn) for name, fn in sources]
+
+
 def _run_source(name, fn):
     """소스 하나 수집 → (항목 목록, 상태). 크롤러 밖으로 새어 나온 예외도 여기서 잡아 다른 소스는 계속"""
     _tls.source = name
@@ -1675,7 +1709,7 @@ def main():
     PREV_SOURCES.update(load_previous_sources())
 
     print(f"Crawling {len(ACTIVE_SOURCES)} sources ({CRAWL_WORKERS} workers, {len(PAUSED_SOURCES)} paused)...")
-    all_new_items, source_status = crawl_all()
+    all_new_items, source_status = crawl_all(with_relay(ACTIVE_SOURCES))
     report_source_health(source_status)
 
     print(f"Total fetched: {len(all_new_items)} items")

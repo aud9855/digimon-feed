@@ -66,6 +66,8 @@ python -m unittest discover -s tests
    - 구글 뉴스 `site:` 검색이면 `_crawl_site_search([...])` 한 줄로 충분합니다.
 2. 같은 파일의 `SOURCES` 목록에 `("소스 이름", 함수)` 한 줄을 추가합니다.
 
+루리웹은 GitHub 서버에서 접속이 안 돼 서브 PC가 대신 수집합니다. 설치와 구조는 [sub-pc/README.md](sub-pc/README.md) 를 참고하세요.
+
 모든 소스는 동시에 수집되며(`CRAWL_WORKERS`, 기본 6), 일시 오류(429·5xx)는 자동 재시도합니다.
 소스별 결과(건수·오류)는 `digimon_feeds.json` 의 `sources` 에 기록되고, GitHub Actions 실행 화면에는 0건인 소스가 경고로 표시됩니다.
 
