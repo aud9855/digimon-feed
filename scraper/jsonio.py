@@ -15,31 +15,22 @@ def load_json(path, default):
 
 
 def write_json(path, data, **dump_kw):
-    """원자적 저장. dump_kw 는 json.dump 옵션 (ensure_ascii=False 기본)"""
+    """원자적 저장. dump_kw 는 json.dumps 옵션 (ensure_ascii=False 기본)"""
     dump_kw.setdefault("ensure_ascii", False)
-    d = os.path.dirname(path) or "."
-    os.makedirs(d, exist_ok=True)
-    fd, tmp = tempfile.mkstemp(prefix=".tmp-", suffix=".json", dir=d)
-    try:
-        with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as f:
-            json.dump(data, f, **dump_kw)
-        os.replace(tmp, path)
-    except BaseException:
-        try:
-            os.remove(tmp)
-        except OSError:
-            pass
-        raise
+    write_text(path, json.dumps(data, **dump_kw))
 
 
 def write_text(path, text):
     """원자적 텍스트 저장 (보고서 등)"""
     d = os.path.dirname(path) or "."
     os.makedirs(d, exist_ok=True)
-    fd, tmp = tempfile.mkstemp(prefix=".tmp-", suffix=".txt", dir=d)
+    fd, tmp = tempfile.mkstemp(prefix=".tmp-", dir=d)
     try:
         with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as f:
             f.write(text)
+            f.flush()
+            os.fsync(f.fileno())
+        os.chmod(tmp, 0o644)  # mkstemp 는 0600 으로 만듦
         os.replace(tmp, path)
     except BaseException:
         try:
