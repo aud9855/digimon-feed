@@ -4,10 +4,13 @@ GitHub Actions 서버에서는 루리웹 접속이 시간 초과로 실패해서
 
 ```
 서브 PC (3시간마다)  collect_ruliweb.py ──> ruliweb-data 브랜치의 ruliweb.json
-GitHub Actions       scrape.yml ──> 그 파일을 받아 crawl.py 가 피드에 합침
+                     올라오면 바로 ↓ (start-scrape.yml)
+GitHub Actions       scrape.yml ──> 그 파일을 받아 crawl.py 가 피드 전체를 수집하고 합침
 ```
 
 - 서브 PC는 `ruliweb-data` 브랜치에만 올리고 `main`은 고치지 않습니다.
+- 글을 올릴 때마다 GitHub 수집이 바로 시작됩니다. 서브 PC가 꺼져 있으면 GitHub 예약(자주 밀림)으로만 돕니다.
+- 서브 PC는 실행할 때마다 `main`의 코드를 받습니다. 새 코드는 그다음 실행부터 쓰입니다.
 - 최근 14일치 글을 올려 두므로 GitHub 수집이 잠시 멈춰도 빠지지 않습니다.
 - PC가 꺼져 있었으면 다음 실행 때 마지막 성공 시각까지 거슬러 받습니다. 게시판마다 최대 10페이지라, 글이 많은 콘솔 게시판은 약 3일치가 한계입니다.
 - 12시간 넘게 소식이 없으면 앱의 수집 상태에 루리웹 오류로 표시됩니다.

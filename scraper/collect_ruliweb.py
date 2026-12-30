@@ -1,7 +1,7 @@
 """집에 있는 PC(서브 PC)에서 루리웹만 수집해 ruliweb-data 브랜치에 올림
 
 GitHub Actions 서버에서는 루리웹 접속이 시간 초과로 실패해(2026-12-26~) 수집만 따로 돌린다.
-올린 결과는 crawl.py 가 읽어 피드에 합친다. 설치 방법은 sub-pc/README.md
+올리면 피드 수집(scrape.yml)이 바로 시작되고, crawl.py 가 그 결과를 읽어 합친다. 설치 방법은 sub-pc/README.md
 
 실행: python scraper/collect_ruliweb.py             수집해서 올림
       python scraper/collect_ruliweb.py --dry-run   수집만 하고 올리지 않음
@@ -19,6 +19,7 @@ import traceback
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 BRANCH = "ruliweb-data"
 DATA_NAME = "ruliweb.json"
+START_FILE = os.path.join(ROOT, "scraper", "start_scrape.yml")   # 올릴 때마다 피드 수집을 시작하는 설정
 KEEP_DAYS = 14          # GitHub 쪽 수집이 며칠 멈춰도 글이 빠지지 않도록 올려 두는 기간
 FIRST_RUN_DAYS = 10     # 처음 실행할 때 거슬러 받을 기간 (게시판마다 최대 장 수까지만)
 LOG_MAX = 1_000_000
@@ -74,11 +75,25 @@ def collect(crawl, previous: dict, now: int) -> dict:
 
 
 def publish(payload: dict, parent, cwd=None):
-    """결과 파일 하나만 든 커밋을 만들어 올림. 작업 폴더와 main 은 건드리지 않음"""
+    """결과 파일과 수집 시작 설정만 든 커밋을 만들어 올림. 작업 폴더와 main 은 건드리지 않음"""
+    def tree(*entries):
+        return git("mktree", stdin="".join(f"{e}\n" for e in entries), cwd=cwd)
+
+    def push(*entries):
+        commit = git("commit-tree", tree(*entries), *(["-p", parent] if parent else []),
+                     "-m", "chore(ruliweb): 루리웹 수집 결과", cwd=cwd)
+        git("push", "--quiet", "origin", f"{commit}:refs/heads/{BRANCH}", cwd=cwd)
+
     blob = git("hash-object", "-w", "--stdin", stdin=json.dumps(payload, ensure_ascii=False, indent=1), cwd=cwd)
-    tree = git("mktree", stdin=f"100644 blob {blob}\t{DATA_NAME}\n", cwd=cwd)
-    commit = git("commit-tree", tree, *(["-p", parent] if parent else []), "-m", "chore(ruliweb): 루리웹 수집 결과", cwd=cwd)
-    git("push", "--quiet", "origin", f"{commit}:refs/heads/{BRANCH}", cwd=cwd)
+    data = f"100644 blob {blob}\t{DATA_NAME}"
+    try:
+        with open(START_FILE, encoding="utf-8") as f:
+            start = git("hash-object", "-w", "--stdin", stdin=f.read(), cwd=cwd)
+        workflows = tree(f"100644 blob {start}\tstart-scrape.yml")
+        push(f"040000 tree {tree(f'040000 tree {workflows}{chr(9)}workflows')}\t.github", data)
+    except (OSError, RuntimeError) as e:   # 설정 파일이 거부돼도 글은 올림 (수집은 GitHub 예약으로)
+        print(f"[Warning] 수집 시작 설정을 함께 올리지 못해 글만 올림: {e}")
+        push(data)
 
 
 def run(args) -> int:
