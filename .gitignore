@@ -8,3 +8,4 @@ ENV/
 .DS_Store
 Thumbs.db
 .vs/
+data/ruliweb_relay.json
