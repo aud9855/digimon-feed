@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 15:51:31",
+  "last_updated": "2026-12-31 18:07:11",
   "total_count": 1252,
   "retention_days": 90,
   "sources": [
@@ -7,123 +7,169 @@
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.5,
-      "last_ok": 1798699887
+      "seconds": 2.6,
+      "last_ok": 1798707967
     },
     {
       "name": "Google News (EN)",
-      "count": 32,
+      "count": 31,
       "errors": 0,
-      "seconds": 1.5,
-      "last_ok": 1798699887
+      "seconds": 1.4,
+      "last_ok": 1798707967
     },
     {
       "name": "Google News (JA)",
       "count": 36,
       "errors": 0,
       "seconds": 1.4,
-      "last_ok": 1798699887
+      "last_ok": 1798707967
     },
     {
       "name": "루리웹 모형정보",
       "count": 3,
       "errors": 0,
       "seconds": 0.0,
-      "last_ok": 1798699887
+      "last_ok": 1798707967
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 0.9,
-      "last_ok": 1798699887
+      "seconds": 1.2,
+      "last_ok": 1798707967
     },
     {
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 0.1,
-      "last_ok": 1798699887
+      "seconds": 0.2,
+      "last_ok": 1798707967
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.6,
-      "last_ok": 1798699887
+      "seconds": 0.4,
+      "last_ok": 1798707967
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.6,
-      "last_ok": 1798699887
+      "seconds": 0.5,
+      "last_ok": 1798707968
     },
     {
       "name": "Instagram",
-      "count": 63,
+      "count": 64,
       "errors": 0,
-      "seconds": 2.9,
-      "last_ok": 1798699887
+      "seconds": 3.0,
+      "last_ok": 1798707968
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
       "seconds": 0.8,
-      "last_ok": 1798699887
+      "last_ok": 1798707968
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
       "seconds": 0.8,
-      "last_ok": 1798699888
+      "last_ok": 1798707969
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.4,
-      "last_ok": 1798699888
+      "seconds": 1.3,
+      "last_ok": 1798707969
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 38,
       "errors": 0,
-      "seconds": 2.0,
-      "last_ok": 1798699888
+      "seconds": 2.2,
+      "last_ok": 1798707969
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 22,
       "errors": 0,
-      "seconds": 1.3,
-      "last_ok": 1798699888
+      "seconds": 3.9,
+      "last_ok": 1798707969
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.4,
-      "last_ok": 1798699888
+      "seconds": 1.7,
+      "last_ok": 1798707970
     },
     {
       "name": "루리웹 게임·애니",
       "count": 6,
       "errors": 0,
       "seconds": 0.0,
-      "last_ok": 1798699888
+      "last_ok": 1798707970
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
       "seconds": 0.5,
-      "last_ok": 1798699888
+      "last_ok": 1798707970
     }
   ],
   "feeds": [
+    {
+      "id": "31b668b4adfcf362b35a731b973c058e",
+      "title": "[트윗] 【입고소식💿/#CD】 새로운 CD가 입고되었습니다📢 #디지몬_어드벤처 #디지몬 💿 「Butter-Fly」 💿 「brave heart」~LAST EVOLUTION Version~ 💿 「그 너머로」 #잠실롯데 #애니메이트 에서 만나요 (≧∇≦)ﾉ - X",
+      "snippet": "X(트위터) 디지몬 공식/굿즈 속보 트윗입니다.",
+      "source": "X(트위터)",
+      "source_badge": "X(트위터)",
+      "category": "sns",
+      "category_name": "SNS/영상",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91WWdHdDB0dUR1WldUWWsyTlBtNUZmMy11VkZNZnUwSERGcWV4Nk1sX0lTbEFVTE5Ib3JHeGJZa2VNQzk1Sy1GRW9pMWRxR3RZUVpmSl9fUkxabm9kR0wxbWdnRXM?oc=5",
+      "image": null,
+      "timestamp": 1798701720,
+      "created_at": "2026-12-31 16:22",
+      "first_seen": 1798707973
+    },
+    {
+      "id": "a5f293a49eed0e5a9f5218694d4d32fa",
+      "title": "[해외뉴스] \"디지몬 테이머즈\" 25주년 기념 오르골, 명작 오프닝 테마곡 \"The Biggest Dreamer\" 연주",
+      "snippet": "\"Digimon Tamers\" 25th Anniversary Music Box Plays the Classic Opening Theme \"The Biggest Dreamer\" 玩具人 TOY PEOPLE",
+      "source": "玩具人 TOY PEOPLE",
+      "source_badge": "해외뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wZjJTd0JlZWx3SVJBZjgyVnQ3cEIxTWhZcnRFbUVublVyTEw4bGExcUlGcTNJaFYxdXMwSE1EWnk3c1l4VGJSYVNjR2k5OERD?oc=5",
+      "image": null,
+      "timestamp": 1798700887,
+      "created_at": "2026-12-31 16:08",
+      "first_seen": 1798707973,
+      "title_orig": "\"Digimon Tamers\" 25th Anniversary Music Box Plays the Classic Opening Theme \"The Biggest Dreamer\""
+    },
+    {
+      "id": "dd710d51bc49ebb5182e8cb3da302516",
+      "title": "[일본뉴스] 『디지몬 테이머즈』 25주년 기념 오르골 등장! OP 주제가 「The Biggest Dreamer」 수록",
+      "snippet": "『デジモンテイマーズ』25周年記念オルゴールが登場！OP主題歌「The Biggest Dreamer」を収録 玩具人 TOY PEOPLE",
+      "source": "玩具人 TOY PEOPLE",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQdXg3cTZlU0FyZnJLTGVkUUd1RXRrUWZyRUVHVl9mdmpuLTU0TnQtR0Z5Y2s1ai1BallTUHFYTGJyVFY3cW45N2xXUTB2UUNW?oc=5",
+      "image": null,
+      "timestamp": 1798700887,
+      "created_at": "2026-12-31 16:08",
+      "first_seen": 1798707973,
+      "title_orig": "『デジモンテイマーズ』25周年記念オルゴールが登場！OP主題歌「The Biggest Dreamer」を収録",
+      "title_ja": "『デジモンテイマーズ』25周年記念オルゴールが登場！OP主題歌「The Biggest Dreamer」を収録",
+      "group": "135a73b5911ca626fdbc5bfa983149e9"
+    },
     {
       "id": "7e5b26a3224e53686b739f33a13f2ce5",
       "title": "[일본뉴스] 【디지몬 알리시온】 토큰 전개로 SA＋5!? 『흑 디아블로몬』 【5탄 환경】",
@@ -153,6 +199,22 @@
       "timestamp": 1798688597,
       "created_at": "2026-12-31 12:43",
       "first_seen": 1798691488
+    },
+    {
+      "id": "12f3d836528f223121435027a3340032",
+      "title": "[일본뉴스] 『디지몬』 신작은 내년 4월 방송으로 시리즈 첫 학원이 무대 『디지몬 아오노아카시』 캐스트 4명 발표",
+      "snippet": "『デジモン』新作は来年4月放送でシリーズ初の学園が舞台 『デジモンアオノアカシ』キャスト4人発表 山陽新聞",
+      "source": "山陽新聞",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wQjYyTEJqRFEwQWl1YktnUm4wTTBHeDdaMFgtbENXVGl6enhsZ05QdFU5bWgxb2tWZmtBOTBSaVNEdjFBOVZ3MnBpWUxPQ0sxWEpmU0EzRTAzVnR5X2J4SjROd2dJeHhJRUhlXzhnX1NFbGR3cDdj?oc=5",
+      "image": null,
+      "timestamp": 1798665139,
+      "created_at": "2026-12-31 06:12",
+      "first_seen": 1798707973,
+      "title_orig": "『デジモン』新作は来年4月放送でシリーズ初の学園が舞台 『デジモンアオノアカシ』キャスト4人発表",
+      "title_ja": "『デジモン』新作は来年4月放送でシリーズ初の学園が舞台 『デジモンアオノアカシ』キャスト4人発表"
     },
     {
       "id": "58bf0b45650d7f9496b3f938e24f062e",
@@ -330,7 +392,8 @@
       "created_at": "2026-12-30 12:30",
       "first_seen": 1798613545,
       "title_orig": "『デジモンテイマーズ』25周年記念！OP主題歌「The Biggest Dreamer」を収録したオルゴールが登場！カドストにて予約受付中",
-      "title_ja": "『デジモンテイマーズ』25周年記念！OP主題歌「The Biggest Dreamer」を収録したオルゴールが登場！カドストにて予約受付中"
+      "title_ja": "『デジモンテイマーズ』25周年記念！OP主題歌「The Biggest Dreamer」を収録したオルゴールが登場！カドストにて予約受付中",
+      "group": "135a73b5911ca626fdbc5bfa983149e9"
     },
     {
       "id": "90f60fd756ab8a02493b899664f4a06e",
@@ -18242,64 +18305,6 @@
       "title_orig": "デジモンカードゲーム エクストラブースター CHIVALROUS XIII 【EX-13】",
       "title_ja": "デジモンカードゲーム エクストラブースター CHIVALROUS XIII 【EX-13】",
       "group": "29cd29b9087b87aed674a57ba9d56fe8"
-    },
-    {
-      "id": "b50e300ec56d0f60ceb0cfb3919883e8",
-      "title": "[인스타] #헬스타그램 #인스타그램 #포켓몬 #디지몬",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "sns",
-      "category_name": "SNS/해외",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ga3BlaFJ6aE5UMTczMGY3OXN0eEdMQlUxcTBrTFFKWG9JdzR2enpmSnR0X3l3c1RLYzdOWDE3YUh0N0hTMTdoSVNCMU95SjFKb1E?oc=5",
-      "image": null,
-      "timestamp": 1790924400,
-      "created_at": "2026-10-02 16:00"
-    },
-    {
-      "id": "56a395223f2c81bf3a19931fc04e68f3",
-      "title": "[인스타] 디지몬 타임스트레인저 1주년 #디지몬 #digimon #デジモン",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "sns",
-      "category_name": "SNS/해외",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81MjYzWnp2NnpaOGswTzUtRnotV3hVUEx5d3JKSGFzSUp2QXp3V3RqdXhncld5N2ZHTUJwVDI4UHkzcjc4bWVrdUlCa0x6ZFYzX0E?oc=5",
-      "image": null,
-      "timestamp": 1790924400,
-      "created_at": "2026-10-02 16:00"
-    },
-    {
-      "id": "26ec5e95772123a0b6f3622d71603fbf",
-      "title": "[일본뉴스] 『디지몬 스토리 타임 스트레인저』 1주년. “과거와 미래”, “인간 세계와 이세계”를 무대로 시리즈 최다인 450체 이상의 디지몬이 등장【오늘은 무슨 날?】",
-      "snippet": "『デジモンストーリー タイムストレンジャー』1周年。“過去と未来”、“人間世界と異世界”を舞台にシリーズ最多の450体以上のデジモンが登場【今日は何の日？】 ファミ通",
-      "source": "ファミ通",
-      "source_badge": "일본뉴스",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TU0JadUdoYU1ld1NrRXZqLV80cmt5bXF0bFB3cGo3TG5KOFNPNl9nSXFmOU41a3VXR2dqTm5aeENJczlMUnN5cGJIYzFTVnJvcllnbUVpQQ?oc=5",
-      "image": null,
-      "timestamp": 1790924400,
-      "created_at": "2026-10-02 16:00",
-      "title_orig": "『デジモンストーリー タイムストレンジャー』1周年。“過去と未来”、“人間世界と異世界”を舞台にシリーズ最多の450体以上のデジモンが登場【今日は何の日？】",
-      "title_ja": "『デジモンストーリー タイムストレンジャー』1周年。“過去と未来”、“人間世界と異世界”を舞台にシリーズ最多の450体以上のデジモンが登場【今日は何の日？】",
-      "group": "26ec5e95772123a0b6f3622d71603fbf"
-    },
-    {
-      "id": "ac8be1565eed72204d0caaad1bd64ad7",
-      "title": "[일본뉴스] 『디지몬 스토리 타임 스트레인저』 1주년. “과거와 미래”, “인간 세계와 이세계”를 무대로 시리즈 최다 450체 이상의 디지몬이 등장【오늘은 무슨 날?】(패미통.com)",
-      "snippet": "『デジモンストーリー タイムストレンジャー』1周年。“過去と未来”、“人間世界と異世界”を舞台にシリーズ最多の450体以上のデジモンが登場【今日は何の日？】（ファミ通.com） Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "source_badge": "일본뉴스",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIZlB6Y3dmREY4LXVpUUR0ZlJXaFdrYm9fMDg0YV9VcWVZWXNHMFVEUTNONl9vSG1LSUJDSElPRnZUbTh6YnBCNVpxeVRqYkFpbVRDWFZSZ1ZVeHdWRV9xaFdVM185eVp1bmxBaDc5MEo5M0V0Q1BlWXZWZmtwNDQ?oc=5",
-      "image": null,
-      "timestamp": 1790924400,
-      "created_at": "2026-10-02 16:00",
-      "title_orig": "『デジモンストーリー タイムストレンジャー』1周年。“過去と未来”、“人間世界と異世界”を舞台にシリーズ最多の450体以上のデジモンが登場【今日は何の日？】（ファミ通.com）",
-      "title_ja": "『デジモンストーリー タイムストレンジャー』1周年。“過去と未来”、“人間世界と異世界”を舞台にシリーズ最多の450体以上のデジモンが登場【今日は何の日？】（ファミ通.com）",
-      "group": "26ec5e95772123a0b6f3622d71603fbf"
     },
     {
       "id": "93cfb36216af4fc9dd9fc863dc0b10d3",
