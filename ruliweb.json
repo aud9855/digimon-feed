@@ -1,12 +1,12 @@
 {
- "collected_at": 1798718708,
+ "collected_at": 1798729510,
  "sources": [
   {
    "name": "루리웹 모형정보",
    "count": 0,
    "errors": 0,
-   "seconds": 1.7,
-   "last_ok": 1798718708,
+   "seconds": 1.8,
+   "last_ok": 1798729510,
    "feeds": [
     {
      "id": "2c2660e2947adbfb00248441430e3614",
@@ -51,11 +51,24 @@
   },
   {
    "name": "루리웹 게임·애니",
-   "count": 4,
+   "count": 3,
    "errors": 0,
-   "seconds": 4.8,
-   "last_ok": 1798718709,
+   "seconds": 6.0,
+   "last_ok": 1798729512,
    "feeds": [
+    {
+     "id": "7aa6c7dd379511562b628703758e4d6d",
+     "title": "[루리웹] 디지몬 스토리 타임 스트레인저 - 영웅의 유지 디지몬 소개. 페어리몬",
+     "snippet": "루리웹 콘솔뉴스 디지몬 최신 소식입니다.",
+     "source": "루리웹 콘솔뉴스",
+     "source_badge": "루리웹",
+     "category": "game",
+     "category_name": "게임/공식애니",
+     "link": "https://bbs.ruliweb.com/news/board/1001/read/2369327",
+     "image": null,
+     "timestamp": 1798642800,
+     "created_at": "2026-12-31 00:00"
+    },
     {
      "id": "e1a3ccf9103a61893d181bd18d52d420",
      "title": "[루리웹] 디지몬 게임 루머",
@@ -66,8 +79,8 @@
      "category_name": "게임/공식애니",
      "link": "https://bbs.ruliweb.com/family/211/board/300015/read/2448530",
      "image": null,
-     "timestamp": 1798659960,
-     "created_at": "2026-12-31 04:46"
+     "timestamp": 1798642800,
+     "created_at": "2026-12-31 00:00"
     },
     {
      "id": "79a77edfa34743e2249f1e1768efa806",
