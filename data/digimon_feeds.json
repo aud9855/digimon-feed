@@ -1,129 +1,143 @@
 {
-  "last_updated": "2026-12-31 08:50:29",
-  "total_count": 1250,
+  "last_updated": "2026-12-31 13:31:29",
+  "total_count": 1252,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.3,
-      "last_ok": 1798674481
+      "seconds": 2.6,
+      "last_ok": 1798691483
     },
     {
       "name": "Google News (EN)",
-      "count": 32,
+      "count": 33,
       "errors": 0,
-      "seconds": 1.5,
-      "last_ok": 1798674481
+      "seconds": 1.7,
+      "last_ok": 1798691483
     },
     {
       "name": "Google News (JA)",
       "count": 36,
       "errors": 0,
-      "seconds": 1.4,
-      "last_ok": 1798674481
+      "seconds": 1.7,
+      "last_ok": 1798691483
     },
     {
       "name": "루리웹 모형정보",
       "count": 3,
       "errors": 0,
       "seconds": 0.0,
-      "last_ok": 1798674481
+      "last_ok": 1798691483
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 0.9,
-      "last_ok": 1798674481
+      "seconds": 1.4,
+      "last_ok": 1798691483
     },
     {
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
       "seconds": 0.1,
-      "last_ok": 1798674481
+      "last_ok": 1798691483
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.5,
-      "last_ok": 1798674481
+      "seconds": 0.6,
+      "last_ok": 1798691483
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.5,
-      "last_ok": 1798674481
+      "seconds": 3.1,
+      "last_ok": 1798691483
     },
     {
       "name": "Instagram",
-      "count": 64,
+      "count": 63,
       "errors": 0,
-      "seconds": 2.6,
-      "last_ok": 1798674481
+      "seconds": 3.7,
+      "last_ok": 1798691484
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9,
-      "last_ok": 1798674481
+      "seconds": 1.2,
+      "last_ok": 1798691485
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.8,
-      "last_ok": 1798674482
+      "seconds": 0.9,
+      "last_ok": 1798691485
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9,
-      "last_ok": 1798674482
+      "seconds": 1.0,
+      "last_ok": 1798691485
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 38,
       "errors": 0,
-      "seconds": 1.5,
-      "last_ok": 1798674482
+      "seconds": 1.8,
+      "last_ok": 1798691486
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 22,
       "errors": 0,
-      "seconds": 1.1,
-      "last_ok": 1798674482
+      "seconds": 1.4,
+      "last_ok": 1798691486
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.2,
-      "last_ok": 1798674482
+      "seconds": 1.9,
+      "last_ok": 1798691486
     },
     {
       "name": "루리웹 게임·애니",
-      "count": 5,
+      "count": 6,
       "errors": 0,
       "seconds": 0.0,
-      "last_ok": 1798674482
+      "last_ok": 1798691486
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.4,
-      "last_ok": 1798674482
+      "seconds": 0.5,
+      "last_ok": 1798691486
     }
   ],
   "feeds": [
+    {
+      "id": "6b5586b5beee208dd163083f27361963",
+      "title": "[트윗] 【추천상품💿/#CD】 #디지몬 #디지몬어드벤처 갑작스러운❗ 이상 기후🌦️ 속에서 수수께끼🌀의 기계를 손에 넣은 일곱 명의 아이들의 데이터📊로 이루어진 이세계🗺️ '디지털 월드'로 빨려 들어가면서 시작되는 이야기 유명 애니메이션 \"디지몬 어드벤처\"의 OP/ED🎶를 담 - X",
+      "snippet": "X(트위터) 디지몬 공식/굿즈 속보 트윗입니다.",
+      "source": "X(트위터)",
+      "source_badge": "X(트위터)",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjQVNXQzdZeW1KYUhVN2dFTXB2MkpVbDdxM0w1QmlTUDh1NlNPTHJzN1h6RkdnVlJkR2xFb0h2cFI2TmxYNzd4aktJSlpXZjVHNG5veDhYWnBybHV0MTNyXzlmOFFLNUk?oc=5",
+      "image": null,
+      "timestamp": 1798688597,
+      "created_at": "2026-12-31 12:43",
+      "first_seen": 1798691488
+    },
     {
       "id": "58bf0b45650d7f9496b3f938e24f062e",
       "title": "[해외뉴스] 디지몬 테이머즈 한정 25주년 기념 오르골, 기간 한정 재발매로 공식 복각",
@@ -183,6 +197,20 @@
       "created_at": "2026-12-31 05:33",
       "first_seen": 1798674484,
       "title_orig": "New Bagra Empire"
+    },
+    {
+      "id": "e1a3ccf9103a61893d181bd18d52d420",
+      "title": "[루리웹] 디지몬 게임 루머",
+      "snippet": "루리웹 애니정보 디지몬 최신 소식입니다.",
+      "source": "루리웹 애니정보",
+      "source_badge": "루리웹",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://bbs.ruliweb.com/family/211/board/300015/read/2448530",
+      "image": null,
+      "timestamp": 1798659960,
+      "created_at": "2026-12-31 04:46",
+      "first_seen": 1798691488
     },
     {
       "id": "06a60efbca4456d47329f5708e579710",
@@ -3786,20 +3814,6 @@
       "group": "58e1c503fa26cece7a55d4aeeead92af"
     },
     {
-      "id": "3657109b36937b851dee26d30fda17b1",
-      "title": "[해외뉴스] 『디지몬 크레스트 아줄』이 30주년 애니메이션 프로젝트다",
-      "snippet": "Digimon Crest Azul Is the 30th Anniversary Anime Project Siliconera",
-      "source": "Siliconera",
-      "source_badge": "해외뉴스",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTE94T29sbnFITlFMQXdnc2xvQ3dlRkw2NXgyN0RSNmpWRFB1M0VEOHFGZ1BEMDh3Y0lSTTF6SmhnbWFzX2JLWG9mU0ktRnBUSGdSTDJ0QlB5R3RmQ2pKbUkzLW8zb213NWFJdWF4NkxPdERtem9RUmRrNnBTeTlaT094ZXgxZXhodEE2bg?oc=5",
-      "image": null,
-      "timestamp": 1797357600,
-      "created_at": "2026-12-16 03:00",
-      "title_orig": "Digimon Crest Azul Is the 30th Anniversary Anime Project"
-    },
-    {
       "id": "0c50c902de4e19a7ff833d4150c9af04",
       "title": "[해외뉴스] 애니메이션 『디지몬 크레스트 아줄』 2027년 4월 방영 발표",
       "snippet": "Digimon Crest Azul Anime Announced for April 2027 IMDb",
@@ -4236,6 +4250,20 @@
       "title_orig": "【写真・画像 3/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
       "title_ja": "【写真・画像 3/11枚】デジモンアオノアカシ：東映アニメーション“謎の新作”は「デジモン」だった シリーズ初の学園が舞台 来年4月4日から日曜朝放送",
       "group": "baf4bd50d9a9dae39530ad1c7de9d0d4"
+    },
+    {
+      "id": "3657109b36937b851dee26d30fda17b1",
+      "title": "[해외뉴스] 『디지몬 크레스트 아줄』이 30주년 애니메이션 프로젝트다",
+      "snippet": "Digimon Crest Azul Is the 30th Anniversary Anime Project Siliconera",
+      "source": "Siliconera",
+      "source_badge": "해외뉴스",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTE94T29sbnFITlFMQXdnc2xvQ3dlRkw2NXgyN0RSNmpWRFB1M0VEOHFGZ1BEMDh3Y0lSTTF6SmhnbWFzX2JLWG9mU0ktRnBUSGdSTDJ0QlB5R3RmQ2pKbUkzLW8zb213NWFJdWF4NkxPdERtem9RUmRrNnBTeTlaT094ZXgxZXhodEE2bg?oc=5",
+      "image": null,
+      "timestamp": 1797321600,
+      "created_at": "2026-12-15 17:00",
+      "title_orig": "Digimon Crest Azul Is the 30th Anniversary Anime Project"
     },
     {
       "id": "052bf74e2ecb77d3562184d810014410",
