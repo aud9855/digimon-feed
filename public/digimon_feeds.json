@@ -1,126 +1,128 @@
 {
-  "last_updated": "2026-12-31 18:07:11",
-  "total_count": 1252,
+  "last_updated": "2026-12-31 21:18:08",
+  "total_count": 1242,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 2.6,
-      "last_ok": 1798707967
+      "seconds": 1.5,
+      "last_ok": 1798718743
     },
     {
       "name": "Google News (EN)",
       "count": 31,
       "errors": 0,
-      "seconds": 1.4,
-      "last_ok": 1798707967
+      "seconds": 1.5,
+      "last_ok": 1798718743
     },
     {
       "name": "Google News (JA)",
       "count": 36,
       "errors": 0,
-      "seconds": 1.4,
-      "last_ok": 1798707967
+      "seconds": 1.3,
+      "last_ok": 1798718743
     },
     {
       "name": "루리웹 모형정보",
       "count": 3,
       "errors": 0,
       "seconds": 0.0,
-      "last_ok": 1798707967
+      "last_ok": 1798718743
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 1.2,
-      "last_ok": 1798707967
+      "seconds": 1.0,
+      "last_ok": 1798718743
     },
     {
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
       "seconds": 0.2,
-      "last_ok": 1798707967
+      "last_ok": 1798718743
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.4,
-      "last_ok": 1798707967
+      "seconds": 0.5,
+      "last_ok": 1798718743
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
       "seconds": 0.5,
-      "last_ok": 1798707968
+      "last_ok": 1798718744
     },
     {
       "name": "Instagram",
       "count": 64,
       "errors": 0,
-      "seconds": 3.0,
-      "last_ok": 1798707968
+      "seconds": 2.7,
+      "last_ok": 1798718744
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
       "seconds": 0.8,
-      "last_ok": 1798707968
+      "last_ok": 1798718744
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
       "seconds": 0.8,
-      "last_ok": 1798707969
+      "last_ok": 1798718744
     },
     {
       "name": "공식 뉴스 (digimon.net)",
-      "count": 16,
-      "errors": 0,
-      "seconds": 1.3,
+      "count": 0,
+      "errors": 1,
+      "seconds": 63.0,
+      "last_error": "Official topics crawling failed: HTTPSConnectionPool(host='digimon.net', port=443): Max retries exceeded with url: /topic/?cat=ALL (Caused by ConnectTimeoutError(<HTTPSConnection(host='digimon.net', port=443) at 0x7f5cb84d6610>, 'Connection to digimon.net timed out. (connect timeout=20)'))",
       "last_ok": 1798707969
     },
     {
       "name": "공식 상품 (digimon.net)",
-      "count": 38,
-      "errors": 0,
-      "seconds": 2.2,
+      "count": 0,
+      "errors": 4,
+      "seconds": 251.4,
+      "last_error": "Official products crawling failed (others): HTTPSConnectionPool(host='digimon.net', port=443): Max retries exceeded with url: /product/others/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='digimon.net', port=443) at 0x7f5cb844bf50>, 'Connection to digimon.net timed out. (connect timeout=20)'",
       "last_ok": 1798707969
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 22,
       "errors": 0,
-      "seconds": 3.9,
-      "last_ok": 1798707969
+      "seconds": 1.1,
+      "last_ok": 1798718745
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.7,
-      "last_ok": 1798707970
+      "seconds": 2.0,
+      "last_ok": 1798718745
     },
     {
       "name": "루리웹 게임·애니",
       "count": 6,
       "errors": 0,
       "seconds": 0.0,
-      "last_ok": 1798707970
+      "last_ok": 1798718745
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.5,
-      "last_ok": 1798707970
+      "seconds": 0.4,
+      "last_ok": 1798718745
     }
   ],
   "feeds": [
@@ -377,6 +379,20 @@
       "created_at": "2026-12-30 16:11",
       "title_orig": "【デジモンUP】開催中のガシャ(ガチャ)情報まとめ",
       "title_ja": "【デジモンUP】開催中のガシャ(ガチャ)情報まとめ"
+    },
+    {
+      "id": "d6363662756bab214f11133d00fc7266",
+      "title": "[해외뉴스] 『디지몬 스토리 타임 스트레인저: 영웅의 유지』 '스토리 트레일러' 공개",
+      "snippet": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released Nintendo Life",
+      "source": "Nintendo Life",
+      "source_badge": "해외뉴스",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOWhZQmFEWEw3MUVPRktYd2NvZG5FWHBHUUVzQkZUeGxhU0dlcnZhckVrbGJ0RE9oa0F2OWhHUFU5ODlLSHAySDl1S25ramI1ZmUxNWN2WFlEVHNVNWU1UURyYW9NWGRKZEJMbEYxTjBEbmYxRGN6N21JNTVQU0JYWGlFSXpQZ3p6b1BEV2xoSUdrVDI1Y3JJNTdncGFpRGN5LWQzb3dta2N5TmlFdWZGSFcxTVBBQQ?oc=5",
+      "image": null,
+      "timestamp": 1798608100,
+      "created_at": "2026-12-30 14:21",
+      "title_orig": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released"
     },
     {
       "id": "135a73b5911ca626fdbc5bfa983149e9",
@@ -870,6 +886,22 @@
       "created_at": "2026-12-27 23:08",
       "first_seen": 1798395020,
       "title_orig": "Bandai Namco Switch Sale: Digimon $35.99, 50+ Titles"
+    },
+    {
+      "id": "ba6c827b16de5ce830d38cc021739dc6",
+      "title": "[일본뉴스] 【제12화】 디지몬 아오노아카시",
+      "snippet": "【第12話】デジモンアオノアカシ アットエス",
+      "source": "アットエス",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yNDRfVlRxb2l6VGNNTU1mdHBDX19Kcmo4aXZNWE9RUXU0ZzdvV2lvNnNBSEM2bWptUjJMRDJIbEVWajBLcTZmRGZjSmZQSjFlcXF5MXE5eXI4WG1nQzhvSWdXUzVNTElyMDNqbkR0VQ?oc=5",
+      "image": null,
+      "timestamp": 1798378090,
+      "created_at": "2026-12-27 22:28",
+      "first_seen": 1798718996,
+      "title_orig": "【第12話】デジモンアオノアカシ",
+      "title_ja": "【第12話】デジモンアオノアカシ"
     },
     {
       "id": "cb370aed90c059f38c6430e35aab1bbe",
@@ -1974,6 +2006,20 @@
       "created_at": "2026-12-23 17:43"
     },
     {
+      "id": "5da7b94b3b90f7edf9b55db272719022",
+      "title": "[인스타] 오메가몬 G융합 채색본 공개😆 도호 대괴수 시리즈로 나오고 프리미엄반다이 예약이 곧 시작된대요! 가격이랑 발매일은 아직 미정! 추가 정보 나오면 갖고 올게요‼️ + ✅ 일본 프반 예약 시작 되었으며 가격은 41,800엔, 27년 4월 배송 예정 출처: @plextoys #디지몬 #dig",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "figure",
+      "category_name": "피규어/굿즈",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQOVFpZTJZQjFkRVkwLVByTlhLakdBQlEtTXB1Z3dwU3ZZUjhVWS1vRkFmenFWb1BYMXVQUzdNOG16VTRNR2VBQV9TLTV3VjZScGc?oc=5",
+      "image": null,
+      "timestamp": 1798012800,
+      "created_at": "2026-12-23 17:00",
+      "first_seen": 1798488896
+    },
+    {
       "id": "ed1166d220ed675496aac54c927c959c",
       "title": "[위키몬 신규] ST25-04 (DCG)",
       "snippet": "Wikimon에 새로 등록된 공식 신규 문서 (ST25-04 (DCG))입니다.",
@@ -2034,20 +2080,6 @@
       "created_at": "2026-12-23 13:47",
       "title_orig": "ST25-03 (DCG)",
       "group": "2816a37b6b562afc9160f3c9f658b6d3"
-    },
-    {
-      "id": "5da7b94b3b90f7edf9b55db272719022",
-      "title": "[인스타] 오메가몬 G융합 채색본 공개😆 도호 대괴수 시리즈로 나오고 프리미엄반다이 예약이 곧 시작된대요! 가격이랑 발매일은 아직 미정! 추가 정보 나오면 갖고 올게요‼️ + ✅ 일본 프반 예약 시작 되었으며 가격은 41,800엔, 27년 4월 배송 예정 출처: @plextoys #디지몬 #dig",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQOVFpZTJZQjFkRVkwLVByTlhLakdBQlEtTXB1Z3dwU3ZZUjhVWS1vRkFmenFWb1BYMXVQUzdNOG16VTRNR2VBQV9TLTV3VjZScGc?oc=5",
-      "image": null,
-      "timestamp": 1797998795,
-      "created_at": "2026-12-23 13:06",
-      "first_seen": 1798488896
     },
     {
       "id": "b0d50749c1d520cc0fef244e6390e8d5",
@@ -2756,19 +2788,6 @@
       "title_ja": "【デジモンアニメ25周年記念】『デジモン映画2本立てリバイバル上映』全国77館で上映決定＆入場者特典を発表！8月1日には”聖地”お台場で先行上映イベントも開催決定！ | 株式会社つみきのプレスリリース"
     },
     {
-      "id": "99e562b98eae5b9502bea45d6d31b1bc",
-      "title": "[인스타] 디지몬 어드벤처 X 리끌로우 콜라보 컬렉션 출시 🧣 - 그 시절 우리는 모두 선택받은 아이들이었다...! 와 ‘리끌로우‘가 만나 특별한 겨울 콜라보 컬렉션을 출시했어요🔥 용기의 아구몬, 우정의 파피몬, 희망의 파닥몬, 빛의 가트몬까지 ✨ 각 디지몬을 상징하는 컬러와 패턴에",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95WXpCSXlBNF9VM3NWMk1ONUg4MER3YmVPLTlzM2RZSVFrOXQ5a3N6WUd2ZG93ODB6OE1HNkV6dlFlbjBGN3JCUVpwWFhjdm9HREp4MlRR?oc=5",
-      "image": null,
-      "timestamp": 1797858183,
-      "created_at": "2026-12-21 22:03"
-    },
-    {
       "id": "5249a2f2b3533e7a841e7b0a80d7b6a5",
       "title": "[네이버] 네이버 게임 프로필",
       "snippet": "네이버 게임 프로필 네이버 게임",
@@ -2841,6 +2860,19 @@
       "title_orig": "締切ギリギリ！即完売の「デジモン」「たまごっち」祝30周年記念セットが2次予約中 (インサイド)",
       "title_ja": "締切ギリギリ！即完売の「デジモン」「たまごっち」祝30周年記念セットが2次予約中 (インサイド)",
       "group": "0a62e05ca9adc9a2a94e3e3e86f2296e"
+    },
+    {
+      "id": "99e562b98eae5b9502bea45d6d31b1bc",
+      "title": "[인스타] 디지몬 어드벤처 X 리끌로우 콜라보 컬렉션 출시 🧣 - 그 시절 우리는 모두 선택받은 아이들이었다...! 와 ‘리끌로우‘가 만나 특별한 겨울 콜라보 컬렉션을 출시했어요🔥 용기의 아구몬, 우정의 파피몬, 희망의 파닥몬, 빛의 가트몬까지 ✨ 각 디지몬을 상징하는 컬러와 패턴에",
+      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
+      "source": "Instagram",
+      "source_badge": "인스타그램",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95WXpCSXlBNF9VM3NWMk1ONUg4MER3YmVPLTlzM2RZSVFrOXQ5a3N6WUd2ZG93ODB6OE1HNkV6dlFlbjBGN3JCUVpwWFhjdm9HREp4MlRR?oc=5",
+      "image": null,
+      "timestamp": 1797840000,
+      "created_at": "2026-12-21 17:00"
     },
     {
       "id": "a445123ea922d8f0d3019477081ae53b",
@@ -5004,7 +5036,7 @@
       "created_at": "2026-12-14 13:17",
       "title_orig": "『デジモンストーリー タイムストレンジャー』大型DLC《英雄の遺志》トレーラー公開！",
       "title_ja": "『デジモンストーリー タイムストレンジャー』大型DLC《英雄の遺志》トレーラー公開！",
-      "group": "6c72ef4b74a88455fccede22fd4dd447"
+      "group": "c5788f8daf93bef186df8b4b280f5ea9"
     },
     {
       "id": "dd076b953bbb8aebf0289612bd8dde2a",
@@ -5547,21 +5579,6 @@
       "title_orig": "Digimon Story Time Stranger’s new DLC trailer threatens to revoke your existence"
     },
     {
-      "id": "d6363662756bab214f11133d00fc7266",
-      "title": "[해외뉴스] 『디지몬 스토리 타임 스트레인저: 영웅의 유지』 '스토리 트레일러' 공개",
-      "snippet": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released Nintendo Life",
-      "source": "Nintendo Life",
-      "source_badge": "해외뉴스",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOWhZQmFEWEw3MUVPRktYd2NvZG5FWHBHUUVzQkZUeGxhU0dlcnZhckVrbGJ0RE9oa0F2OWhHUFU5ODlLSHAySDl1S25ramI1ZmUxNWN2WFlEVHNVNWU1UURyYW9NWGRKZEJMbEYxTjBEbmYxRGN6N21JNTVQU0JYWGlFSXpQZ3p6b1BEV2xoSUdrVDI1Y3JJNTdncGFpRGN5LWQzb3dta2N5TmlFdWZGSFcxTVBBQQ?oc=5",
-      "image": null,
-      "timestamp": 1797081691,
-      "created_at": "2026-12-12 22:21",
-      "title_orig": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released",
-      "group": "6c72ef4b74a88455fccede22fd4dd447"
-    },
-    {
       "id": "d6b7e0a6e55662a268c961588fef3f90",
       "title": "[해외뉴스] 『디지몬 스토리: 타임 스트레인저』, '영웅의 유지' DLC 스토리 트레일러 공개",
       "snippet": "Digimon Story: Time Stranger releases story trailer for A Hero’s Eternal Legacy DLC Nintendo Everything",
@@ -5968,7 +5985,8 @@
       "link": "https://bbs.ruliweb.com/news/board/1003/read/2361113",
       "image": null,
       "timestamp": 1797001200,
-      "created_at": "2026-12-12 00:00"
+      "created_at": "2026-12-12 00:00",
+      "group": "c5788f8daf93bef186df8b4b280f5ea9"
     },
     {
       "id": "6c72ef4b74a88455fccede22fd4dd447",
@@ -18305,204 +18323,6 @@
       "title_orig": "デジモンカードゲーム エクストラブースター CHIVALROUS XIII 【EX-13】",
       "title_ja": "デジモンカードゲーム エクストラブースター CHIVALROUS XIII 【EX-13】",
       "group": "29cd29b9087b87aed674a57ba9d56fe8"
-    },
-    {
-      "id": "93cfb36216af4fc9dd9fc863dc0b10d3",
-      "title": "[공식 상품] 디지몬 카드게임 부스터 팩 TIMELESS BONDS【BT-26】",
-      "snippet": "발매 2026-08-29 · 240엔(세금 포함)",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "card",
-      "category_name": "카드게임(TCG)",
-      "link": "https://digimon.net/product/detail.php?item_type=0&jan_cd=4582769982811000",
-      "image": null,
-      "timestamp": 1787929200,
-      "created_at": "2026-08-29 00:00",
-      "release_date": "2026-08-29",
-      "release_until": "2026-08-29",
-      "first_seen": 1798516104,
-      "title_orig": "デジモンカードゲーム ブースターパック TIMELESS BONDS【BT-26】",
-      "title_ja": "デジモンカードゲーム ブースターパック TIMELESS BONDS【BT-26】"
-    },
-    {
-      "id": "b26050e3212d6cf67d75863741532b72",
-      "title": "[공식 상품] 디지몬 스토리 타임 스트레인저（Nintendo Switch™ 2 / Nintendo Switch™ 판）",
-      "snippet": "발매 2026-07-09 · 패키지 일반판 7,200엔(세금 별도) 외 여러 종",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://digimon.net/product/game/",
-      "image": null,
-      "timestamp": 1783522800,
-      "created_at": "2026-07-09 00:00",
-      "release_date": "2026-07-09",
-      "release_until": "2026-07-09",
-      "first_seen": 1798516104,
-      "title_orig": "デジモンストーリー タイムストレンジャー（Nintendo Switch™ 2 / Nintendo Switch™ 版）",
-      "title_ja": "デジモンストーリー タイムストレンジャー（Nintendo Switch™ 2 / Nintendo Switch™ 版）"
-    },
-    {
-      "id": "70cca4d17c118972ea3abb73716d58c0",
-      "title": "[공식 상품] 디지몬 카드게임 오피셜 카드 슬리브 03",
-      "snippet": "발매 2026-07-04 · 880엔(세금 포함)",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "card",
-      "category_name": "카드게임(TCG)",
-      "link": "https://digimon.net/product/detail.php?item_type=0&jan_cd=4582769982835000",
-      "image": null,
-      "timestamp": 1783090800,
-      "created_at": "2026-07-04 00:00",
-      "release_date": "2026-07-04",
-      "release_until": "2026-07-04",
-      "first_seen": 1798516104,
-      "title_orig": "デジモンカードゲーム オフィシャルカードスリーブ03",
-      "title_ja": "デジモンカードゲーム オフィシャルカードスリーブ03"
-    },
-    {
-      "id": "733e355aedb4e9b7f2d02324a1965037",
-      "title": "[공식 상품] 디지몬 카드게임 엑스트라 부스터 DIGITAL WORLD SHAMBALA 【EX-12】",
-      "snippet": "발매 2026-07-04 · 220엔(세금 포함)",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "card",
-      "category_name": "카드게임(TCG)",
-      "link": "https://digimon.net/product/detail.php?item_type=0&jan_cd=4582769982033000",
-      "image": null,
-      "timestamp": 1783090800,
-      "created_at": "2026-07-04 00:00",
-      "release_date": "2026-07-04",
-      "release_until": "2026-07-04",
-      "first_seen": 1798516104,
-      "title_orig": "デジモンカードゲーム エクストラブースターDIGITAL WORLD SHAMBALA 【EX-12】",
-      "title_ja": "デジモンカードゲーム エクストラブースターDIGITAL WORLD SHAMBALA 【EX-12】"
-    },
-    {
-      "id": "4f78df197777cdbfd745c220c803bc82",
-      "title": "[공식 상품] 디지몬 카드게임 부스터 팩 DUAL REVOLUTION【BT-25】",
-      "snippet": "발매 2026-05-16 · 220엔(세금 포함)",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "card",
-      "category_name": "카드게임(TCG)",
-      "link": "https://digimon.net/product/detail.php?item_type=0&jan_cd=4582769982019000",
-      "image": null,
-      "timestamp": 1778857200,
-      "created_at": "2026-05-16 00:00",
-      "release_date": "2026-05-16",
-      "release_until": "2026-05-16",
-      "first_seen": 1798516104,
-      "title_orig": "デジモンカードゲーム ブースターパック DUAL REVOLUTION【BT-25】",
-      "title_ja": "デジモンカードゲーム ブースターパック DUAL REVOLUTION【BT-25】"
-    },
-    {
-      "id": "fc3f05f89adb6ff58b7d090a53f44a85",
-      "title": "[공식 상품] 디지몬 스토리 타임 스트레인저",
-      "snippet": "발매 2025-10-02 · 패키지 일반판 8,100엔(세금 별도) 외 여러 종",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://digimon.net/product/game/",
-      "image": null,
-      "timestamp": 1759330800,
-      "created_at": "2025-10-02 00:00",
-      "release_date": "2025-10-02",
-      "release_until": "2025-10-02",
-      "first_seen": 1798516104,
-      "title_orig": "デジモンストーリー タイムストレンジャー",
-      "title_ja": "デジモンストーリー タイムストレンジャー"
-    },
-    {
-      "id": "25060114ac9b620beb425c6698c660fe",
-      "title": "[공식 상품] 디지몬 서바이브",
-      "snippet": "발매 2022-07-28 · 6,980엔(세금 별도)",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://digimon.net/product/game/",
-      "image": null,
-      "timestamp": 1658934000,
-      "created_at": "2022-07-28 00:00",
-      "release_date": "2022-07-28",
-      "release_until": "2022-07-28",
-      "first_seen": 1798516104,
-      "title_orig": "デジモンサヴァイブ",
-      "title_ja": "デジモンサヴァイブ"
-    },
-    {
-      "id": "5637b9a86dbc26604c2dce18753093c7",
-      "title": "[공식 상품] 디지몬 스토리 사이버 슬루스 해커스 메모리",
-      "snippet": "발매 2017-12-14 · 6,270엔(세금 포함)부터",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://digimon.net/product/game/",
-      "image": null,
-      "timestamp": 1513177200,
-      "created_at": "2017-12-14 00:00",
-      "release_date": "2017-12-14",
-      "release_until": "2017-12-14",
-      "first_seen": 1798516104,
-      "title_orig": "デジモンストーリー サイバースルゥース ハッカーズメモリー",
-      "title_ja": "デジモンストーリー サイバースルゥース ハッカーズメモリー"
-    },
-    {
-      "id": "58513114803b217fa297031c8c28bb56",
-      "title": "[공식 상품] 디지몬 스토리 사이버 슬루스",
-      "snippet": "발매 2015-03-12 · 3,080엔(세금 포함)부터",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://digimon.net/product/game/",
-      "image": null,
-      "timestamp": 1426086000,
-      "created_at": "2015-03-12 00:00",
-      "release_date": "2015-03-12",
-      "release_until": "2015-03-12",
-      "first_seen": 1798516104,
-      "title_orig": "デジモンストーリー サイバースルゥース",
-      "title_ja": "デジモンストーリー サイバースルゥース"
-    },
-    {
-      "id": "b1f06b9e163275ca1ec2a68dd0b10210",
-      "title": "[공식 상품] 디지몬 월드 리:디지타이즈 디코드",
-      "snippet": "발매 2013-06-27 · 5,480엔(세금 포함)",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://digimon.net/product/game/",
-      "image": null,
-      "timestamp": 1372258800,
-      "created_at": "2013-06-27 00:00",
-      "release_date": "2013-06-27",
-      "release_until": "2013-06-27",
-      "first_seen": 1798516104,
-      "title_orig": "デジモンワールド　リ:デジタイズ デコード",
-      "title_ja": "デジモンワールド　リ:デジタイズ デコード"
-    },
-    {
-      "id": "79464127834dd30aa20aeb13b1b51e2f",
-      "title": "[공식 상품] 디지몬 어드벤처",
-      "snippet": "발매 2013-01-17 · 패키지판:6,578엔(세금 포함) 다운로드판:2,016엔(세금 포함)",
-      "source": "digimon.net",
-      "source_badge": "디지몬웹",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://digimon.net/product/game/",
-      "image": null,
-      "timestamp": 1358348400,
-      "created_at": "2013-01-17 00:00",
-      "release_date": "2013-01-17",
-      "release_until": "2013-01-17",
-      "first_seen": 1798516104,
-      "title_orig": "デジモンアドベンチャー",
-      "title_ja": "デジモンアドベンチャー"
     }
   ]
 }
