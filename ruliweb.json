@@ -1,12 +1,12 @@
 {
- "collected_at": 1798644446,
+ "collected_at": 1798691443,
  "sources": [
   {
    "name": "루리웹 모형정보",
    "count": 0,
    "errors": 0,
    "seconds": 1.7,
-   "last_ok": 1798644446,
+   "last_ok": 1798691443,
    "feeds": [
     {
      "id": "2c2660e2947adbfb00248441430e3614",
@@ -53,9 +53,22 @@
    "name": "루리웹 게임·애니",
    "count": 4,
    "errors": 0,
-   "seconds": 5.0,
-   "last_ok": 1798644448,
+   "seconds": 4.6,
+   "last_ok": 1798691445,
    "feeds": [
+    {
+     "id": "e1a3ccf9103a61893d181bd18d52d420",
+     "title": "[루리웹] 디지몬 게임 루머",
+     "snippet": "루리웹 애니정보 디지몬 최신 소식입니다.",
+     "source": "루리웹 애니정보",
+     "source_badge": "루리웹",
+     "category": "game",
+     "category_name": "게임/공식애니",
+     "link": "https://bbs.ruliweb.com/family/211/board/300015/read/2448530",
+     "image": null,
+     "timestamp": 1798659960,
+     "created_at": "2026-12-31 04:46"
+    },
     {
      "id": "79a77edfa34743e2249f1e1768efa806",
      "title": "[루리웹] 디지몬 스토리 타임 스트레인저 프로듀서들의 2027년을 향한 포부",
