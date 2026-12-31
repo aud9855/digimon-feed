@@ -1,129 +1,144 @@
 {
-  "last_updated": "2027-01-01 02:22:31",
-  "total_count": 1254,
+  "last_updated": "2027-01-01 03:05:54",
+  "total_count": 1255,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.3,
-      "last_ok": 1798737747
+      "seconds": 1.6,
+      "last_ok": 1798740341
     },
     {
       "name": "Google News (EN)",
-      "count": 31,
+      "count": 32,
       "errors": 0,
       "seconds": 1.4,
-      "last_ok": 1798737747
+      "last_ok": 1798740341
     },
     {
       "name": "Google News (JA)",
       "count": 36,
       "errors": 0,
-      "seconds": 1.3,
-      "last_ok": 1798737747
+      "seconds": 1.5,
+      "last_ok": 1798740341
     },
     {
       "name": "루리웹 모형정보",
       "count": 3,
       "errors": 0,
       "seconds": 0.0,
-      "last_ok": 1798737747
+      "last_ok": 1798740341
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 1.0,
-      "last_ok": 1798737747
+      "seconds": 1.1,
+      "last_ok": 1798740341
     },
     {
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 0.1,
-      "last_ok": 1798737747
+      "seconds": 0.2,
+      "last_ok": 1798740341
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
       "seconds": 0.5,
-      "last_ok": 1798737747
+      "last_ok": 1798740341
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
       "seconds": 0.5,
-      "last_ok": 1798737748
+      "last_ok": 1798740341
     },
     {
       "name": "Instagram",
       "count": 63,
       "errors": 0,
-      "seconds": 2.7,
-      "last_ok": 1798737748
+      "seconds": 2.8,
+      "last_ok": 1798740342
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 0.8,
-      "last_ok": 1798737748
+      "seconds": 0.9,
+      "last_ok": 1798740342
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.7,
-      "last_ok": 1798737748
+      "seconds": 1.0,
+      "last_ok": 1798740342
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9,
-      "last_ok": 1798737749
+      "seconds": 1.4,
+      "last_ok": 1798740343
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 32,
       "errors": 0,
-      "seconds": 1.6,
-      "last_ok": 1798737749
+      "seconds": 2.1,
+      "last_ok": 1798740343
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 22,
       "errors": 0,
-      "seconds": 1.1,
-      "last_ok": 1798737749
+      "seconds": 1.2,
+      "last_ok": 1798740343
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
       "seconds": 1.3,
-      "last_ok": 1798737749
+      "last_ok": 1798740343
     },
     {
       "name": "루리웹 게임·애니",
       "count": 7,
       "errors": 0,
       "seconds": 0.0,
-      "last_ok": 1798737749
+      "last_ok": 1798740343
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
       "seconds": 0.4,
-      "last_ok": 1798737749
+      "last_ok": 1798740343
     }
   ],
   "feeds": [
+    {
+      "id": "ceec5fe9914554cef6b28211f5cafb8a",
+      "title": "[해외뉴스] 디지몬 스토리: 타임 스트레인저의 차기 DLC는 '신작 게임의 절반' 수준으로 접근했다",
+      "snippet": "Digimon Story: Time Stranger’s upcoming DLC was approached like ‘half of a new game’ Nintendo Wire",
+      "source": "Nintendo Wire",
+      "source_badge": "해외뉴스",
+      "category": "game",
+      "category_name": "신작/공식속보",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWUN5Mk1weks2c3F0STVIZDQyU0E0TUc5aXBKNTBLekNCVzRLZFRaSmdDTXI0SzRfcWhjVzhOX0k1YlFidXhCZ1JrYkpqUFVKNUtoVzFKbWMxZElCU2E3RU1wSGRZeHRENkR3aGhzd1gzOWd4RVpkUUlkOEYzUFFaLVRieHNMRm12cnNheEpJYzlyOVZfRlNBWG9lV0xzdElaNUR3R0xoWVpycHlvVURPMEptVE5DemxVS19qTjAtSQ?oc=5",
+      "image": null,
+      "timestamp": 1798739786,
+      "created_at": "2027-01-01 02:56",
+      "first_seen": 1798740345,
+      "title_orig": "Digimon Story: Time Stranger’s upcoming DLC was approached like ‘half of a new game’"
+    },
     {
       "id": "31b668b4adfcf362b35a731b973c058e",
       "title": "[트윗] 【입고소식💿/#CD】 새로운 CD가 입고되었습니다📢 #디지몬_어드벤처 #디지몬 💿 「Butter-Fly」 💿 「brave heart」~LAST EVOLUTION Version~ 💿 「그 너머로」 #잠실롯데 #애니메이트 에서 만나요 (≧∇≦)ﾉ - X",
