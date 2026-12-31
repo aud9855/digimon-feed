@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 13:31:29",
+  "last_updated": "2026-12-31 15:10:21",
   "total_count": 1252,
   "retention_days": 90,
   "sources": [
@@ -7,123 +7,139 @@
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 2.6,
-      "last_ok": 1798691483
+      "seconds": 1.4,
+      "last_ok": 1798697168
     },
     {
       "name": "Google News (EN)",
       "count": 33,
       "errors": 0,
-      "seconds": 1.7,
-      "last_ok": 1798691483
+      "seconds": 1.4,
+      "last_ok": 1798697168
     },
     {
       "name": "Google News (JA)",
       "count": 36,
       "errors": 0,
-      "seconds": 1.7,
-      "last_ok": 1798691483
+      "seconds": 1.5,
+      "last_ok": 1798697168
     },
     {
       "name": "루리웹 모형정보",
       "count": 3,
       "errors": 0,
       "seconds": 0.0,
-      "last_ok": 1798691483
+      "last_ok": 1798697168
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 1.4,
-      "last_ok": 1798691483
+      "seconds": 1.0,
+      "last_ok": 1798697168
     },
     {
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
       "seconds": 0.1,
-      "last_ok": 1798691483
+      "last_ok": 1798697168
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.6,
-      "last_ok": 1798691483
+      "seconds": 0.5,
+      "last_ok": 1798697168
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 3.1,
-      "last_ok": 1798691483
+      "seconds": 0.5,
+      "last_ok": 1798697168
     },
     {
       "name": "Instagram",
-      "count": 63,
+      "count": 64,
       "errors": 0,
-      "seconds": 3.7,
-      "last_ok": 1798691484
+      "seconds": 2.6,
+      "last_ok": 1798697168
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 1.2,
-      "last_ok": 1798691485
+      "seconds": 0.9,
+      "last_ok": 1798697168
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9,
-      "last_ok": 1798691485
+      "seconds": 0.8,
+      "last_ok": 1798697169
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.0,
-      "last_ok": 1798691485
+      "seconds": 0.9,
+      "last_ok": 1798697169
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 38,
       "errors": 0,
-      "seconds": 1.8,
-      "last_ok": 1798691486
+      "seconds": 1.5,
+      "last_ok": 1798697169
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 22,
       "errors": 0,
-      "seconds": 1.4,
-      "last_ok": 1798691486
+      "seconds": 1.1,
+      "last_ok": 1798697169
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.9,
-      "last_ok": 1798691486
+      "seconds": 1.2,
+      "last_ok": 1798697169
     },
     {
       "name": "루리웹 게임·애니",
       "count": 6,
       "errors": 0,
       "seconds": 0.0,
-      "last_ok": 1798691486
+      "last_ok": 1798697170
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.5,
-      "last_ok": 1798691486
+      "seconds": 0.4,
+      "last_ok": 1798697170
     }
   ],
   "feeds": [
+    {
+      "id": "7e5b26a3224e53686b739f33a13f2ce5",
+      "title": "[일본뉴스] 【디지몬 알리시온】 토큰 전개로 SA＋5!? 『흑 디아블로몬』 【5탄 환경】",
+      "snippet": "【デジモンアリシオン】トークン展開でSA＋５！？『黒ディアボロモン』【5弾環境】 YouTube",
+      "source": "YouTube",
+      "source_badge": "일본뉴스",
+      "category": "card",
+      "category_name": "카드게임(TCG)",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9MSTdOTnVoZEtjVjQxMnFRUDExTUVLZER4Q3ppbWZsUlZpWWdmaGxhckg5ZzgzNWR0el9vYkhWVTROdw?oc=5",
+      "image": null,
+      "timestamp": 1798693213,
+      "created_at": "2026-12-31 14:00",
+      "first_seen": 1798697171,
+      "title_orig": "【デジモンアリシオン】トークン展開でSA＋５！？『黒ディアボロモン』【5弾環境】",
+      "title_ja": "【デジモンアリシオン】トークン展開でSA＋５！？『黒ディアボロモン』【5弾環境】"
+    },
     {
       "id": "6b5586b5beee208dd163083f27361963",
       "title": "[트윗] 【추천상품💿/#CD】 #디지몬 #디지몬어드벤처 갑작스러운❗ 이상 기후🌦️ 속에서 수수께끼🌀의 기계를 손에 넣은 일곱 명의 아이들의 데이터📊로 이루어진 이세계🗺️ '디지털 월드'로 빨려 들어가면서 시작되는 이야기 유명 애니메이션 \"디지몬 어드벤처\"의 OP/ED🎶를 담 - X",
@@ -18284,20 +18300,6 @@
       "title_orig": "『デジモンストーリー タイムストレンジャー』1周年。“過去と未来”、“人間世界と異世界”を舞台にシリーズ最多の450体以上のデジモンが登場【今日は何の日？】（ファミ通.com）",
       "title_ja": "『デジモンストーリー タイムストレンジャー』1周年。“過去と未来”、“人間世界と異世界”を舞台にシリーズ最多の450体以上のデジモンが登場【今日は何の日？】（ファミ通.com）",
       "group": "26ec5e95772123a0b6f3622d71603fbf"
-    },
-    {
-      "id": "bcc921907b294ccfa3123ad02969db2a",
-      "title": "[해외뉴스] 디지몬 월드 1 리마스터 HD 파트 1 쇼케이스",
-      "snippet": "Digimon World 1 Remaster HD Part 1 Showcase YouTube",
-      "source": "YouTube",
-      "source_badge": "해외뉴스",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QeVRwUHQ2VTRJcV9aNlN1UGNEaC1BWllVd1FBeFJhV21nLVJTY2M1ZkNMaXU4V3lEajhmVUoxR0VGVjNHSGFnbDc1dGFTNTFsUWcwNDhnMzF3TWFY?oc=5",
-      "image": null,
-      "timestamp": 1790919868,
-      "created_at": "2026-10-02 14:44",
-      "title_orig": "Digimon World 1 Remaster HD Part 1 Showcase"
     },
     {
       "id": "93cfb36216af4fc9dd9fc863dc0b10d3",
