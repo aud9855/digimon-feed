@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-02 00:09:06",
-  "total_count": 1254,
+  "last_updated": "2027-01-02 02:39:21",
+  "total_count": 1256,
   "retention_days": 90,
   "sources": [
     {
@@ -8,122 +8,152 @@
       "count": 60,
       "errors": 0,
       "seconds": 1.4,
-      "last_ok": 1798815969
+      "last_ok": 1798825014
     },
     {
       "name": "Google News (EN)",
-      "count": 31,
+      "count": 32,
       "errors": 0,
-      "seconds": 1.4,
-      "last_ok": 1798815969
+      "seconds": 1.5,
+      "last_ok": 1798825014
     },
     {
       "name": "Google News (JA)",
       "count": 36,
       "errors": 0,
       "seconds": 1.4,
-      "last_ok": 1798815969
+      "last_ok": 1798825014
     },
     {
       "name": "루리웹 모형정보",
       "count": 3,
       "errors": 0,
       "seconds": 0.0,
-      "last_ok": 1798815969
+      "last_ok": 1798825014
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 3.9,
-      "last_ok": 1798815969
+      "seconds": 1.0,
+      "last_ok": 1798825014
     },
     {
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
-      "seconds": 0.1,
-      "last_ok": 1798815969
+      "seconds": 0.2,
+      "last_ok": 1798825014
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.5,
-      "last_ok": 1798815969
+      "seconds": 0.6,
+      "last_ok": 1798825014
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
       "seconds": 0.5,
-      "last_ok": 1798815970
+      "last_ok": 1798825014
     },
     {
       "name": "Instagram",
       "count": 63,
       "errors": 0,
-      "seconds": 2.6,
-      "last_ok": 1798815970
+      "seconds": 2.8,
+      "last_ok": 1798825015
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
       "seconds": 0.9,
-      "last_ok": 1798815970
+      "last_ok": 1798825015
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.8,
-      "last_ok": 1798815971
+      "seconds": 0.9,
+      "last_ok": 1798825015
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9,
-      "last_ok": 1798815971
+      "seconds": 1.0,
+      "last_ok": 1798825016
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 32,
       "errors": 0,
       "seconds": 1.7,
-      "last_ok": 1798815971
+      "last_ok": 1798825016
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 23,
       "errors": 0,
-      "seconds": 1.0,
-      "last_ok": 1798815971
+      "seconds": 1.1,
+      "last_ok": 1798825016
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.1,
-      "last_ok": 1798815972
+      "seconds": 1.2,
+      "last_ok": 1798825016
     },
     {
       "name": "루리웹 게임·애니",
       "count": 7,
       "errors": 0,
       "seconds": 0.0,
-      "last_ok": 1798815972
+      "last_ok": 1798825016
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
       "seconds": 0.4,
-      "last_ok": 1798815972
+      "last_ok": 1798825016
     }
   ],
   "feeds": [
+    {
+      "id": "3acdaf25aa9d52bf40e95fc287eadb7c",
+      "title": "[애니뉴스] 이번 주의 게임 - 울트라 휴재, 그리고 디지몬 얼리시온 팀과의 인터뷰",
+      "snippet": "This Week in Games - An Ultra-Hiatus, and Interview with the Digimon Alysion Team Anime News Network",
+      "source": "Anime News Network",
+      "source_badge": "애니뉴스",
+      "category": "card",
+      "category_name": "카드게임(TCG)",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRkRiODRLcWZiakRfQS1rNU1FWXdvMFVCVnhfR1RmSFpiSDRnOGt1TjRLNURJVzNaYkxsZmZmSnlSTjBDdDI0M0F2STZyVXlMMEVmdldnd2NXT2pYUXRPZ2lDMHZENmxwNno3QVpibzI3VmRMTWhwUEY1aGFOVHBQbk5IN0trb0pneEI2Y1VJMzducEg4WC1VR0NWVTVkOHFCUGxQZ3NwemN1MnpkbFdFdS1xQkh4Mjhwc25IRTlFTlkzMFh1ZmlKX2d3?oc=5",
+      "image": null,
+      "timestamp": 1798815600,
+      "created_at": "2027-01-02 00:00",
+      "first_seen": 1798825018,
+      "title_orig": "This Week in Games - An Ultra-Hiatus, and Interview with the Digimon Alysion Team"
+    },
+    {
+      "id": "dc552ddc36a90797a0dd199709aa13ed",
+      "title": "[해외뉴스] 디지몬 UP 리딤 코드 – 2027년 1월",
+      "snippet": "DIGIMON UP Redeem Codes – January 2027 MMO Culture",
+      "source": "MMO Culture",
+      "source_badge": "해외뉴스",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwY1JGVjgtR1NQWTZ2UmZiX0FlNTQ2U2NWbFhlZlpXbVJXQ3djMmJSWFVMVGI4cHlHckNJcGZjTVRURjA4UkJBQk1wLS1SMkVXc2YyeEtRN2xSM193VlI4bUk5RzZnMGxaQ1RqRQ?oc=5",
+      "image": null,
+      "timestamp": 1798810872,
+      "created_at": "2027-01-01 22:41",
+      "first_seen": 1798825018,
+      "title_orig": "DIGIMON UP Redeem Codes – January 2027"
+    },
     {
       "id": "711153a08e2dd043675dfa1f98c00099",
       "title": "[위키몬 신규] 쿠치타마몬",
