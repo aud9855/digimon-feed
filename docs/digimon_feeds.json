@@ -1,126 +1,126 @@
 {
-  "last_updated": "2027-01-01 15:05:43",
-  "total_count": 1258,
+  "last_updated": "2027-01-01 16:17:01",
+  "total_count": 1256,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.6,
-      "last_ok": 1798783539
+      "seconds": 2.0,
+      "last_ok": 1798787756
     },
     {
       "name": "Google News (EN)",
       "count": 32,
       "errors": 0,
-      "seconds": 1.5,
-      "last_ok": 1798783539
+      "seconds": 1.3,
+      "last_ok": 1798787756
     },
     {
       "name": "Google News (JA)",
       "count": 36,
       "errors": 0,
-      "seconds": 1.7,
-      "last_ok": 1798783539
+      "seconds": 1.4,
+      "last_ok": 1798787756
     },
     {
       "name": "루리웹 모형정보",
       "count": 3,
       "errors": 0,
       "seconds": 0.0,
-      "last_ok": 1798783539
+      "last_ok": 1798787756
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 1.1,
-      "last_ok": 1798783539
+      "seconds": 3.8,
+      "last_ok": 1798787756
     },
     {
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
       "seconds": 0.2,
-      "last_ok": 1798783539
+      "last_ok": 1798787756
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
-      "seconds": 0.7,
-      "last_ok": 1798783539
+      "seconds": 0.5,
+      "last_ok": 1798787756
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
       "seconds": 0.5,
-      "last_ok": 1798783539
+      "last_ok": 1798787757
     },
     {
       "name": "Instagram",
       "count": 64,
       "errors": 0,
-      "seconds": 2.9,
-      "last_ok": 1798783539
+      "seconds": 2.7,
+      "last_ok": 1798787757
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 1.0,
-      "last_ok": 1798783539
+      "seconds": 0.9,
+      "last_ok": 1798787757
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9,
-      "last_ok": 1798783540
+      "seconds": 0.8,
+      "last_ok": 1798787758
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.2,
-      "last_ok": 1798783540
+      "seconds": 1.5,
+      "last_ok": 1798787758
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 32,
       "errors": 0,
-      "seconds": 1.9,
-      "last_ok": 1798783540
+      "seconds": 2.1,
+      "last_ok": 1798787758
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 23,
       "errors": 0,
-      "seconds": 1.2,
-      "last_ok": 1798783540
+      "seconds": 1.7,
+      "last_ok": 1798787758
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
       "seconds": 1.4,
-      "last_ok": 1798783540
+      "last_ok": 1798787758
     },
     {
       "name": "루리웹 게임·애니",
       "count": 7,
       "errors": 0,
       "seconds": 0.0,
-      "last_ok": 1798783541
+      "last_ok": 1798787759
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
       "seconds": 0.5,
-      "last_ok": 1798783541
+      "last_ok": 1798787759
     }
   ],
   "feeds": [
@@ -511,7 +511,8 @@
       "timestamp": 1798586460,
       "created_at": "2026-12-30 08:21",
       "first_seen": 1798613545,
-      "title_orig": "Digimon Story Time Stranger DLC Shapes Up To Be Half As Big As The Main Game, Says Producer"
+      "title_orig": "Digimon Story Time Stranger DLC Shapes Up To Be Half As Big As The Main Game, Says Producer",
+      "group": "58b90bcb521cd294172485a7b221060c"
     },
     {
       "id": "35347c069fd80b543f904bb57adb9ac8",
@@ -744,6 +745,22 @@
       "first_seen": 1798674484,
       "title_orig": "Snow Man・佐久間大介の似顔絵にネット衝撃 『デジモン』デザイナー・渡辺けんじ描く「エグイって」",
       "title_ja": "Snow Man・佐久間大介の似顔絵にネット衝撃 『デジモン』デザイナー・渡辺けんじ描く「エグイって」"
+    },
+    {
+      "id": "58b90bcb521cd294172485a7b221060c",
+      "title": "[해외뉴스] 『디지몬 스토리 타임 스트레인저』 DLC는 본편의 절반 규모가 될 것으로 보인다고 프로듀서가 밝혔다.",
+      "snippet": "Digimon Story Time Stranger Dlc Shapes Up To Be Half As Big As The Main Game, Says Producer IMDb",
+      "source": "IMDb",
+      "source_badge": "해외뉴스",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xeTdLWU1kQjBGVEZpMFdDTFE0ZmlHQWpaTk4tQVdjaUxIa3M1U2lxOEtkblJVRUJOYjNncEEzWGxOUldZOTRhZ1R2NG1hYzVFMDhfRFhsREF5cC1LNVhKVQ?oc=5",
+      "image": null,
+      "timestamp": 1798531200,
+      "created_at": "2026-12-29 17:00",
+      "first_seen": 1798787760,
+      "title_orig": "Digimon Story Time Stranger Dlc Shapes Up To Be Half As Big As The Main Game, Says Producer",
+      "group": "58b90bcb521cd294172485a7b221060c"
     },
     {
       "id": "a1cac64229dfacece2a1d478449f1bc9",
@@ -18334,47 +18351,6 @@
       "created_at": "2026-10-03 23:13",
       "first_seen": 1798333090,
       "title_orig": "Cyberpunk Cards | Egman Deck Builder"
-    },
-    {
-      "id": "0edebca8d56a387a370a01cc0ea21a12",
-      "title": "[해외뉴스] 애니메이션 디지몬 최고의 궁극체 진화 순위 10선",
-      "snippet": "10 Best Digimon Mega Evolutions in the Anime, Ranked Comic Book Resources",
-      "source": "Comic Book Resources",
-      "source_badge": "해외뉴스",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0RGFoN0VLLWpXdndXdE5oNEUyVjVLRlVUVm9BMURNektPejY4M2hrWThpMmJfQUFyVEIwWkQ0UVhYT20tZ2NCaEt2WHpneHc2RjYtUzlQbTE1UHpzNU1TMk1XdlJZMHp6Wi11ajd5bw?oc=5",
-      "image": null,
-      "timestamp": 1791010800,
-      "created_at": "2026-10-03 16:00",
-      "title_orig": "10 Best Digimon Mega Evolutions in the Anime, Ranked"
-    },
-    {
-      "id": "d88aa488358c5853f3caf17702410cf6",
-      "title": "[인스타] ／ 📢예약 구매!! \\ BN 피규어 Q 디지몬 어드벤처 X 내 친구 토끼 박스당 (8개입) 반다이 가격 : Rp 1.850.000,- 예약금 : Rp 600.000,- 입고 예정 : 2026년 4분기 한정 수량! *예약 구매 이용약관 필독 : PM으로 문의 가능 [예약 구매 = 동의] *P",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XX2VwTC1BRXcyLVl4QjU4RE1nbk9hUFNBR3FOdlFib2xqTm9YTDM2VWQ1eWlrZG9ZRF9OOXY1a3dxQVVTMkNoUzNsbExnNFc5c1E?oc=5",
-      "image": null,
-      "timestamp": 1791010800,
-      "created_at": "2026-10-03 16:00",
-      "title_orig": "／ 📢PRE-ORDER!! \\ BN Figure Q Digimon Adventure X My Friend Rabbit Per Box (8 Pcs) Bandai Harga : Rp 1.850.000,- DP : Rp 600.000,- ETA : Q4 2026 LIMITED SLOT! *Wajib Baca syarat dan ketentuan PO : Bisa ditanyakan ke kami By PM [PO = Setuju] *P"
-    },
-    {
-      "id": "c3e79e634bf8f49a43fc982e90127eb5",
-      "title": "[인스타] 볼레로만 들으면 심장 뛰는 사람,, 저는 디지타마 피요몬 뽑았어요 ㅎㅎ🧡 #디지몬 #디지몬어드벤처 #오일파스텔 #digimon #oilpastels",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "game",
-      "category_name": "게임/공식애니",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CY25CaTZLTDZjT0RPcVp6LTNvYWNxUUxuaUpjai1UVkJialFIemcxdVQ4VnotdjRfUmlsN1pZUENIUUJQME42eHprMDVFWXZMelE?oc=5",
-      "image": null,
-      "timestamp": 1791010800,
-      "created_at": "2026-10-03 16:00"
     },
     {
       "id": "29cd29b9087b87aed674a57ba9d56fe8",
