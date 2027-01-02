@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02 09:05:50",
+  "last_updated": "2027-01-02 12:11:12",
   "total_count": 1258,
   "retention_days": 90,
   "sources": [
@@ -7,120 +7,120 @@
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.6,
-      "last_ok": 1798848345
+      "seconds": 1.9,
+      "last_ok": 1798859138
     },
     {
       "name": "Google News (EN)",
       "count": 31,
       "errors": 0,
-      "seconds": 1.5,
-      "last_ok": 1798848345
+      "seconds": 1.6,
+      "last_ok": 1798859138
     },
     {
       "name": "Google News (JA)",
       "count": 36,
       "errors": 0,
-      "seconds": 1.6,
-      "last_ok": 1798848345
+      "seconds": 1.9,
+      "last_ok": 1798859138
     },
     {
       "name": "루리웹 모형정보",
       "count": 3,
       "errors": 0,
       "seconds": 0.0,
-      "last_ok": 1798848345
+      "last_ok": 1798859138
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 1.0,
-      "last_ok": 1798848345
+      "seconds": 1.1,
+      "last_ok": 1798859138
     },
     {
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
       "seconds": 0.2,
-      "last_ok": 1798848345
+      "last_ok": 1798859138
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
       "seconds": 0.6,
-      "last_ok": 1798848345
+      "last_ok": 1798859138
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
       "seconds": 0.5,
-      "last_ok": 1798848346
+      "last_ok": 1798859138
     },
     {
       "name": "Instagram",
-      "count": 62,
+      "count": 63,
       "errors": 0,
-      "seconds": 2.7,
-      "last_ok": 1798848346
+      "seconds": 2.9,
+      "last_ok": 1798859139
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 0.8,
-      "last_ok": 1798848346
+      "seconds": 0.9,
+      "last_ok": 1798859139
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.8,
-      "last_ok": 1798848346
+      "seconds": 0.9,
+      "last_ok": 1798859139
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.3,
-      "last_ok": 1798848347
+      "seconds": 1.6,
+      "last_ok": 1798859140
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 32,
       "errors": 0,
-      "seconds": 2.1,
-      "last_ok": 1798848347
+      "seconds": 2.5,
+      "last_ok": 1798859140
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 23,
       "errors": 0,
-      "seconds": 1.3,
-      "last_ok": 1798848347
+      "seconds": 1.4,
+      "last_ok": 1798859140
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.4,
-      "last_ok": 1798848347
+      "seconds": 1.5,
+      "last_ok": 1798859140
     },
     {
       "name": "루리웹 게임·애니",
       "count": 7,
       "errors": 0,
       "seconds": 0.0,
-      "last_ok": 1798848347
+      "last_ok": 1798859140
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
       "seconds": 0.5,
-      "last_ok": 1798848347
+      "last_ok": 1798859140
     }
   ],
   "feeds": [
@@ -482,6 +482,22 @@
       "created_at": "2026-12-30 19:00",
       "title_orig": "【デジモンUP】戦力の上げ方 | 育成要素まとめ",
       "title_ja": "【デジモンUP】戦力の上げ方 | 育成要素まとめ"
+    },
+    {
+      "id": "21a1165e5cac444921ade6c6f5e61375",
+      "title": "[일본뉴스] 【디지몬 UP】블랙워그레이몬(SP Ver.)의 평가와 성능",
+      "snippet": "【デジモンUP】ブラックウォーグレイモン(SP Ver.)の評価と性能 GameWith",
+      "source": "GameWith",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE03dHI4Y1VfYmlGeHBZQ1VvWEVtSjhRRlFpaEZTOVktMFd6RGpWTkNfRXZ0VUZpVXUxQTlZSmJXalZCOFhZYXE4b25lczg?oc=5",
+      "image": null,
+      "timestamp": 1798624297,
+      "created_at": "2026-12-30 18:51",
+      "first_seen": 1798859142,
+      "title_orig": "【デジモンUP】ブラックウォーグレイモン(SP Ver.)の評価と性能",
+      "title_ja": "【デジモンUP】ブラックウォーグレイモン(SP Ver.)の評価と性能"
     },
     {
       "id": "01effccf9564540c6a3150122131b288",
@@ -18370,19 +18386,6 @@
       "created_at": "2026-10-04 16:00",
       "title_orig": "アニメ『デジモン』傑作選『僕らが選んだベストアドベンチャー』本日（10/4）朝9時より放送。シリーズ初期4作品から人気エピソードを厳選",
       "title_ja": "アニメ『デジモン』傑作選『僕らが選んだベストアドベンチャー』本日（10/4）朝9時より放送。シリーズ初期4作品から人気エピソードを厳選"
-    },
-    {
-      "id": "aa22c386ef098b07deb8520a3d7d4bdc",
-      "title": "[인스타] 디지몬 타임스트레인저 1주년 일러스트 공개 #디지몬 #digimon #デジモン",
-      "snippet": "인스타그램 디지몬 관련 공개 게시물입니다.",
-      "source": "Instagram",
-      "source_badge": "인스타그램",
-      "category": "sns",
-      "category_name": "SNS/해외",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xUUFKZEt4cVNBMjdYRTljdDNxdVJsdjJEWWdPaXZaUERhNEFrZnZUMHBuWnM3cFRpZUVDNnYtWmJHNE1IVjdHelN6bk9KOU1tNnc?oc=5",
-      "image": null,
-      "timestamp": 1791078279,
-      "created_at": "2026-10-04 10:44"
     },
     {
       "id": "29cd29b9087b87aed674a57ba9d56fe8",
