@@ -1,12 +1,12 @@
 {
- "collected_at": 1798880708,
+ "collected_at": 1798891508,
  "sources": [
   {
    "name": "루리웹 모형정보",
    "count": 0,
    "errors": 0,
-   "seconds": 1.7,
-   "last_ok": 1798880708,
+   "seconds": 1.8,
+   "last_ok": 1798891508,
    "feeds": [
     {
      "id": "2c2660e2947adbfb00248441430e3614",
@@ -53,8 +53,8 @@
    "name": "루리웹 게임·애니",
    "count": 1,
    "errors": 0,
-   "seconds": 4.8,
-   "last_ok": 1798880710,
+   "seconds": 5.0,
+   "last_ok": 1798891510,
    "feeds": [
     {
      "id": "e3150aad454f91d69ca26fa635dd9e11",
