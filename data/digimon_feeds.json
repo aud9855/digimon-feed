@@ -1,126 +1,126 @@
 {
-  "last_updated": "2027-01-02 15:05:58",
-  "total_count": 1260,
+  "last_updated": "2027-01-02 15:49:20",
+  "total_count": 1262,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.4,
-      "last_ok": 1798869954
+      "seconds": 1.6,
+      "last_ok": 1798872453
     },
     {
       "name": "Google News (EN)",
       "count": 32,
       "errors": 0,
-      "seconds": 1.3,
-      "last_ok": 1798869954
+      "seconds": 1.4,
+      "last_ok": 1798872453
     },
     {
       "name": "Google News (JA)",
       "count": 36,
       "errors": 0,
       "seconds": 1.4,
-      "last_ok": 1798869954
+      "last_ok": 1798872453
     },
     {
       "name": "루리웹 모형정보",
       "count": 3,
       "errors": 0,
       "seconds": 0.0,
-      "last_ok": 1798869954
+      "last_ok": 1798872453
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
       "seconds": 1.0,
-      "last_ok": 1798869954
+      "last_ok": 1798872453
     },
     {
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
       "seconds": 0.2,
-      "last_ok": 1798869954
+      "last_ok": 1798872453
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
       "seconds": 0.6,
-      "last_ok": 1798869954
+      "last_ok": 1798872453
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.4,
-      "last_ok": 1798869955
+      "seconds": 0.5,
+      "last_ok": 1798872453
     },
     {
       "name": "Instagram",
       "count": 63,
       "errors": 0,
-      "seconds": 2.7,
-      "last_ok": 1798869955
+      "seconds": 2.6,
+      "last_ok": 1798872454
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 0.8,
-      "last_ok": 1798869955
+      "seconds": 0.9,
+      "last_ok": 1798872454
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9,
-      "last_ok": 1798869955
+      "seconds": 0.8,
+      "last_ok": 1798872454
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9,
-      "last_ok": 1798869956
+      "seconds": 1.3,
+      "last_ok": 1798872455
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 32,
       "errors": 0,
-      "seconds": 1.5,
-      "last_ok": 1798869956
+      "seconds": 2.1,
+      "last_ok": 1798872455
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
-      "count": 23,
+      "count": 24,
       "errors": 0,
-      "seconds": 1.1,
-      "last_ok": 1798869956
+      "seconds": 1.2,
+      "last_ok": 1798872455
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.2,
-      "last_ok": 1798869956
+      "seconds": 1.4,
+      "last_ok": 1798872455
     },
     {
       "name": "루리웹 게임·애니",
       "count": 8,
       "errors": 0,
       "seconds": 0.0,
-      "last_ok": 1798869956
+      "last_ok": 1798872455
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
       "seconds": 0.4,
-      "last_ok": 1798869956
+      "last_ok": 1798872455
     }
   ],
   "feeds": [
@@ -182,6 +182,20 @@
       "created_at": "2027-01-01 22:41",
       "first_seen": 1798825018,
       "title_orig": "DIGIMON UP Redeem Codes – January 2027"
+    },
+    {
+      "id": "94cff5854dd9b38d5ea3ebdeb41c3dfe",
+      "title": "[네이버] 디지몬 마스터즈 온라인! 애니메이션의 감동과 재미를 그대로!!",
+      "snippet": "디지몬 마스터즈 온라인! 애니메이션의 감동과 재미를 그대로!! NAVER",
+      "source": "네이버 게임",
+      "source_badge": "네이버",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2VDg2ZHVjdkFJRlBPUlJ5UEItejZBZUxDLVJJemRBNHFZd2tUMlVoc1JYOGp1OEF1TEV1ZnJhQl9OaEExUFU0OHhWcWlhQ1FuRzVyNi1aU3FRajlubnJJS3VHbEdOWXpnbDJF?oc=5",
+      "image": null,
+      "timestamp": 1798779325,
+      "created_at": "2027-01-01 13:55",
+      "first_seen": 1798872457
     },
     {
       "id": "711153a08e2dd043675dfa1f98c00099",
@@ -496,6 +510,20 @@
       "created_at": "2026-12-30 19:00",
       "title_orig": "【デジモンUP】戦力の上げ方 | 育成要素まとめ",
       "title_ja": "【デジモンUP】戦力の上げ方 | 育成要素まとめ"
+    },
+    {
+      "id": "4f230ba0bb647986e5910a24ffd8ff3a",
+      "title": "[일본뉴스] 【デジモンUP】ベルゼブモン(SP Ver.)の評価と性能",
+      "snippet": "【デジモンUP】ベルゼブモン(SP Ver.)の評価と性能 GameWith",
+      "source": "GameWith",
+      "source_badge": "일본뉴스",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1DTDBCLXZJbXFQOXpKSzJMVXYzcFlmVFNfdm9mUTh3Z3NBc2thaDFSdWkzQUhrclVGMFNBZ0VNemZkdHlRZUdUeXQ3ZTM?oc=5",
+      "image": null,
+      "timestamp": 1798624301,
+      "created_at": "2026-12-30 18:51",
+      "first_seen": 1798872457
     },
     {
       "id": "21a1165e5cac444921ade6c6f5e61375",
