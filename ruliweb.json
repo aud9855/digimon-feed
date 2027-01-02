@@ -1,12 +1,12 @@
 {
- "collected_at": 1798859108,
+ "collected_at": 1798869908,
  "sources": [
   {
    "name": "루리웹 모형정보",
    "count": 0,
    "errors": 0,
    "seconds": 1.7,
-   "last_ok": 1798859108,
+   "last_ok": 1798869908,
    "feeds": [
     {
      "id": "2c2660e2947adbfb00248441430e3614",
@@ -51,11 +51,24 @@
   },
   {
    "name": "루리웹 게임·애니",
-   "count": 1,
+   "count": 2,
    "errors": 0,
-   "seconds": 4.9,
-   "last_ok": 1798859110,
+   "seconds": 4.8,
+   "last_ok": 1798869910,
    "feeds": [
+    {
+     "id": "e3150aad454f91d69ca26fa635dd9e11",
+     "title": "[루리웹] 디지몬 새해 인사 일러스트",
+     "snippet": "루리웹 애니정보 디지몬 최신 소식입니다.",
+     "source": "루리웹 애니정보",
+     "source_badge": "루리웹",
+     "category": "game",
+     "category_name": "게임/공식애니",
+     "link": "https://bbs.ruliweb.com/family/211/board/300015/read/2448950",
+     "image": null,
+     "timestamp": 1798869120,
+     "created_at": "2027-01-02 14:52"
+    },
     {
      "id": "7aa6c7dd379511562b628703758e4d6d",
      "title": "[루리웹] 디지몬 스토리 타임 스트레인저 - 영웅의 유지 디지몬 소개. 페어리몬",
