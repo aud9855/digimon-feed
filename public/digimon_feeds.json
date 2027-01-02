@@ -1,129 +1,143 @@
 {
-  "last_updated": "2027-01-02 12:11:12",
-  "total_count": 1258,
+  "last_updated": "2027-01-02 15:05:58",
+  "total_count": 1260,
   "retention_days": 90,
   "sources": [
     {
       "name": "Google News (KR)",
       "count": 60,
       "errors": 0,
-      "seconds": 1.9,
-      "last_ok": 1798859138
+      "seconds": 1.4,
+      "last_ok": 1798869954
     },
     {
       "name": "Google News (EN)",
-      "count": 31,
+      "count": 32,
       "errors": 0,
-      "seconds": 1.6,
-      "last_ok": 1798859138
+      "seconds": 1.3,
+      "last_ok": 1798869954
     },
     {
       "name": "Google News (JA)",
       "count": 36,
       "errors": 0,
-      "seconds": 1.9,
-      "last_ok": 1798859138
+      "seconds": 1.4,
+      "last_ok": 1798869954
     },
     {
       "name": "루리웹 모형정보",
       "count": 3,
       "errors": 0,
       "seconds": 0.0,
-      "last_ok": 1798859138
+      "last_ok": 1798869954
     },
     {
       "name": "TCG 포털",
       "count": 12,
       "errors": 0,
-      "seconds": 1.1,
-      "last_ok": 1798859138
+      "seconds": 1.0,
+      "last_ok": 1798869954
     },
     {
       "name": "Wikimon 신규 문서",
       "count": 15,
       "errors": 0,
       "seconds": 0.2,
-      "last_ok": 1798859138
+      "last_ok": 1798869954
     },
     {
       "name": "YouTube",
       "count": 15,
       "errors": 0,
       "seconds": 0.6,
-      "last_ok": 1798859138
+      "last_ok": 1798869954
     },
     {
       "name": "X(트위터)",
       "count": 20,
       "errors": 0,
-      "seconds": 0.5,
-      "last_ok": 1798859138
+      "seconds": 0.4,
+      "last_ok": 1798869955
     },
     {
       "name": "Instagram",
       "count": 63,
       "errors": 0,
-      "seconds": 2.9,
-      "last_ok": 1798859139
+      "seconds": 2.7,
+      "last_ok": 1798869955
     },
     {
       "name": "하비 매체",
       "count": 16,
       "errors": 0,
-      "seconds": 0.9,
-      "last_ok": 1798859139
+      "seconds": 0.8,
+      "last_ok": 1798869955
     },
     {
       "name": "해외 애니 뉴스",
       "count": 16,
       "errors": 0,
       "seconds": 0.9,
-      "last_ok": 1798859139
+      "last_ok": 1798869955
     },
     {
       "name": "공식 뉴스 (digimon.net)",
       "count": 16,
       "errors": 0,
-      "seconds": 1.6,
-      "last_ok": 1798859140
+      "seconds": 0.9,
+      "last_ok": 1798869956
     },
     {
       "name": "공식 상품 (digimon.net)",
       "count": 32,
       "errors": 0,
-      "seconds": 2.5,
-      "last_ok": 1798859140
+      "seconds": 1.5,
+      "last_ok": 1798869956
     },
     {
       "name": "TCG 메타 (Digimon Meta·Egman)",
       "count": 23,
       "errors": 0,
-      "seconds": 1.4,
-      "last_ok": 1798859140
+      "seconds": 1.1,
+      "last_ok": 1798869956
     },
     {
       "name": "피규어 샵",
       "count": 16,
       "errors": 0,
-      "seconds": 1.5,
-      "last_ok": 1798859140
+      "seconds": 1.2,
+      "last_ok": 1798869956
     },
     {
       "name": "루리웹 게임·애니",
-      "count": 7,
+      "count": 8,
       "errors": 0,
       "seconds": 0.0,
-      "last_ok": 1798859140
+      "last_ok": 1798869956
     },
     {
       "name": "네이버 게임",
       "count": 8,
       "errors": 0,
-      "seconds": 0.5,
-      "last_ok": 1798859140
+      "seconds": 0.4,
+      "last_ok": 1798869956
     }
   ],
   "feeds": [
+    {
+      "id": "e3150aad454f91d69ca26fa635dd9e11",
+      "title": "[루리웹] 디지몬 새해 인사 일러스트",
+      "snippet": "루리웹 애니정보 디지몬 최신 소식입니다.",
+      "source": "루리웹 애니정보",
+      "source_badge": "루리웹",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://bbs.ruliweb.com/family/211/board/300015/read/2448950",
+      "image": null,
+      "timestamp": 1798869120,
+      "created_at": "2027-01-02 14:52",
+      "first_seen": 1798869958
+    },
     {
       "id": "d4274aa1694954fb30d6acaa7fb5e3ba",
       "title": "[해외뉴스] 디지몬 월드: 리로디드가 지금 출시되었습니다",
@@ -1624,21 +1638,6 @@
       "first_seen": 1798643851
     },
     {
-      "id": "82b5b45b24d5cb69f149b982f0f2642a",
-      "title": "[해외뉴스] 스테디 핸즈 × 디지몬 어드벤처, 야가미 타이치의 상징적인 셔츠를 포함한 13종의 콜라보 상의 선보여!",
-      "snippet": "Steady Hands × Digimon Adventure Introduces 13 Collab Tops, Including Tai’s Iconic Shirt! 玩具人 TOY PEOPLE",
-      "source": "玩具人 TOY PEOPLE",
-      "source_badge": "해외뉴스",
-      "category": "figure",
-      "category_name": "피규어/굿즈",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PQlJyaFgwSUtXZXVhanUya3NPLWdpcmduTEFwWHVzaVBwQ01DQVF5b29UblUyN3VnQlVBUmVzWjRHaXFlazRzZ1VtVDZsdVFp?oc=5",
-      "image": null,
-      "timestamp": 1798110021,
-      "created_at": "2026-12-24 20:00",
-      "first_seen": 1798130418,
-      "title_orig": "Steady Hands × Digimon Adventure Introduces 13 Collab Tops, Including Tai’s Iconic Shirt!"
-    },
-    {
       "id": "94b2b7afdef00b3399d40c7797a92090",
       "title": "[일본뉴스] Steady Hands×『디지몬 어드벤처』 콜라보 웨어 13종 등장, 야가미 타이치(신태일)의 그 옷도 상품화!",
       "snippet": "Steady Hands×『デジモンアドベンチャー』コラボウェア13種が登場 八神太一のあの服も商品化！ 玩具人 TOY PEOPLE",
@@ -1684,6 +1683,21 @@
       "first_seen": 1798367569,
       "title_orig": "From Digital Pets to DigiDestined: New Digimon Devices Have Arrived!",
       "group": "ba836af91e5f30dac40b7e01e9fe5ee0"
+    },
+    {
+      "id": "82b5b45b24d5cb69f149b982f0f2642a",
+      "title": "[해외뉴스] 스테디 핸즈 × 디지몬 어드벤처, 야가미 타이치의 상징적인 셔츠를 포함한 13종의 콜라보 상의 선보여!",
+      "snippet": "Steady Hands × Digimon Adventure Introduces 13 Collab Tops, Including Tai’s Iconic Shirt! 玩具人 TOY PEOPLE",
+      "source": "玩具人 TOY PEOPLE",
+      "source_badge": "해외뉴스",
+      "category": "figure",
+      "category_name": "피규어/굿즈",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PQlJyaFgwSUtXZXVhanUya3NPLWdpcmduTEFwWHVzaVBwQ01DQVF5b29UblUyN3VnQlVBUmVzWjRHaXFlazRzZ1VtVDZsdVFp?oc=5",
+      "image": null,
+      "timestamp": 1798099200,
+      "created_at": "2026-12-24 17:00",
+      "first_seen": 1798130418,
+      "title_orig": "Steady Hands × Digimon Adventure Introduces 13 Collab Tops, Including Tai’s Iconic Shirt!"
     },
     {
       "id": "427c9e8a00265b8556adce0ee8a40223",
@@ -15185,6 +15199,20 @@
       "image": null,
       "timestamp": 1793084400,
       "created_at": "2026-10-27 16:00"
+    },
+    {
+      "id": "3d2f736e5fd916215e6a769df46bd3b3",
+      "title": "'디지몬 마스터즈' 서비스 17주년, 8주간 기념 이벤트 돌입",
+      "snippet": "'디지몬 마스터즈' 서비스 17주년, 8주간 기념 이벤트 돌입 디스이즈게임",
+      "source": "디스이즈게임",
+      "source_badge": "뉴스",
+      "category": "game",
+      "category_name": "게임/공식애니",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9feHp5amJMVGl1N1BYTWxSZVU3NWtDQ2pCZnNldDBjLWdhVzlwMGJBOWkxY0xWcEFwOU9iVlJ1SVA1Tl9FY0pwN0x4bWtWRWRfNkJfS2FlZU9nN1JJNmdwMV9JTTBqYkR3UXBya1dZVm5Cb3QtNnlYNA?oc=5",
+      "image": null,
+      "timestamp": 1793084400,
+      "created_at": "2026-10-27 16:00",
+      "first_seen": 1798869958
     },
     {
       "id": "e8ebf8b766d772df27849998f9326577",
